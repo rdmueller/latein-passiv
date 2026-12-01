@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -35,11 +35,12 @@ danach alle Passivformen, fierī, die Infinitive Passiv, den AcI mit Infinitiv P
   Schwester-Apps #531 und #534.
 - Einheiten-App `subject: latein` (Karte: `explainerFocus: competency`), Stränge `formenlehre` und `satzlehre`; je Seite
   ein Strang.
-- Bildsprache des Konjugationsbaukastens (#531) übernommen: Stamm blaues Rechteck, Perfektstamm dunkelblau,
-  Bindevokal grau, Tempuszeichen oranges Sechseck, Personalendung lila Pfeilstein, Infinitivendung magenta. Neu:
-  Passivendung rot (Pfeilstein mit Kerbe oben, damit Farbe **und** Form unterscheiden), PPP grüner Stein mit
-  abgesetzter KNG-Endung, esse-Form als eigenes Wort. Kamera-Symbol zeigt die Blickrichtung. (guess, aus den SVGs
-  der Live-Seite abgelesen)
+- Bildsprache und `src/data/steine.yaml` des Konjugationsbaukastens (#531) übernommen: Stamm blau `rechteck`,
+  Perfektstamm dunkelblau `streifen`, Bindevokal grau `keil`, Tempuszeichen orange `sechseck`, Personalendung lila
+  `kerbe`, Infinitivendung magenta `spitze`. Neu (Creator: „Die Passiv-Endung braucht also Rot und eine eigene
+  Form“; „PPP nicht grün“): `passiv-endung` rot mit Form `welle` (Wellenkante links), `ppp` braun mit Form
+  `fahne` (abgeschrägte Ecke oben rechts), `esse-form` weißes Oval (`oval`); Grün bleibt für den Modus-Stein von #536.
+  Kamera-Symbol zeigt die Blickrichtung.
 - passiv-praesensstamm auf zwei Seiten: Seite 1 führt den Blickwechsel, die roten Steine und den Täter im Ablativ am
   Präsens ein; Seite 2 setzt die Tempuszeichen davor (Imperfekt, Futur, legeris/legēris). Grund: eine neue Idee je
   Seite und höchstens 350 Wörter. (guess)
@@ -48,8 +49,13 @@ danach alle Passivformen, fierī, die Infinitive Passiv, den AcI mit Infinitiv P
 - Rahmengeschichte: erfundene Schreiberin Livia (16) hält Neuigkeiten aus einer römischen Stadt auf einer
   Nachrichtentafel fest; der „Blickwechsel“ ist ihre Kamera: Wen rückt die Meldung ins Bild? Kapitel 3: ein erfundener
   Redner auf dem Forum (Deponentien: loquitur, hortātur). Keine historische Behauptung über eine reale Zeitung. (guess)
-- Eigene Übungs-Komponente `SteineTrennen` (Form in Steine zerlegen, wie die Trenn-Aufgabe in #531), weil kein
-  eingebauter Block Trennstriche in einer Form prüft. (guess; Quelltext von #531 beim Orchestrator erfragt)
+- Komponente `Baukasten` aus #531 übernommen (MIT, Quelltext vom Creator), Modi `bauen` und `zerlegen`; Creator:
+  „Keine neue Komponente SteineTrennen. Übernimm den Baukasten aus #531.“ Neue Formen nur als CSS-Klassen und im
+  Bild-Script `scripts/baukasten.ts`. Perfekt Passiv als zwei Teile (`ppp`, `esse-form`).
+- Futur II Passiv: Seite erklärt knapp „vor einem Punkt in der Zukunft abgeschlossen“; Perfekt als deutsche Variante
+  annehmen (Creator).
+- Figuren: Livia (16, erfunden) und ein erfundener Redner (Kapitel 3, mit Rolle eingeführt); Creator: „Neue Figuren
+  sind hier richtig.“
 
 ## Notes
 
@@ -158,9 +164,10 @@ Einheiten-App, `subject: latein`. Alle sieben Kompetenzen Richtstufe 9-10, alle 
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Go für Recherche und Plan, mit drei Änderungen. 1. Keine neue Komponente SteineTrennen, übernimm den Baukasten aus #531. 2. Passiv-Endung braucht Rot und eine eigene Form. 3. PPP nicht grün. Livia (16) und die Nachrichtentafel passen gut für Kl. 9/10. Weiter mit der Musterseite (1.1 passiv-praesens).
 
 ### Answers
 
@@ -195,20 +202,21 @@ Quelle: Bauauftrag des Orchestrators (Creator) zu lernapps/apps#535, wörtlich z
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Go für Recherche und Plan (Checkpoint a deckt Recherche und Plan zusammen), mit den drei Änderungen Baukasten aus #531, rote Passiv-Endung mit eigener Form, PPP nicht grün. Weiter mit der Musterseite.
 
 ### Content method
 
@@ -223,9 +231,9 @@ Entwurf, wird nach dem Ja in die Plan-Aufgaben übernommen.
 - U = Umformen Aktiv ↔ Passiv („Blickwechsel“) als `write`.
 - Z = `matching` (Form ↔ Bestimmung oder Übersetzung, mit `distractors`).
 - E = `single-choice` mit `info` je Option; R = `true-false` mit `hint`; O = `ordering` (Steine/Wörter ordnen).
-- K = Komponente `SteineTrennen`: tippe zwischen die Steine (Stamm | Tempuszeichen | Passivendung), bei Perfekt Passiv
-  zwei Wörter; prüft die Trennstellen, `reason` nennt den falschen Stein; Aufgaben aus der Props-Liste per Seed.
-  Kann nicht prüfen, ob die Lernenden die Form verstehen – nur die Grenzen. Tastatur, `aria-live`, ≥ 44 px.
+- K = Komponente `Baukasten` (#531): `bauen` (je Platz eine Radiogruppe) oder `zerlegen` (Trennstriche zwischen
+  Buchstaben); prüft jeden Platz, `reason` nennt die Regel des ersten falschen Platzes. Kann nicht prüfen, ob die
+  Lernenden die Bedeutung verstehen.
 
 **Bilder** (SVG von Hand, große Schrift, Legende Farbe + Form, bei 360 px lesbar):
 - „Blickwechsel“-Doppelbild: oben Szene mit Kamera auf den Täter (Aktivsatz in Steinen), unten Kamera auf den
@@ -274,7 +282,7 @@ Content-Guide.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -285,11 +293,21 @@ Content-Guide.
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite 1.1 blickwechsel/passiv-praesens: Baukasten mit steine.yaml (neue Formen welle, fahne, oval), Bild-Script, Blickwechsel-Bild, Einstieg, Erklärung, Wörter, ≥ 4 Übungen; zeigt den Blickwechsel und die roten Passivendungen im Präsens
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite 1.0 blickwechsel/das-brauchst-du (recap futur-i); zeigt die Futurformen als Selbstcheck
+- [ ] Seite 1.2 blickwechsel/passiv-imperfekt-futur; zeigt Tempuszeichen + Passivendung, legeris/legēris
+- [ ] Seite 1.3 blickwechsel/fieri; zeigt die Formen und drei Lesarten von fierī
+- [ ] Seite 2.0 perfekt/das-brauchst-du (recap ppp, esse-und-posse, infinitiv-perfekt, aci-vorzeitig)
+- [ ] Seite 2.1 perfekt/passiv-perfekt; zeigt den Zwei-Stein-Bau PPP + esse mit KNG, Perfekt, Plusquamperfekt, Futur II
+- [ ] Seite 2.2 perfekt/infinitive-passiv; zeigt Infinitiv Präsens und Perfekt Passiv
+- [ ] Seite 2.3 perfekt/aci-passiv; zeigt den AcI mit Infinitiv Passiv auf der Zeitleiste
+- [ ] Seite 3.1 verkleidet/deponentien; zeigt verkleidete Verben aller Konjugationen
+- [ ] Seite 3.2 verkleidet/semideponentien; zeigt Verben, die nur im Perfekt verkleidet sind, mit Rückblick
+<!-- tasks: pages (9 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
