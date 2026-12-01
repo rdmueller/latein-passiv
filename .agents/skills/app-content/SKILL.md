@@ -5,59 +5,147 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+„Blickwechsel: das Passiv und die Deponentien“ (lernapps/apps#535), App-ID `latein-passiv`. Eine Einheiten-App für
+Latein als 2. Fremdsprache, Klasse 9/10 (4. Lernjahr und später). Sie setzt den Konjugationsbaukasten von
+`latein-konjugation` (#531) fort: Das Passiv bekommt rote Steine, und ein Kamera-Symbol zeigt, wen ein Satz ins Bild
+rückt.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Grundlage ist die Lernlandkarte `map/latein.yaml` in lernapps/apps (Richtstufe 9-10), kein Lehrplan eines Landes.
+  Die Karte stützt sich auf HE, BY und NW; die Kommentarzeilen der Karte nennen die Stellen.
+- Kein Material des Creators. Der Bauauftrag des Orchestrators (#535) legt Zuschnitt, Didaktik und fachliche
+  Sorgfalt fest; er steht im Plan `.vibe/plans/01-latein-passiv.md` unter „Answers“ und „Key decisions“.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Einheiten-App: `subject: latein` in `src/app.yaml`, Stränge `formenlehre` und `satzlehre`, je Seite ein Strang.
+
+Kapitel 1 `blickwechsel` – Wer etwas erleidet
+
+- `das-brauchst-du`: recap `latein/futur-i` („Futur I Aktiv“).
+- `passiv-praesens`: `passiv-praesensstamm`, Teil 1 – „Ich kann das Passiv im Präsens, Imperfekt und Futur I an den
+  Passivendungen erkennen und bilden.“ Hier: Blickwechsel, Passivendungen im Präsens, Täter im Ablativ.
+- `passiv-imperfekt-futur`: `passiv-praesensstamm`, Teil 2 – Imperfekt und Futur I Passiv, legeris/legēris.
+- `fieri`: `fieri` – „Ich kann die Formen von fieri erkennen und je nach Satz mit ‚werden‘, ‚geschehen‘ oder
+  ‚gemacht werden‘ übersetzen.“
+
+Kapitel 2 `perfekt` – Passiv im Perfekt
+
+- `das-brauchst-du`: recap `latein/ppp`, `latein/esse-und-posse`, `latein/infinitiv-perfekt`, `latein/aci-vorzeitig`.
+- `passiv-perfekt`: `passiv-perfektstamm` – „Ich kann Perfekt, Plusquamperfekt und Futur II Passiv aus PPP und esse
+  bilden und erkennen.“
+- `infinitive-passiv`: `infinitive-passiv` – „Ich kann den Infinitiv Präsens Passiv (vocari, mitti) und den Infinitiv
+  Perfekt Passiv (vocatum esse) erkennen.“
+- `aci-passiv`: `aci-passiv` (satzlehre) – „Ich kann einen AcI mit passivem Infinitiv erkennen und übersetzen.“
+
+Kapitel 3 `verkleidet` – Verkleidete Verben (keine Wiederholungsseite: alles steht in Kapitel 1 und 2)
+
+- `deponentien`: `deponentien` – „Ich kann Deponentien erkennen, die passive Formen, aber aktive Bedeutung haben,
+  zum Beispiel hortatur ‚er ermahnt‘.“
+- `semideponentien`: `semideponentien` – „Ich kann Semideponentien wie audere, ausus sum erkennen und richtig
+  übersetzen.“
+
+passiv-praesensstamm hat zwei Seiten, weil sonst eine Seite zwei neue Ideen (Blickwechsel und Tempuszeichen) und
+mehr als 350 Wörter hätte.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- `src/app.yaml`: `intro` stellt Livia vor (die Wiederholungsseite am Anfang hat kein Setting, `recap-no-setting`).
+- Jede Lernseite hat diese Abschnitte, in dieser Reihenfolge, mit festen ids:
+  1. `einstieg`: zwei Sätze Szene aus Livias Stadt, das Seitenziel („Nach dieser Seite kannst du …“), eine
+     Einstiegsaufgabe (`single-choice`), die man nicht per Augenschein löst.
+  2. `baukasten` (Titel je Seite verschieden): Erklärung mit Bild aus `src/images/`, Tabelle höchstens zwei Spalten,
+     ein `note` „Merke“ mit der typischen Fehlvorstellung.
+  3. `woerter`: ein `vocabulary`-Block „Wörter für die Übungen“, vorher ein Satz zur Aussprache.
+  4. `uebung`: mindestens vier Übungen, leicht → schwer, Mischung wechselt von Seite zu Seite; letzter Block ein Satz
+     „Als Nächstes …“.
+- Wiederholungsseiten (`das-brauchst-du`): Selbstcheck als Text („Kannst du das schon? …“) mit dem Namen jeder
+  Kompetenz, eine Tabelle, höchstens zwei Übungen, keine Figuren, kein Setting.
+- Länge: höchstens 350 Wörter zum Lesen und 350 in Aufgaben je Seite.
+- Geschichte: **Livia** (16, erfunden) hält Neuigkeiten ihrer Stadt auf einer Nachrichtentafel am Forum fest. Ihre
+  „Kamera“ ist die Wahl, wen eine Meldung ins Bild rückt: den Täter (Aktiv) oder den Betroffenen (Passiv). In
+  Kapitel 3 hört sie einem erfundenen **Redner** auf dem Forum zu (mit Rolle eingeführt). Ort und Zeit bleiben
+  allgemein („eine römische Stadt“); keine Behauptung über die echten acta diurna.
+- Namen im deutschen Text deutsch und ohne Makron (Marcus), im lateinischen Satz mit Makron (Mārcus).
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede: du.
+- Aus #531 (Konjugationsbaukasten), überall gleich: **Konjugationsbaukasten**, **Stein**, **Stamm**,
+  **Perfektstamm**, **Bindevokal**, **Tempuszeichen** (-ba-, -ēba-, -bi-, -ē-/-a-), **Personalendung**,
+  **Zeitleiste**. Konjugationen: a-Konjugation, e-Konjugation, konsonantische, i-Konjugation, gemischte.
+- Aus #534: **Kern**, **AcI**, **Subjektsakkusativ**, **Zeitverhältnis**, **gleichzeitig**, **vorzeitig**.
+- Aus #532: **Kern**, **Baustein**, **andocken**; Satzglieder Subjekt, Objekt, Prädikat.
+- Neu in dieser App: **Blickwechsel** (dieselbe Handlung aus der anderen Sicht), **Kamera** (zeigt, wer im Bild
+  ist), **Täter** (wer handelt), **Betroffener** (wem etwas geschieht), **Aktiv**, **Passiv**, **Passivendung**
+  (rote Steine), **PPP** (Partizip Perfekt Passiv), **esse-Form**, **Deponens** / **Deponentien** („verkleidete
+  Verben“), **Semideponens**.
+- Fachwörter beim ersten Auftreten deutsch mit lateinischem Namen in Klammern: Leideform (Passiv), Tatform (Aktiv).
+- Übersetzung des Passivs: Vorgangspassiv mit „werden“ (laudātur „er wird gelobt“). „man“ als gleichwertige Variante,
+  wo kein Täter steht. Perfekt Passiv: „ist gelobt worden“ und „wurde gelobt“, nie „ist gelobt“ (Zustand).
+- Täter: Person ā/ab + Ablativ („von“), Sache bloßer Ablativ des Mittels („durch, mit“), Begriff aus #533.
+- Schreibweise: ein Stein im Text mit geschütztem Bindestrich U+2011 (‑tur, ‑ba‑); eine zerlegte Form mit „|“:
+  laudā|tur. Makrons auf allen lateinischen Wörtern.
+- Aussprache restituiert: c = k, v = w, ae = „ai“.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Baukasten** (`vue-component` `Baukasten`, aus #531, MIT): `bauen` (je Platz eine Radiogruppe mit Steinen) oder
+  `zerlegen` (Trennstriche zwischen Buchstaben). Props: `steine: { data: steine }`, `deineForm`, `trennen`,
+  `hinweis`, `zuViele`, `aufgaben` (je `modus`, `auftrag`, `teile` mit `art` aus `steine.yaml`, bei `bauen` `wahl`,
+  `regeln` je Platz). Perfekt Passiv: zwei Teile `ppp` und `esse-form`; beim Zerlegen zählt das Leerzeichen als
+  Buchstabe des esse-Wortes nicht, darum `bauen`. Beispiel: `blickwechsel/passiv-praesens`, Block `baukasten-bauen`.
+- **Form bilden**: `language-task` mode `write` mit `cue` („vocāre · 3. Person Plural · Präsens Passiv“),
+  `form: { accents: ok }`, Aufgabentext sagt „Längenzeichen musst du nicht schreiben“, `mistakes` ohne Makron.
+- **Blickwechsel umformen**: `language-task` `write`, `source` ist der Aktivsatz (la), `target` der Passivsatz (la);
+  `mistakes`: Akkusativ bleibt stehen, aktive Endung, ā/ab fehlt.
+- **Übersetzen** la → de: `language-task` `direction: to-source`; jede gleichwertige Übersetzung ausgeschrieben
+  (`accepted` expandiert keine Varianten), `examples.accepted` sichert sie ab; `mistakes` für Aktiv-Lesart und
+  Zustandspassiv.
+- **Zuordnen**: `matching` Form ↔ deutsche Bedeutung mit `distractors` (die aktive Bedeutung derselben Form).
+- **Richtig oder falsch**: `true-false` mit `hint`.
+- **Lücke wählen**: `language-task` mode `choice`, `mistakes.answer` ist das Lückenwort.
+- Optionen werden nicht gemischt: Position der richtigen Option über die App wechseln. Auswahl in Texten mit „●“.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Bilder sind SVG, erzeugt von `scripts/baukasten.ts` (`node scripts/baukasten.ts`) aus `src/data/steine.yaml` und
+  den Bilddefinitionen im Script; Ausgabe `src/images/*.svg`. 440–640 breit gezeichnet, Schrift ≥ 24, Ecke unten
+  rechts frei, `source: eigene Zeichnung`, `licence: CC-BY-4.0`.
+- Steinarten (`src/data/steine.yaml`), Farbe **und** Form, die Legende nennt beide:
+  - `stamm` blau #1f5fa8, Rechteck · `perfektstamm` dunkelblau #163f73, gestreift · `bindevokal` grau #5f6368, Keil
+    · `tempus` orange #f2a33a (schwarze Schrift), Sechseck · `endung` lila #6b3fa0, Kerbe links · `infinitiv`
+    magenta #a3326e, Spitze rechts – alle aus #531.
+  - Neu: `passiv-endung` rot #b3261e, Form `welle` (Wellenkante links); `passiv-infinitiv` rot #b3261e, Form `welle`
+    mit Spitze rechts (`wellenspitze`) für -rī/-ī; `ppp` braun #7a4a1e, Form `fahne` (abgeschrägte Ecke oben rechts);
+    `esse-form` weiß mit dickem schwarzem Rand, Form `oval`. Grün bleibt frei für den Modus-Stein von #536.
+- Kamera-Symbol: dunkelgraue Kamera mit Objektiv, das auf das Wort im Bild zeigt; Text „Kamera auf …“ daneben.
+- `alt` sagt, was zu sehen ist; `caption`, worauf man schauen soll. Kein Bild beantwortet eine Übung derselben Seite.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Lernlandkarte `map/latein.yaml` (lernapps/apps): ids, iCan, requires.
+- Schwester-Apps (live, geöffnet am 2026-12-01): #531 latein-konjugation (Bildsprache, Baukasten), #533 latein-faelle
+  (Ablativ ohne Präposition), #534 latein-satz-im-satz (AcI, Zeitverhältnis, Tempus der Übersetzung).
+- Längen und Stammformen: en.wiktionary.org, je Lemma die Kopfzeile `la-verb`/`la-noun` geöffnet. Geprüfte Lemmata:
+  laudō, laudāre · vocō, vocāre · moneō, monēre · audiō, audīre · regō, regere (rēxī, rēctum) · legō, legere (lēgī,
+  lēctum) · capiō, capere (cēpī, captum) · mittō, mittere (mīsī, missum) · dēleō, dēlēre (dēlēvī, dēlētum) · populus,
+  -ī m · fūr, fūris m · mīles, mīlitis m · magister, magistrī m · discipulus, -ī m · urbs, urbis f · hostis, -is m ·
+  flamma, -ae f · epistula, -ae f · puer, puerī m · pater, patris m. Weitere Lemmata kommen mit jeder Seite dazu.
+- Wikipedia zu Nachrichten im alten Rom: HTTP 429, nicht geprüft; darum keine historische Behauptung.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenz-ids aus `map/latein.yaml` holen; requires prüfen, fehlende Voraussetzungen als recap am
+   Kapitelanfang.
+2. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `chapters` von `src/app.yaml` eintragen.
+3. Seiten nach „Content structure“, Übungen nach „Exercise patterns“; neue Steinart nur als Datensatz in
+   `src/data/steine.yaml` (neue Form: Fall in `scripts/baukasten.ts` und Klasse `.baukasten-form-<form>` in
+   `src/components/Baukasten.vue`).
+4. Jedes neue Lemma in Wiktionary prüfen und unter „Sources“ ergänzen.
+5. `node scripts/baukasten.ts`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
