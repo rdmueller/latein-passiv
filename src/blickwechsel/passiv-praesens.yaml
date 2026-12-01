@@ -43,9 +43,9 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Am nächsten Tag lobt das Volk Marcus. Livia kann die Kamera auf den **Täter** richten, der etwas
-          tut, oder auf den **Betroffenen**, dem etwas geschieht. Wer im Bild ist, wird Subjekt.
-          „Täter“ heißt hier nur: Er handelt, auch wenn er etwas Gutes tut.
+          Am nächsten Tag lobt das Volk Marcus. Livias Kamera zeigt den **Täter**, der etwas tut, oder den
+          **Betroffenen**, dem etwas geschieht. Wer im Bild ist, wird Subjekt.
+          „Täter“ heißt hier nur: Er handelt, auch wenn es etwas Gutes ist.
       - type: figure
         image: images/blickwechsel-praesens.svg
         alt: >-
@@ -57,24 +57,23 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: >-
-          Beim Blickwechsel wird das Akkusativobjekt (*Mārcum*) zum Subjekt im Nominativ (*Mārcus*). Ist der
-          Täter eine Person, wandert er in den Ablativ mit *ā* oder *ab*, „von“: *ā populō*, „vom Volk“. Das Verb bekommt eine
-          Endung der Leideform (Passiv): *laudātur*, „er wird gelobt“.
+          Beim Blickwechsel wird das Akkusativobjekt (*Mārcum*) zum Subjekt im Nominativ (*Mārcus*). Ein Täter, der
+          eine Person ist, wandert in den Ablativ mit *ā* oder *ab*, „von“: *ā populō*, „vom Volk“. Das Verb bekommt eine
+          Passivendung: *laudātur*, „er wird gelobt“.
       - type: definition
         term: Passiv
         explanation: >-
-          Die Leideform eines Verbs: Das Subjekt handelt nicht selbst, mit ihm geschieht etwas. Im Deutschen bildest du sie mit
-          „werden“: er wird gelobt. Die Tatform heißt Aktiv: er lobt.
+          Die Leideform: Mit dem Subjekt geschieht etwas. Im Deutschen mit „werden“: er wird gelobt. Gegenteil: Aktiv
+          (Tatform), er lobt.
   - type: section
     id: baukasten
     title: Rote Steine im Baukasten
     blocks:
       - type: text
         text: >-
-          Im Baukasten kommt statt der lila Personalendung eine rote **Passivendung**. Der Stamm bleibt. Der Bindevokal bleibt meist; nur vor ‑ris steht in der konsonantischen
-          und der gemischten Konjugation e statt i. Wie im Aktiv
-          ist das a des Stamms vor ‑t und ‑nt kurz (*lauda|t*), sonst lang (*laudā|tur*); vor ‑ō und ‑or fällt es
-          weg (*laud|or*).
+          Im Baukasten kommt statt der lila Personalendung eine rote **Passivendung**. Der Stamm bleibt, der Bindevokal meist auch (siehe
+          Merke). Wie im Aktiv ist das a des Stamms vor ‑t und ‑nt kurz (*lauda|t*), sonst lang (*laudā|tur*); vor ‑ō
+          und ‑or fällt es weg (*laud|or*).
       - type: figure
         image: images/baukasten-passiv-praesens.svg
         alt: >-
@@ -114,7 +113,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "Aussprache: c wie k (*cadit*, „er fällt“, wie „kadit“), v wie w (*venit*, „er kommt“, wie „wenit“)."
+        text: "Aussprache: c wie k, v wie w."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
