@@ -294,12 +294,13 @@ Content-Guide.
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite 1.1 blickwechsel/passiv-praesens: Baukasten mit steine.yaml (neue Formen welle, fahne, oval), Bild-Script, Blickwechsel-Bild, Einstieg, Erklärung, Wörter, ≥ 4 Übungen; zeigt den Blickwechsel und die roten Passivendungen im Präsens
+- [x] Musterseite 1.1 blickwechsel/passiv-praesens: Baukasten mit steine.yaml (neue Formen welle, fahne, oval), Bild-Script, Blickwechsel-Bild, Einstieg, Erklärung, Wörter, ≥ 4 Übungen; zeigt den Blickwechsel und die roten Passivendungen im Präsens
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite 1.0 blickwechsel/das-brauchst-du (recap futur-i); zeigt die Futurformen als Selbstcheck
+      Creator: Musterseite freigegeben. Die übrigen Seiten dürfen diesem Muster folgen. Für 1.2 legeris/legēris, -beris/-bitur gegen -ēris/-ētur; 2.1 ist gelobt worden/wurde gelobt annehmen, ist gelobt ablehnen, Futur II mit Perfekt-Variante; 2.3 Tempusregeln wie #534; 3.x zuerst Fehlvorstellung wird ermahnt aufdecken.
+- [x] Seite 1.0 blickwechsel/das-brauchst-du (recap futur-i); zeigt die Futurformen als Selbstcheck
 - [ ] Seite 1.2 blickwechsel/passiv-imperfekt-futur; zeigt Tempuszeichen + Passivendung, legeris/legēris
 - [ ] Seite 1.3 blickwechsel/fieri; zeigt die Formen und drei Lesarten von fierī
 - [ ] Seite 2.0 perfekt/das-brauchst-du (recap ppp, esse-und-posse, infinitiv-perfekt, aci-vorzeitig)
