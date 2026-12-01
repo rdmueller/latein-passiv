@@ -25,15 +25,99 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende der Klasse 9/10 (Latein als 2. Fremdsprache, 4. Lernjahr und später) sehen dieselbe Szene zweimal: einmal
+aus Sicht des Täters (Aktiv), einmal aus Sicht des Betroffenen (Passiv). Sie bilden, bestimmen und übersetzen
+danach alle Passivformen, fierī, die Infinitive Passiv, den AcI mit Infinitiv Passiv, Deponentien und Semideponentien.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: vom Orchestrator vor dem Start gesetzt; Seiten mit Erklärung und Übungen wie in den
+  Schwester-Apps #531 und #534.
+- Einheiten-App `subject: latein` (Karte: `explainerFocus: competency`), Stränge `formenlehre` und `satzlehre`; je Seite
+  ein Strang.
+- Bildsprache des Konjugationsbaukastens (#531) übernommen: Stamm blaues Rechteck, Perfektstamm dunkelblau,
+  Bindevokal grau, Tempuszeichen oranges Sechseck, Personalendung lila Pfeilstein, Infinitivendung magenta. Neu:
+  Passivendung rot (Pfeilstein mit Kerbe oben, damit Farbe **und** Form unterscheiden), PPP grüner Stein mit
+  abgesetzter KNG-Endung, esse-Form als eigenes Wort. Kamera-Symbol zeigt die Blickrichtung. (guess, aus den SVGs
+  der Live-Seite abgelesen)
+- passiv-praesensstamm auf zwei Seiten: Seite 1 führt den Blickwechsel, die roten Steine und den Täter im Ablativ am
+  Präsens ein; Seite 2 setzt die Tempuszeichen davor (Imperfekt, Futur, legeris/legēris). Grund: eine neue Idee je
+  Seite und höchstens 350 Wörter. (guess)
+- Futur II Passiv ist drin (Karte: iCan von passiv-perfektstamm nennt es). Infinitiv Futur Passiv (laudātum īrī) ist
+  nicht drin (Karte verlangt ihn nicht).
+- Rahmengeschichte: erfundene Schreiberin Livia (16) hält Neuigkeiten aus einer römischen Stadt auf einer
+  Nachrichtentafel fest; der „Blickwechsel“ ist ihre Kamera: Wen rückt die Meldung ins Bild? Kapitel 3: ein erfundener
+  Redner auf dem Forum (Deponentien: loquitur, hortātur). Keine historische Behauptung über eine reale Zeitung. (guess)
+- Eigene Übungs-Komponente `SteineTrennen` (Form in Steine zerlegen, wie die Trenn-Aufgabe in #531), weil kein
+  eingebauter Block Trennstriche in einer Form prüft. (guess; Quelltext von #531 beim Orchestrator erfragt)
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Fach, Stränge, Kompetenzen (Karte `map/latein.yaml`, lernapps/apps, Stand 2026-12-01)
+
+Einheiten-App, `subject: latein`. Alle sieben Kompetenzen Richtstufe 9-10, alle ohne App (Lücken).
+
+| Kapitel | Seite (Datei) | Kompetenz (Strang) | requires |
+|---|---|---|---|
+| 1 Wer etwas erleidet | `blickwechsel/das-brauchst-du` | recap: `futur-i` | – |
+| | `blickwechsel/passiv-praesens` | `passiv-praesensstamm` (formenlehre), Teil 1 | futur-i |
+| | `blickwechsel/passiv-imperfekt-futur` | `passiv-praesensstamm` (formenlehre), Teil 2 | futur-i |
+| | `blickwechsel/fieri` | `fieri` (formenlehre) | passiv-praesensstamm |
+| 2 Passiv im Perfekt | `perfekt/das-brauchst-du` | recap: `ppp`, `esse-und-posse`, `infinitiv-perfekt`, `aci-vorzeitig` | – |
+| | `perfekt/passiv-perfekt` | `passiv-perfektstamm` (formenlehre) | ppp, esse-und-posse, passiv-praesensstamm |
+| | `perfekt/infinitive-passiv` | `infinitive-passiv` (formenlehre) | passiv-perfektstamm, infinitiv-perfekt |
+| | `perfekt/aci-passiv` | `aci-passiv` (satzlehre) | aci-vorzeitig, infinitive-passiv |
+| 3 Verkleidete Verben | `verkleidet/deponentien` | `deponentien` (formenlehre) | passiv-perfektstamm |
+| | `verkleidet/semideponentien` | `semideponentien` (formenlehre) | deponentien |
+
+- Kapitel 3 braucht nichts von außen (passiv-perfektstamm steht in Kapitel 2): keine Wiederholungsseite.
+- Futur I (`futur-i`) übt keine Schwester-App (#531 hat kein Futur): Wiederholungsseite mit Tabelle -bō/-bis bzw.
+  -am/-ēs, sonst Link auf die Karte.
+- PPP (`ppp`) ist in #534 noch nicht gebaut: Die Wiederholung in Kapitel 2 zeigt die Bildung (4. Stammform, KNG wie
+  bonus, -a, -um); `passiv-perfekt` erklärt sie zusätzlich in zwei Sätzen, damit die Seite ohne Wiederholung trägt.
+- Täter mit ā/ab (Präpositionen mit Ablativ, #533) und Ablativ des Mittels (`ablativ-funktionen`, #533) sind keine
+  `requires` von passiv-praesensstamm; die Seite erklärt sie knapp im Text. (guess)
+
+### Wie Lernende hinkommen und welche Fehlvorstellung die Meldung fängt
+
+- passiv-praesensstamm (1): leiten aus dem Blickwechsel ab, dass das Objekt zum Subjekt wird und der Täter in den
+  Ablativ wandert; tauschen dann die lila gegen rote Endungen. Fehlvorstellung: Passiv = Vergangenheit („wird
+  gelobt“ als „lobte“); der Ablativ ā patre als Subjekt gelesen.
+- passiv-praesensstamm (2): setzen das Tempuszeichen aus dem Aktiv ein (-ba-, -bi-/-e-) und hängen rote Endungen an.
+  Fehlvorstellung: legeris (Präsens) = legēris (Futur); laudāberis falsch wie laudābiris.
+- fieri: sehen, dass fierī das Passiv von facere vertritt; wählen je Satz eine Lesart. Fehlvorstellung: fit immer
+  „wird“; fīunt als Aktiv „sie machen“.
+- passiv-perfektstamm: bauen aus zwei Steinen (PPP + esse) und stimmen das PPP mit dem Subjekt ab. Fehlvorstellung:
+  laudātus est = „ist gelobt“ (Zustand) oder „wird gelobt“ (Präsens wegen est); PPP ohne KNG.
+- infinitive-passiv: leiten Infinitiv Präsens Passiv aus -re → -rī, kons./gem. -ere → -ī ab; Infinitiv Perfekt Passiv
+  als PPP + esse. Fehlvorstellung: *legerī; Infinitiv Passiv als Aktiv übersetzt.
+- aci-passiv: wenden das Zeitverhältnis aus #534 an; PPP stimmt mit dem Subjektsakkusativ. Fehlvorstellung: captam
+  esse als „erobert zu sein“ (Zustand) statt „erobert worden ist“; KNG mit dem Subjekt des Kerns.
+- deponentien: erkennen rote Endungen und übersetzen trotzdem aktiv („verkleidet“: die Kamera zeigt den Täter).
+  Fehlvorstellung: hortātur = „er wird ermahnt“.
+- semideponentien: vergleichen Präsens (Aktivendungen) und Perfekt (PPP + esse) desselben Verbs. Fehlvorstellung:
+  ausus est = „er ist gewagt worden“.
+
+### Umfang
+
+- Drin: Indikativ Passiv aller Tempora (Präsens, Imperfekt, Futur I, Perfekt, Plusquamperfekt, Futur II) in allen
+  Konjugationen (a, e, kons., i, gemischt), fierī (Präsens, Imperfekt, Futur, Infinitiv, Perfekt factus sum),
+  Infinitiv Präsens und Perfekt Passiv, AcI mit Infinitiv Passiv (gleichzeitig, vorzeitig), Deponentien aus allen
+  Konjugationen, die vier Semideponentien audēre, gaudēre, solēre, cōnfīdere.
+- Nicht drin: Aktivformen (#531); PPP als Partizipialkonstruktion (#534); Konjunktiv (#536); Infinitiv Futur Passiv;
+  Imperativ Passiv/Deponens; Partizipien der Deponentien außer einem Satz zur aktiven Bedeutung des PPP.
+- Sprache: Deutsch, lateinische Beispiele mit Makrons. Kein Hören und Sprechen: für Latein gibt es keine Stimme
+  (README: nur en, fr, es, it); Aussprachehinweise als Text (restituiert).
+- Was die App nicht kann: Sie prüft nur Geschriebenes; eine nicht gelistete richtige Übersetzung zählt als falsch.
+
+### Quellen
+
+- Lernlandkarte `map/latein.yaml` (lernapps/apps, geklont am 2026-12-01): ids, iCan, requires – geprüft.
+- Live-Schwester-Apps, geöffnet: #531 (Seiten imperfekt, Bild-SVGs: Farben/Formen der Steine), #534
+  (aci/vorher-geschehen, aci/gestern-gemeldet: Zeitverhältnis, Tempus der Übersetzung), #533
+  (kasus/ablativ-funktionen) – geprüft.
+- Makrons und Stammformen jedes Lemmas: Wiktionary (de/en), in Code je Lemma, Liste im Content-Guide – noch offen.
+- Wikipedia (Hintergrund Nachrichten in Rom): HTTP 429, nicht geprüft; darum keine historische Behauptung im Text.
 
 ## Explore
 
@@ -44,35 +128,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Archetyp vom Orchestrator vor dem Start gesetzt) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -82,17 +166,25 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+Quelle: Bauauftrag des Orchestrators (Creator) zu lernapps/apps#535, wörtlich zitiert, wo in Anführungszeichen.
+
+- Goal: „Ich weiß, dass das Passiv dieselbe Handlung aus der Sicht des Betroffenen zeigt, und kann Passivformen und
+  Deponentien bilden, bestimmen und übersetzen.“
+- Learners: „Klasse 9/10“, „Latein ist die 2. Fremdsprache; 9-10 = 4. Lernjahr und später. Reflexionssprache Deutsch.“
+- Model and focus: „Der Konjugationsbaukasten von #531 … bekommt einen ‚Blickwechsel‘: dieselbe Szene zweimal, einmal
+  aus Sicht des Täters (Aktiv), einmal aus Sicht des Betroffenen (Passiv); ein Kamera-Symbol zeigt die Blickrichtung.“
+- Hurdles: „legeris (Präsens, kurzes e) gegen legēris (Futur)“; „laudātus est = ‚ist gelobt worden‘ / ‚wurde
+  gelobt‘ …, nicht ‚ist gelobt‘ (Zustandspassiv)“; Infinitiv „legī, capī“ statt *legerī; PPP-KNG mit dem Subjekt bzw.
+  Subjektsakkusativ; Deponentien „aktiv übersetzen“; Semideponentien „nur im Perfekt verkleidet“.
+- Content: ich schreibe ihn nach Karte, Bauauftrag und Schwester-Apps; kein Material des Creators.
+- Amount: „alle 9-10, daher erste Version = alle drei Kapitel“, 7 Bausteine.
+- Languages: Deutsch (Erklärung), Latein (Beispiele). (aus „Reflexionssprache Deutsch“)
+- Look and feel: fixed by the archetype.
+- Terms: „Begriffe der Schwester-Apps übernehmen“: Stein, Stamm, Perfektstamm, Bindevokal, Tempuszeichen,
+  Personalendung (#531); Kern, Baustein, andocken (#532); Subjektsakkusativ, gleichzeitig, vorzeitig, Zeitverhältnis
+  (#534). Neu aus dem Auftrag: Blickwechsel, Kamera, Täter, Betroffener, Passivendung, „verkleidete Verben“.
+- Finding the app: Passiv Latein, Deponentien, Semideponentien, fieri, AcI Passiv, Infinitiv Passiv, Klasse 9 10.
+  (guess)
 
 ## Plan
 
@@ -120,11 +212,55 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Entwurf, wird nach dem Ja in die Plan-Aufgaben übernommen.
+
+**Muster** (Kürzel für die Seitenliste):
+- W = `language-task` mode `write` mit `cue` (Form bilden: „laudāre · 3. Pers. Pl. · Imperfekt Passiv“), `accents: ok`.
+- T = `language-task` mode `table` (Formenreihe mit Lücken), nie direkt unter der gleichen Tabelle der Erklärung.
+- C = `language-task` mode `choice` (Lücke im lateinischen Satz, Ablenker = echte Nachbarformen).
+- Ü = `language-task` Übersetzung la → de mit allen gleichwertigen Varianten ausgeschrieben (Vorgangspassiv, „man“
+  wo passend; Perfekt: „wurde gelobt“ und „ist gelobt worden“), `mistakes` für Zustandspassiv/Aktiv-Lesart.
+- U = Umformen Aktiv ↔ Passiv („Blickwechsel“) als `write`.
+- Z = `matching` (Form ↔ Bestimmung oder Übersetzung, mit `distractors`).
+- E = `single-choice` mit `info` je Option; R = `true-false` mit `hint`; O = `ordering` (Steine/Wörter ordnen).
+- K = Komponente `SteineTrennen`: tippe zwischen die Steine (Stamm | Tempuszeichen | Passivendung), bei Perfekt Passiv
+  zwei Wörter; prüft die Trennstellen, `reason` nennt den falschen Stein; Aufgaben aus der Props-Liste per Seed.
+  Kann nicht prüfen, ob die Lernenden die Form verstehen – nur die Grenzen. Tastatur, `aria-live`, ≥ 44 px.
+
+**Bilder** (SVG von Hand, große Schrift, Legende Farbe + Form, bei 360 px lesbar):
+- „Blickwechsel“-Doppelbild: oben Szene mit Kamera auf den Täter (Aktivsatz in Steinen), unten Kamera auf den
+  Betroffenen (Passivsatz); Pfeil zeigt, wie Akkusativ → Nominativ und Nominativ → ā/ab + Ablativ wandert.
+  Lernhandlung: Sie verfolgen, welches Wort wohin wandert, und sagen dann selbst, wer im Passivsatz Subjekt ist.
+- Baukasten-Bilder je Seite: Stamm + (Tempuszeichen) + rote Passivendung; Perfekt: grüner PPP-Stein + esse-Wort;
+  Deponens: rote Endung mit „Maske“ und Kamera auf den Täter. Lernhandlung: Steine vergleichen, Unterschied benennen.
+- Zeitleiste für AcI Passiv im Stil von #534 (rote Marke Kern, blauer Punkt AcI-Handlung).
+
+**Daten:** keine `generated` (Formen hängen an Stammformen, Fehler sind sprachlich); Wörter in den `vocabulary`-
+Blöcken je Seite; Lemma-Liste mit Makrons im Content-Guide.
+
+**Seiten** (Einstieg → Wechsel → Belohnung → Geschichte; Übungen leicht → schwer):
+
+| Seite | Einstieg | Übungen | Belohnung / Geschichte |
+|---|---|---|---|
+| 1.0 recap futur-i | Selbstcheck: 2 Fragen zu vocābit/mittet | ≤ 2 | kein Setting |
+| 1.1 passiv-praesens | Zwei Meldungen, eine Szene: „Wer steht im Bild?“ (E) | Z, K, U, Ü, C | Livia schreibt die Meldung um; nächste Meldung von gestern |
+| 1.2 passiv-imperfekt-futur | „legeris oder legēris – wann?“ (E) | O, T, R (legeris), W, Ü | Tafel mit Ankündigungen für morgen |
+| 1.3 fieri | „Quid fit? – Was …?“ drei Lesarten (E) | Z, C, W, Ü | Gerücht auf dem Markt |
+| 2.0 recap ppp, esse, inf. perf., AcI vorzeitig | Selbstcheck je Kompetenz in einem Satz | ≤ 2 | kein Setting |
+| 2.1 passiv-perfekt | „laudātus est – ist gelobt?“ (E, Ablenker Zustandspassiv) | K, T (KNG), Z, Ü, W | Meldung vom Brand des Vortags |
+| 2.2 infinitive-passiv | Vier Infinitive: welcher ist passiv? (Z) | R (legī), W, C, Ü | Livia notiert, was getan werden muss |
+| 2.3 aci-passiv | „Nūntius dīcit urbem captam esse“ – wann erobert? (E) | Zeitleiste, Z, C (KNG), Ü, O | Bote auf dem Forum |
+| 3.1 deponentien | „hortātur – wer ermahnt?“ (E, Ablenker „wird ermahnt“) | Z, K, W, Ü, R | Redner auf dem Forum |
+| 3.2 semideponentien | audet vs. ausus est (E) | T, C, Ü, W; Abschluss-Rückblick | Livia wagt die letzte Meldung; Rückblick über die App |
+
+Jede Seite: Einstieg → Erklärung mit Bild → „Merke“ (Fehlvorstellung) → `vocabulary` → ≥ 4 Übungen, Mischung wechselt
+(keine Seite mit derselben Menge wie die Hälfte der anderen).
+
+**Wiederholungsseiten:** 1.0 (futur-i) und 2.0 (ppp, esse-und-posse, infinitiv-perfekt, aci-vorzeitig): je
+`recap: [latein/…]`, kein Setting, keine Figuren, ≤ 2 Übungen; Text nennt jede Kompetenz mit `name.de`.
+
+**Später:** neues Kapitel = Ordner unter `src/`, Seiten mit `competencies`, Bildsprache und Muster aus dem
+Content-Guide.
 
 ## Code
 
