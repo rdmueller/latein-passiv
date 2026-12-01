@@ -4,7 +4,7 @@
 // the parts made; the explainer draws "Prüfen", checks, gives the rule of the first wrong slot, the task number and
 // "Neue Aufgabe". The stone kinds (colour, shape, name) come from src/data/steine.yaml.
 // Taken over from latein-konjugation (#531, MIT, same author); new here are the shapes zacken, zackenspitze, fahne
-// and oval for the passive stones.
+// and oval for the passive stones, and the space before a form of esse in the live line.
 import { computed, ref, useId } from "vue";
 import { buchstaben, generate, parts } from "./Baukasten.ts";
 
@@ -69,7 +69,10 @@ const art = (id: string): Steinart =>
 const look = (id: string) => ({ background: art(id).farbe, color: art(id).schrift });
 
 const made = computed(() =>
-  task.value.modus === "bauen" ? chosen.value.map((c) => c ?? "…").join("") : parts(form.value, cuts.value).join(" | "),
+  task.value.modus === "bauen"
+    ? // a form of esse is a word of its own (perfect passive): a space before it
+      chosen.value.map((c, i) => (i > 0 && task.value.teile[i]?.art === "esse-form" ? " " : "") + (c ?? "…")).join("")
+    : parts(form.value, cuts.value).join(" | "),
 );
 const live = computed(() => props.deineForm.replace("{form}", made.value));
 

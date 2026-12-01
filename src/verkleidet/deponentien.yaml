@@ -54,6 +54,9 @@ blocks:
         text: >-
           Ein Deponens erkennst du im Wörterbuch an der Grundform mit Passivendung: *hortārī, hortor, hortātus sum*. Im
           Satz verrät es oft ein Akkusativobjekt: Ein echtes Passiv hat meist keins.
+      - type: definition
+        term: Deponens
+        explanation: Ein Verb mit (fast nur) passiven Formen, aber aktiver Bedeutung, zum Beispiel hortārī „ermahnen“. Mehrzahl Deponentien.
       - type: table
         caption: hortārī (ermahnen) im Präsens und Perfekt
         header: [Präsens, Perfekt]
@@ -232,6 +235,8 @@ blocks:
               - Da folgten viele Bürger dem Redner.
               - Viele Bürger folgten dann dem Redner.
               - Viele Bürger sind dann dem Redner gefolgt.
+              - Dann folgten dem Redner viele Bürger.
+              - Dann sind dem Redner viele Bürger gefolgt.
             mistakes:
               - answer: Dann sind viele Bürger vom Redner verfolgt worden.
                 message: sequī ist ein Deponens mit Akkusativ. ōrātōrem ist das Objekt. Wer folgt wem?

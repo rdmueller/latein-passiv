@@ -17,7 +17,7 @@ blocks:
           roten Passivendungen von der Seite davor und die Tempuszeichen des Aktivs.
       - type: single-choice
         id: wann-gelesen
-        text: Livia schreibt an Marcus. Wann wird der Brief gelesen?
+        text: Marcus hat seinem Lehrer einen Brief geschrieben. Livia schreibt ihm. Wann wird der Brief gelesen?
         material:
           - type: text
             text: |-
@@ -290,7 +290,7 @@ blocks:
             examples:
               accepted: [Die Schiffe wurden von den Soldaten erwartet, Von den Soldaten wurden die Schiffe erwartet.]
           - target: Templum mox aedificābitur.
-            source: Der Tempel wird bald (gebaut|erbaut) (werden |).
+            source: Der Tempel wird bald (gebaut|erbaut)( werden|).
             accepted:
               - Bald wird der Tempel gebaut werden.
               - Bald wird der Tempel gebaut.
@@ -309,4 +309,4 @@ blocks:
       - type: text
         text: >-
           Jetzt kann Livia über gestern, heute und morgen schreiben. Als Nächstes hört sie auf dem Markt ein Gerücht:
-          „Quid fit?“ Dafür braucht sie ein Verb mit aktiven Endungen, aber passiver Bedeutung.
+          „Quid fit?“ („Was geschieht?“). Dafür braucht sie ein Verb mit aktiven Endungen, aber passiver Bedeutung.

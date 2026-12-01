@@ -9,7 +9,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Am Fluss ist ein Mädchen ins Wasser gefallen, und Marcus hat es herausgezogen. Livia notiert es
+          Am Fluss ist ein Mädchen ins Wasser gefallen, und Marcus hat es herausgezogen. Marcus ist 17 und
+          wohnt in Livias Straße (auch er ist erfunden). Livia notiert es
           zweimal.
 
 
@@ -42,7 +43,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Am nächsten Tag lobt die ganze Stadt Marcus. Livia kann die Kamera auf den **Täter** richten, der etwas
+          Am nächsten Tag lobt das Volk Marcus. Livia kann die Kamera auf den **Täter** richten, der etwas
           tut, oder auf den **Betroffenen**, dem etwas geschieht. Wer im Bild ist, wird Subjekt.
           „Täter“ heißt hier nur: Er handelt, auch wenn er etwas Gutes tut.
       - type: figure
@@ -99,7 +100,8 @@ blocks:
           - type: text
             text: >-
               In der 1. Person Singular wird ‑ō zu ‑or (*laudor*). In der konsonantischen und der gemischten
-              Konjugation steht vor ‑ris der Bindevokal e (*reg|e|ris*, *cap|e|ris*); in diesen Konjugationen steht vor ‑ntur u, auch in der
+              Konjugation steht vor ‑ris der Bindevokal e (*reg|e|ris*, „du wirst gelenkt“, *cap|e|ris*, „du wirst gefangen“). In der
+              gemischten Konjugation gehört sonst das i zum Stamm (*capi|or*); vor ‑ris wird es zu e. in diesen Konjugationen steht vor ‑ntur u, auch in der
               i‑Konjugation (*audiuntur*).
           - type: text
             text: |-
@@ -112,7 +114,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "Aussprache: c wie k (*cadit* wie „kadit“), v wie w (*venit* wie „wenit“)."
+        text: "Aussprache: c wie k (*cadit*, „er fällt“, wie „kadit“), v wie w (*venit*, „er kommt“, wie „wenit“)."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -295,7 +297,7 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Discipulī ā magistrō monentur.
-            source: (Die |)Schüler werden (vom|von dem) Lehrer (ermahnt|gemahnt).
+            source: (Die |)Schüler werden (vom|von dem|durch den) Lehrer (ermahnt|gemahnt).
             accepted:
               - Vom Lehrer werden die Schüler ermahnt.
               - Vom Lehrer werden Schüler ermahnt.

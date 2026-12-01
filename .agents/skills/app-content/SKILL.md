@@ -82,6 +82,9 @@ mehr als 350 Wörter hätte.
 - Wiederholungsseiten (`das-brauchst-du`): Selbstcheck als Text („Kannst du das schon? …“) mit dem Namen jeder
   Kompetenz, eine Tabelle, höchstens zwei Übungen, keine Figuren, kein Setting.
 - Länge: höchstens 350 Wörter zum Lesen und 350 in Aufgaben je Seite.
+- **Marcus** (17, erfunden) wohnt in Livias Straße; er zieht auf `passiv-praesens` ein Mädchen aus dem Fluss und
+  schreibt auf `passiv-imperfekt-futur` seinem Lehrer. Andere Sätze verwenden für andere Personen andere Wörter
+  (fīlius, puer), nie den Namen Marcus.
 - Geschichte: **Livia** (16, erfunden) hält Neuigkeiten ihrer Stadt auf einer Nachrichtentafel am Forum fest. Ihre
   „Kamera“ ist die Wahl, wen eine Meldung ins Bild rückt: den Täter (Aktiv) oder den Betroffenen (Passiv). In
   Kapitel 3 hört sie einem erfundenen **Redner** auf dem Forum zu (mit Rolle eingeführt). Ort und Zeit bleiben
@@ -164,7 +167,7 @@ mehr als 350 Wörter hätte.
   Dieb) · magister, magistrī m (der Lehrer) · discipulus m (der Schüler) · nūntius m (der Bote) · epistula f (der
   Brief) · ā / ab + Abl. (von) · legere, lēgī, lēctum (lesen) · scrībere (schreiben) · terrēre (erschrecken) ·
   līberāre (befreien) · exspectāre (erwarten) · aedificāre (bauen) · nāvis f (das Schiff) · templum n (der Tempel) ·
-  mox (bald) · crās (morgen) · fierī, fīō (werden, geschehen, gemacht werden) · facere (machen, tun) · cēna f (das
+  mox (bald) · crās (morgen) · puer, puerī m (der Junge) · fīlius m (der Sohn) · fierī, fīō (werden, geschehen, gemacht werden) · facere (machen, tun) · cēna f (das
   Essen, die Mahlzeit) · servus m (der Sklave) · lībertus m (der Freigelassene) · clāmor, clāmōris m (das Geschrei,
   der Lärm) · dux, ducis m (der Anführer) · forum n (das Forum, der Marktplatz) · subitō (plötzlich) · magnus, -a, -um
   (groß) · quid? (was?) · vincere, vīcī, victum (besiegen) · urbs f (die Stadt) · oppidum n (die Stadt (kleiner),
@@ -177,7 +180,7 @@ mehr als 350 Wörter hätte.
   Gefahr) · tum (dann, da) · audēre, ausus sum (wagen) · gaudēre, gāvīsus sum (sich freuen) · solēre, solitus sum
   (gewohnt sein, pflegen) · cōnfīdere, cōnfīsus sum (vertrauen + Dat.) · interrogāre (fragen) · respondēre
   (antworten) · victōria f (der Sieg) · cotīdiē (täglich) · vōx, vōcis f (die Stimme). Im Erklärtext glossiert:
-  laudāre (loben), regere (lenken), dūcere (führen), puella, populus, flamma, dēlēre (zerstören), tuus, novus,
+  laudāre (loben), regere (lenken), dūcere (führen), venīre (kommen), cadere (fallen), puella, populus, flamma, dēlēre (zerstören), tuus, novus,
   Rōmānus.
 - Wikipedia zu Nachrichten im alten Rom: HTTP 429, nicht geprüft; darum keine historische Behauptung.
 
@@ -212,4 +215,8 @@ mehr als 350 Wörter hätte.
   passt (Prädikatsnomen oder Täter oder quid) (Fachprüfung ganze App).
 - „Die vier …“, „nur passive Formen“: keine Vollständigkeitsbehauptung ohne Beleg; „vier wichtige“, „fast nur“
   (Fachprüfung ganze App).
+- Baukasten: Bei PPP + esse setzt die Live-Zeile ein Leerzeichen vor die esse-Form (Anzeige in `Baukasten.vue`);
+  die Logik bleibt die von #531 (Lernenden-Check ganze App).
+- Jede Figur nur mit einer Rolle: Marcus ist überall derselbe; ein zweiter Mann im Satz heißt anders
+  (Lernenden-Check ganze App).
 - „Täter“ einmal je App erklären: wer handelt, auch wenn er etwas Gutes tut (Lernenden-Check 1.1).

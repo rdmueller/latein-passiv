@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Nach der Rede will Livia dem Redner eine Frage stellen. Sie zögert lange. Am Abend schreibt sie über sich
+          Nach der Rede will Livia dem Redner eine Frage stellen. Sie vertraut ihm, aber sie zögert lange. Am Abend schreibt sie über sich
           selbst auf die Tafel.
 
 
@@ -40,6 +40,9 @@ blocks:
         text: >-
           Einige Verben sind nur zur Hälfte verkleidet. Im Präsensstamm haben sie lila Aktivendungen, im Perfektstamm
           PPP und esse. Die Bedeutung ist immer aktiv. Sie heißen **Semideponentien** (semi: halb).
+      - type: definition
+        term: Semideponens
+        explanation: Ein Verb, das nur im Perfektstamm passive Formen hat und immer aktiv bedeutet, zum Beispiel audēre, ausus sum „wagen“.
       - type: figure
         image: images/verkleidet-semideponens.svg
         alt: >-

@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -104,6 +104,18 @@ Einheiten-App, `subject: latein`. Alle sieben Kompetenzen Richtstufe 9-10, alle 
   Fehlvorstellung: hortātur = „er wird ermahnt“.
 - semideponentien: vergleichen Präsens (Aktivendungen) und Perfekt (PPP + esse) desselben Verbs. Fehlvorstellung:
   ausus est = „er ist gewagt worden“.
+
+### Prüfungen der ganzen App (behoben)
+
+- Fachprüfung (31 Befunde): Lösungen in anderen Übungen, Merke oder Tabellen derselben Seite (fierī, Infinitive,
+  AcI, Semideponentien) ersetzt; fierī-Lesarten eindeutig; Makron laudā|bā|tur; Legende Bindevokal; weitere
+  Übersetzungen (falls, ohne Artikel, Synonyme); „vier wichtige“, „fast nur“; Rückmeldungen präzisiert.
+- Lernenden-Check: Marcus eingeführt (17, Nachbar) und nur in einer Rolle; Glossen (cadit, venit, regeris, dūcere,
+  vēnisse, Quid fit?, puer, cīvis, tum); Krieg auf der Perfekt-Seite eingeführt; Bote auf 2.2/2.3 gleich; Kern
+  erklärt; Leerzeichen bei PPP + esse im Baukasten; Glossar um Futur II, Deponens, Semideponens ergänzt; weitere
+  Übersetzungen. Nicht änderbar (Runtime): Link-Text der Wiederholung zeigt die id; Tabellen-Feedback nennt den
+  Zellinhalt; „Worum geht es?“ wiederholt das Intro (gewollt, recap-no-setting).
+- Während des Lernenden-Checks habe ich einmal neu gebaut; der Prüfer hat fierī und 1.2 danach neu gespielt.
 
 ### Umfang
 
@@ -312,9 +324,9 @@ Content-Guide.
 <!-- tasks: pages (9 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit

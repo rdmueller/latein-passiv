@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          In der Nacht hat es in der Stadt gebrannt. Am Morgen schreibt Livia, was geschehen ist. Ihre Meldung braucht
+          In der Nacht hat es in der Stadt gebrannt, und vor den Toren stehen Feinde. Am Morgen schreibt Livia, was geschehen ist. Ihre Meldung braucht
           eine Zeit der Vergangenheit, und zwar im Passiv: Den Täter kennt keiner.
 
 
@@ -61,6 +61,9 @@ blocks:
           - ["laudātus, -a, -um sum – ich bin gelobt worden", "laudātī, -ae, -a sumus – wir sind gelobt worden"]
           - ["laudātus, -a, -um es – du bist gelobt worden", "laudātī, -ae, -a estis – ihr seid gelobt worden"]
           - ["laudātus, -a, -um est – er, sie, es ist gelobt worden", "laudātī, -ae, -a sunt – sie sind gelobt worden"]
+      - type: definition
+        term: Futur II
+        explanation: Eine Zeit für etwas, das vor einem Punkt in der Zukunft abgeschlossen ist („er wird gelobt worden sein“).
       - type: note
         title: Merke
         blocks:
@@ -229,9 +232,11 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Multī cīvēs ā mīlitibus servātī sunt.
-            source: Viele Bürger (sind von (den |)Soldaten gerettet worden|wurden von (den |)Soldaten gerettet).
+            source: Viele Bürger wurden von (den |)Soldaten gerettet.
             accepted:
               - Von den Soldaten sind viele Bürger gerettet worden.
+              - Viele Bürger sind von den Soldaten gerettet worden.
+              - Viele Bürger sind von Soldaten gerettet worden.
               - Von den Soldaten wurden viele Bürger gerettet.
             mistakes:
               - answer: Viele Bürger sind von den Soldaten gerettet.

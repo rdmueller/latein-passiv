@@ -35,10 +35,10 @@ blocks:
   - type: text
     text: >-
       Der Infinitiv Perfekt Aktiv hat den Perfektstamm und ‑isse: *vocāv|isse*, „gerufen haben“. Im AcI zeigt er die
-      Vorzeitigkeit: *Nūntius dīcit Mārcum vēnisse.* – „Der Bote sagt, dass Marcus gekommen ist.“
+      Vorzeitigkeit: *Nūntius dīcit Mārcum vēnisse* (venīre: kommen). – „Der Bote sagt, dass Marcus gekommen ist.“
   - type: single-choice
     id: ppp-kng
-    text: Welches PPP passt zu urbs (die Stadt, Femininum)?
+    text: Welches PPP passt zu urbs (die Stadt)?
     options:
       - text: vocātus
         correct: false

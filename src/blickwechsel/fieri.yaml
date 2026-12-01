@@ -78,7 +78,7 @@ blocks:
               - fīmus und fītis (in Klammern) kommen selten vor.
               - Imperfekt und Futur I bildet fierī wie audīre (audiēbam, audiam, audiēs): mit langem ī vor dem Tempuszeichen.
               - Der Infinitiv heißt fierī, „werden, geschehen, gemacht werden“.
-              - Im Perfekt leiht sich fierī die Form von facere: factum est, „es ist geschehen“. Das Perfekt Passiv lernst du in Kapitel 2.
+              - Im Perfekt leiht sich fierī die Form von facere: factum est, „es ist geschehen“. Das Perfekt Passiv lernst du im nächsten Kapitel.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -119,8 +119,20 @@ blocks:
             forms: [forī]
             gender: n
             source: das Forum, der Marktplatz
-          - target: subitō
-            source: plötzlich
+          - target: puer
+            forms: [puerī]
+            gender: m
+            source: der Junge
+          - target: fīlius
+            forms: [fīliī]
+            gender: m
+            source: der Sohn
+          - target: cīvis
+            forms: [cīvis]
+            gender: m
+            source: der Bürger
+          - target: tum
+            source: dann, da
           - target: magnus
             forms: [magna, magnum]
             source: groß
@@ -136,8 +148,8 @@ blocks:
         pairs:
           - { left: Puer magnus fit., right: Der Junge wird groß. }
           - { left: Clāmor ā cīvibus fit., right: Lärm wird von den Bürgern gemacht. }
-          - { left: Mārcus mīles fit., right: Marcus wird Soldat. }
-        distractors: [Marcus macht einen Soldaten., Der Junge macht groß.]
+          - { left: Fīlius mīles fit., right: Der Sohn wird Soldat. }
+        distractors: [Der Sohn macht einen Soldaten., Der Junge macht groß.]
         explanation: >-
           Mit einem zweiten Nominativ (magnus, mīles) heißt fit „wird“. Mit einem Täter (ā cīvibus, cīvis: der Bürger)
           heißt es „wird gemacht“.
@@ -187,7 +199,7 @@ blocks:
           - text: wird
             correct: false
             info: „wird“ passt, wenn ein zweiter Nominativ dabeisteht. Hier steht keiner.
-          - text: wird gemacht (gebaut)
+          - text: wird gebaut
             correct: true
             info: ā cīvibus nennt den Täter. Dann heißt fit „wird gemacht“, hier besser „wird gebaut“.
           - text: geschieht
@@ -217,7 +229,7 @@ blocks:
                 - Was geschieht auf dem Marktplatz
                 - Was passiert auf dem Forum?
           - target: Lībertus dux fit.
-            source: Der Freigelassene wird (der |ein |)Anführer.
+            source: (Der Freigelassene|Ein Freigelassener) wird (der |ein |zum |)Anführer.
             accepted: [Der Freigelassene wird zum Anführer gemacht.]
             mistakes:
               - answer: Der Freigelassene wird vom Anführer gemacht.

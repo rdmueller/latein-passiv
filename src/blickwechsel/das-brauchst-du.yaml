@@ -22,10 +22,10 @@ blocks:
     text: >-
       In der a‑ und e‑Konjugation steht das Tempuszeichen ‑bi‑ (vor ‑ō nur ‑b‑, vor ‑nt ‑bu‑). In der
       konsonantischen, i‑ und gemischten Konjugation zeigt ein e das Futur, in der 1. Person Singular ein a:
-      *audiam*, *audiēs*, *capiet*.
+      *audiam*, *audiēs*, *capiet* (audīre: hören; capere: fangen).
   - type: single-choice
     id: futur-erkennen
-    text: Welche Form steht im Futur I?
+    text: Welche Form von dūcere (führen) steht im Futur I?
     options:
       - text: dūcit
         correct: false

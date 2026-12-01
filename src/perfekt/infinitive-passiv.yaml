@@ -41,7 +41,8 @@ blocks:
           Der Infinitiv Präsens Passiv hat eine rote Infinitivendung. In der a‑, e‑ und i‑Konjugation wird aus ‑re ein
           ‑rī: *laudārī*, *monērī*, *audīrī*. In der konsonantischen und der gemischten Konjugation steht nur ‑ī am
           Stamm, ohne r: *regī*, *capī*. Der Infinitiv Perfekt Passiv besteht wie das Perfekt Passiv aus zwei Wörtern:
-          PPP und esse.
+          PPP und esse. Den gestreiften Perfektstamm und die magenta Infinitivendung kennst du aus dem Aktiv
+          (laudāv|isse).
       - type: figure
         image: images/baukasten-infinitiv-passiv.svg
         alt: >-
@@ -167,7 +168,7 @@ blocks:
                 - { art: esse-form, text: esse, platz: Form von esse }
               wahl:
                 - [clausum, clausam, clausōs]
-                - [esse, fuisse]
+                - [esse, est]
               regeln:
                 - Das PPP richtet sich nach portam. Welches Genus und welcher Kasus?
                 - Auch im Infinitiv Perfekt Passiv steht ein Infinitiv. Welche Form von esse ist das?
@@ -218,7 +219,7 @@ blocks:
             examples:
               accepted: [Die Kinder müssen gerettet werden, Man muss die Kinder retten.]
           - target: Nāvēs mittī nōn possunt.
-            source: Die Schiffe können nicht (geschickt|losgeschickt|ausgesandt|gesandt|verschickt) werden.
+            source: Die Schiffe können nicht (geschickt|losgeschickt|ausgesandt|gesandt|gesendet|verschickt) werden.
             accepted:
               - Man kann die Schiffe nicht schicken.
               - Man kann die Schiffe nicht losschicken.
@@ -231,5 +232,5 @@ blocks:
               accepted: [Die Schiffe können nicht geschickt werden, Man kann die Schiffe nicht schicken.]
       - type: text
         text: >-
-          Livias Liste steht. Da kommt ein Bote auf das Forum und meldet, was in der Nacht geschehen ist. Seine Meldung
+          Livias Liste steht. Da kommt ein Bote aus einer Stadt in der Nähe auf das Forum und meldet, was dort geschehen ist. Seine Meldung
           ist ein AcI, mit einem Infinitiv Passiv.
