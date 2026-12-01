@@ -399,6 +399,34 @@ const figures: Record<string, () => string> = {
       ["stamm", "tempus", "passiv-endung"],
       "Imperfekt und Futur Passiv von laudāre und regere aus Steinen",
     ),
+  "baukasten-passiv-perfekt": () =>
+    formRows(
+      560,
+      "Zwei Steine: PPP und esse",
+      [
+        {
+          label: "Perfekt",
+          rows: [
+            { pieces: [[s("ppp", "laudātus")], [s("esse-form", "est")]], de: "er ist gelobt worden, er wurde gelobt" },
+            { pieces: [[s("ppp", "laudāta")], [s("esse-form", "est")]], de: "sie ist gelobt worden, sie wurde gelobt" },
+            {
+              pieces: [[s("ppp", "laudātī")], [s("esse-form", "sunt")]],
+              de: "sie sind gelobt worden, sie wurden gelobt",
+            },
+          ],
+        },
+        {
+          label: "Plusquamperfekt",
+          rows: [{ pieces: [[s("ppp", "laudātus")], [s("esse-form", "erat")]], de: "er war gelobt worden" }],
+        },
+        {
+          label: "Futur II",
+          rows: [{ pieces: [[s("ppp", "laudātus")], [s("esse-form", "erit")]], de: "er wird gelobt worden sein" }],
+        },
+      ],
+      ["ppp", "esse-form"],
+      "Perfekt, Plusquamperfekt und Futur II Passiv von laudāre aus PPP und esse",
+    ),
 };
 
 const only = process.argv.slice(2);

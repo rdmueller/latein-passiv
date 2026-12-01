@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Zwei Steine: Perfekt, Plusquamperfekt und Futur II Passiv"
+description: Das Passiv im Perfektstamm aus PPP und einer Form von esse. Das PPP passt sich dem Subjekt an.
+competencies: [passiv-perfektstamm]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Brand in der Nacht
+    blocks:
+      - type: text
+        text: >-
+          In der Nacht hat es in der Stadt gebrannt. Am Morgen schreibt Livia, was geschehen ist. Ihre Meldung braucht
+          eine Zeit der Vergangenheit, und zwar im Passiv: Den Täter kennt keiner.
+
+
+          Nach dieser Seite kannst du Perfekt, Plusquamperfekt und Futur II Passiv aus PPP und esse bilden, erkennen
+          und übersetzen. Du brauchst dafür das Passiv im Präsensstamm und das PPP.
+      - type: single-choice
+        id: brand-meldung
+        text: Wie übersetzt du Livias Meldung?
+        material:
+          - type: text
+            text: "*Templum flammīs dēlētum est.* (dēlēre, dēleō, dēlēvī, dēlētum: zerstören)"
+        options:
+          - text: Der Tempel ist durch Flammen zerstört worden.
+            correct: true
+            info: dēlētum est ist Perfekt Passiv. Das Zerstören ist geschehen, in der Vergangenheit.
+          - text: Der Tempel ist durch Flammen zerstört.
+            correct: false
+            info: „ist zerstört“ beschreibt nur den Zustand jetzt. Livia meldet aber, was in der Nacht geschehen ist.
+          - text: Der Tempel wird durch Flammen zerstört.
+            correct: false
+            info: „wird zerstört“ ist Präsens. Das hieße dēlētur.
+        explanation: Das Perfekt Passiv übersetzt du mit „ist … worden“ oder mit „wurde …“.
+  - type: section
+    id: baukasten
+    title: Zwei Steine statt einem
+    blocks:
+      - type: text
+        text: >-
+          Im Perfektstamm hat das Passiv keine roten Endungen. Es besteht aus zwei Wörtern: dem **PPP** (Partizip
+          Perfekt Passiv, brauner Stein) und einer Form von esse (weißes Oval). Das PPP bildest du aus der 4.
+          Stammform: laudātum → laudātus, laudāta, laudātum. Es wird dekliniert wie bonus, bona, bonum.
+      - type: figure
+        image: images/baukasten-passiv-perfekt.svg
+        alt: >-
+          Formen aus einem braunen PPP-Stein und einem weißen Oval. Perfekt: laudātus est, laudāta est, laudātī sunt.
+          Plusquamperfekt: laudātus erat. Futur II: laudātus erit. Darunter die deutschen Übersetzungen.
+        caption: Vergleiche die drei Zeiten. Welcher Stein ändert sich, welcher bleibt?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Die Form von esse zeigt die Zeit: Präsens für das Perfekt (*est*), Imperfekt für das Plusquamperfekt
+          (*erat*), Futur für das Futur II (*erit*). Das PPP stimmt in Kasus, Numerus und Genus mit dem Subjekt
+          überein: *Mārcus laudātus est*, *puella laudāta est*, *puerī laudātī sunt*, *verbum laudātum est*.
+      - type: table
+        caption: laudāre im Perfekt Passiv
+        header: [Singular, Plural]
+        rows:
+          - ["laudātus, -a, -um sum – ich bin gelobt worden", "laudātī, -ae, -a sumus – wir sind gelobt worden"]
+          - ["laudātus, -a, -um es – du bist gelobt worden", "laudātī, -ae, -a estis – ihr seid gelobt worden"]
+          - ["laudātus, -a, -um est – er, sie, es ist gelobt worden", "laudātī, -ae, -a sunt – sie sind gelobt worden"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |-
+              - *laudātus est* heißt „er ist gelobt worden“ oder „er wurde gelobt“. „er ist gelobt“ wäre nur ein Zustand: Das *est* ist hier Teil der Vergangenheitsform.
+              - *laudātus erat* heißt „er war gelobt worden“.
+              - Das Futur II (*laudātus erit*) sagt, dass etwas vor einem Punkt in der Zukunft abgeschlossen ist: „er wird gelobt worden sein“. Im Deutschen sagst du dafür oft das Perfekt: „wenn er gelobt worden ist“.
+              - Futur von esse: erō, eris, erit, erimus, eritis, erunt.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Bei jedem Verb steht die 4. Stammform: Aus ihr bildest du das PPP. Aussprache: v wie w."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: capere
+            forms: [capiō, cēpī, captum]
+            source: fangen, ergreifen, erobern
+          - target: vincere
+            forms: [vincō, vīcī, victum]
+            source: besiegen
+          - target: mittere
+            forms: [mittō, mīsī, missum]
+            source: schicken
+          - target: servāre
+            forms: [servō, servāvī, servātum]
+            source: retten
+          - target: vocāre
+            forms: [vocō, vocāvī, vocātum]
+            source: rufen
+          - target: urbs
+            forms: [urbis]
+            gender: f
+            source: die Stadt
+          - target: oppidum
+            forms: [oppidī]
+            gender: n
+            source: die Stadt (kleiner), die Festung
+          - target: hostis
+            forms: [hostis]
+            gender: m
+            source: der Feind
+          - target: cīvis
+            forms: [cīvis]
+            gender: m
+            source: der Bürger
+          - target: multus
+            forms: [multa, multum]
+            source: viel; Plural viele
+          - target: sī
+            source: wenn, falls
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: baukasten-perfekt
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          hinweis: Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich.
+          zuViele: Die Form hat nur {n} Steine. Nimm einen Trennstrich weg.
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue: Die Stadt ist erobert worden. (urbs …)"
+              teile:
+                - { art: ppp, text: capta, platz: PPP }
+                - { art: esse-form, text: est, platz: Form von esse }
+              wahl:
+                - [captus, capta, captum]
+                - [est, erat, erit]
+              regeln:
+                - Das PPP richtet sich nach dem Subjekt. Welches Genus hat urbs?
+                - „ist … worden“ ist Perfekt. Welche Zeit von esse gehört dazu?
+            - modus: bauen
+              auftrag: "Baue: Die Feinde waren besiegt worden. (hostēs …)"
+              teile:
+                - { art: ppp, text: victī, platz: PPP }
+                - { art: esse-form, text: erant, platz: Form von esse }
+              wahl:
+                - [victus, victī, victa]
+                - [sunt, erant, erunt]
+              regeln:
+                - hostēs ist maskulin und Plural. Welches PPP passt?
+                - „waren … worden“ ist Plusquamperfekt. Welche Zeit von esse gehört dazu?
+            - modus: bauen
+              auftrag: "Baue: Die Stadt (oppidum) wird gerettet worden sein."
+              teile:
+                - { art: ppp, text: servātum, platz: PPP }
+                - { art: esse-form, text: erit, platz: Form von esse }
+              wahl:
+                - [servātus, servāta, servātum]
+                - [est, erat, erit]
+              regeln:
+                - oppidum ist ein Neutrum. Welches PPP passt?
+                - „wird … worden sein“ ist Futur II. Welche Zeit von esse gehört dazu?
+            - modus: bauen
+              auftrag: "Baue: Die Mädchen sind gerufen worden. (puellae …)"
+              teile:
+                - { art: ppp, text: vocātae, platz: PPP }
+                - { art: esse-form, text: sunt, platz: Form von esse }
+              wahl:
+                - [vocātī, vocātae, vocāta]
+                - [sunt, erant, est]
+              regeln:
+                - puellae ist Femininum Plural. Welches PPP passt?
+                - Das Subjekt steht im Plural, und gefragt ist das Perfekt.
+        examples:
+          accepted:
+            - { answer: [capta, est], seed: 1 }
+            - { answer: [victī, erant], seed: 2 }
+          rejected:
+            - { answer: [captus, est], seed: 1 }
+            - { answer: [victī, sunt], seed: 2 }
+      - type: matching
+        id: zeiten-zuordnen
+        text: Welche Übersetzung passt? Ordne zu.
+        pairs:
+          - { left: missus est, right: er ist geschickt worden }
+          - { left: missus erat, right: er war geschickt worden }
+          - { left: missus erit, right: er wird geschickt worden sein }
+          - { left: mittitur, right: er wird geschickt }
+        distractors: [er ist geschickt, er schickte]
+        explanation: >-
+          Die Form von esse zeigt die Zeit: est Perfekt, erat Plusquamperfekt, erit Futur II. „er ist geschickt“ wäre
+          nur ein Zustand.
+      - type: language-task
+        id: formen-bilden
+        languages: { source: de, target: la }
+        task: Bilde die Form im Passiv. Das PPP passt zum Subjekt in Klammern. Längenzeichen musst du nicht schreiben.
+        form: { accents: ok, case: ok }
+        items:
+          - cue: "vincere · Perfekt · (mīlitēs) sie"
+            target: victī sunt
+            mistakes:
+              - answer: victus est
+                message: mīlitēs ist Plural. Passen PPP und esse zum Subjekt?
+              - answer: vicerunt
+                message: vīcērunt ist Aktiv, „sie haben besiegt“. Gesucht ist PPP + esse.
+          - cue: "capere · Plusquamperfekt · (urbs) sie"
+            target: capta erat
+            mistakes:
+              - answer: captus erat
+                message: urbs ist ein Femininum. Welche Endung braucht das PPP?
+              - answer: capta est
+                message: est zeigt das Perfekt. Welche Form von esse braucht das Plusquamperfekt?
+          - cue: "mittere · Futur II · (epistula) sie"
+            target: missa erit
+            mistakes:
+              - answer: missa erat
+                message: erat zeigt das Plusquamperfekt. Welche Form von esse braucht das Futur II?
+      - type: language-task
+        id: meldungen-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze Livias Meldungen über die Nacht ins Deutsche.
+        form: { case: hint, punctuation: ok }
+        items:
+          - target: Multī cīvēs ā mīlitibus servātī sunt.
+            source: Viele Bürger (sind von den Soldaten gerettet worden|wurden von den Soldaten gerettet).
+            accepted:
+              - Von den Soldaten sind viele Bürger gerettet worden.
+              - Von den Soldaten wurden viele Bürger gerettet.
+            mistakes:
+              - answer: Viele Bürger sind von den Soldaten gerettet.
+                message: „sind gerettet“ ist nur ein Zustand. Was fehlt, damit es ein Vorgang in der Vergangenheit ist?
+              - answer: Viele Bürger werden von den Soldaten gerettet.
+                message: servātī sunt ist Perfekt, keine Präsensform. Welche Zeit braucht das Deutsche?
+              - answer: Viele Bürger haben die Soldaten gerettet.
+                message: servātī sunt ist Passiv. Wer rettet hier wen?
+            examples:
+              accepted:
+                [Viele Bürger wurden von den Soldaten gerettet, Viele Bürger sind von den Soldaten gerettet worden.]
+          - target: Sī hostēs victī erunt, Līvia epistulam scrībet.
+            source: Wenn die Feinde besiegt worden (sind|sein werden), (wird Livia einen Brief schreiben|schreibt Livia einen Brief).
+            accepted:
+              - Livia wird einen Brief schreiben, wenn die Feinde besiegt worden sind.
+              - Livia schreibt einen Brief, wenn die Feinde besiegt worden sind.
+            mistakes:
+              - answer: Wenn die Feinde besiegt waren, schrieb Livia einen Brief.
+                message: erunt ist Futur von esse. Liegt das Besiegen in der Vergangenheit oder vor einem Punkt in der Zukunft?
+              - answer: Wenn die Feinde besiegt werden, wird Livia einen Brief schreiben.
+                message: victī erunt ist Futur II. Ist das Besiegen schon abgeschlossen, wenn Livia schreibt?
+            examples:
+              accepted:
+                - Wenn die Feinde besiegt worden sind, wird Livia einen Brief schreiben.
+                - Wenn die Feinde besiegt worden sind, schreibt Livia einen Brief
+      - type: text
+        text: >-
+          Livias Meldung über den Brand ist fertig. Als Nächstes notiert sie, was jetzt getan werden muss. Dafür braucht
+          sie Infinitive im Passiv.
