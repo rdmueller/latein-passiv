@@ -235,37 +235,91 @@ const wort = (t: string): Piece => ({ art: "wort", text: t });
 
 // ---- figures ----
 
+interface BlickZeile {
+  /** the camera's label, e.g. "Kamera auf den Täter (Aktiv)" */
+  label: string;
+  de: string;
+  /** the words of the sentence; the first is the subject; each word is a list of pieces */
+  words: Piece[][];
+  /** per word its number (badge), or "" */
+  badges: string[];
+}
+
+/** Two sentences of one event, each with the camera on its subject: the view change. */
+function blickwechsel(title: string, rows: BlickZeile[], kinds: string[], svgTitle: string): string {
+  let b = text(16, 40, title, 28, 700);
+  let y = 150;
+  for (const row of rows) {
+    let x = 24;
+    let first = 0;
+    row.words.forEach((w, i) => {
+      const made = word(x, y, w);
+      if (i === 0) {
+        first = made.w;
+        b += viewfinder(x, y, made.w, H);
+      }
+      b += made.svg;
+      const n = row.badges[i];
+      if (n) b += badge(x + made.w, y, n);
+      x += made.w + 20;
+    });
+    b += cameraDown(24 + first / 2, y - 10) + text(150, y - 46, row.label, 24, 700) + text(150, y - 16, row.de, 24);
+    y += H + 100;
+  }
+  y -= 60;
+  b += viewfinder(26, y + 2, 44, 26) + text(86, y + 24, "Sucherecken: Die Kamera zeigt das Subjekt.", 24);
+  b += badge(60, y + 50, "1") + text(86, y + 66, "Gleiche Zahl: dasselbe Wort, anderer Kasus", 24);
+  y += 84;
+  for (const k of kinds) {
+    b += legend(24, y, k, LEGEND[k] ?? k);
+    y += 40;
+  }
+  const width = Math.max(600, ...rows.map((r) => 170 + r.de.length * 12));
+  return svg(width, y + 50, svgTitle, b);
+}
+
 const figures: Record<string, () => string> = {
-  "blickwechsel-praesens": () => {
-    let b = text(16, 40, "Ein Ereignis, zwei Blickrichtungen", 28, 700);
-    // row 1: active, the camera above the subject
-    const y1 = 150;
-    const a1 = word(24, y1, [wort("Populus")]);
-    const a2 = word(24 + a1.w + 20, y1, [wort("Mārcum")]);
-    const a3 = word(24 + a1.w + a2.w + 40, y1, [s("stamm", "lauda"), s("endung", "t")]);
-    b += cameraDown(24 + a1.w / 2, y1 - 10) + text(150, 104, "Kamera auf den Täter (Aktiv)", 24, 700);
-    b += text(150, 134, "Das Volk lobt Marcus.", 24);
-    b += viewfinder(24, y1, a1.w, H) + a1.svg + a2.svg + a3.svg;
-    b += badge(24 + a1.w, y1, "1") + badge(24 + a1.w + 20 + a2.w, y1, "2");
-    // row 2: passive
-    const y2 = 306;
-    const p1 = word(24, y2, [wort("Mārcus")]);
-    const p2 = word(24 + p1.w + 20, y2, [wort("ā populō")]);
-    const p3 = word(24 + p1.w + p2.w + 40, y2, [s("stamm", "laudā"), s("passiv-endung", "tur")]);
-    b += cameraDown(24 + p1.w / 2, y2 - 10) + text(150, 260, "Kamera auf den Betroffenen (Passiv)", 24, 700);
-    b += text(150, 290, "Marcus wird vom Volk gelobt.", 24);
-    b += viewfinder(24, y2, p1.w, H) + p1.svg + p2.svg + p3.svg;
-    b += badge(24 + p1.w, y2, "2") + badge(24 + p1.w + 20 + p2.w, y2, "1");
-    // legend
-    const y = y2 + H + 40;
-    b += viewfinder(26, y + 2, 44, 26) + text(86, y + 24, "Sucherecken: Die Kamera zeigt das Subjekt.", 24);
-    b += badge(60, y + 50, "1") + text(86, y + 66, "Gleiche Zahl: dasselbe Wort, anderer Kasus", 24);
-    b += legend(24, y + 84, "wort", "Wort (weiß, grauer Rahmen)");
-    b += legend(24, y + 124, "stamm", "Stamm (blau, Rechteck)");
-    b += legend(24, y + 164, "endung", "Personalendung (lila, Kerbe links)");
-    b += legend(24, y + 204, "passiv-endung", "Passivendung (rot, Zacken links)");
-    return svg(600, y + 290, "Blickwechsel: Populus Mārcum laudat. – Mārcus ā populō laudātur.", b);
-  },
+  "blickwechsel-praesens": () =>
+    blickwechsel(
+      "Ein Ereignis, zwei Blickrichtungen",
+      [
+        {
+          label: "Kamera auf den Täter (Aktiv)",
+          de: "Das Volk lobt Marcus.",
+          words: [[wort("Populus")], [wort("Mārcum")], [s("stamm", "lauda"), s("endung", "t")]],
+          badges: ["1", "2", ""],
+        },
+        {
+          label: "Kamera auf den Betroffenen (Passiv)",
+          de: "Marcus wird vom Volk gelobt.",
+          words: [[wort("Mārcus")], [wort("ā populō")], [s("stamm", "laudā"), s("passiv-endung", "tur")]],
+          badges: ["2", "1", ""],
+        },
+      ],
+      ["wort", "stamm", "endung", "passiv-endung"],
+      "Blickwechsel: Populus Mārcum laudat. – Mārcus ā populō laudātur.",
+    ),
+
+  "blickwechsel-fieri": () =>
+    blickwechsel(
+      "facere und fierī: ein Ereignis",
+      [
+        {
+          label: "Kamera auf den Täter (Aktiv)",
+          de: "Die Sklaven machen das Essen.",
+          words: [[wort("Servī")], [wort("cēnam")], [s("stamm", "faci"), s("bindevokal", "u"), s("endung", "nt")]],
+          badges: ["1", "2", ""],
+        },
+        {
+          label: "Kamera auf den Betroffenen (Passiv)",
+          de: "Das Essen wird von den Sklaven gemacht.",
+          words: [[wort("Cēna")], [wort("ā servīs")], [s("stamm", "fi"), s("endung", "t")]],
+          badges: ["2", "1", ""],
+        },
+      ],
+      ["wort", "stamm", "bindevokal", "endung"],
+      "Blickwechsel: Servī cēnam faciunt. – Cēna ā servīs fit.",
+    ),
 
   "baukasten-passiv-praesens": () => {
     let b = text(16, 40, "Rote Steine für das Passiv", 28, 700);
