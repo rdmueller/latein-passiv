@@ -2,3 +2,13 @@
 title: Wer etwas erleidet
 summary: Dieselbe Szene aus zwei Blickrichtungen. Das Passiv im Präsens, Imperfekt und Futur, dazu fierī.
 pages: [das-brauchst-du, passiv-praesens, passiv-imperfekt-futur, fieri]
+selfAssessment:
+  pages:
+    - exercises:
+        - /blickwechsel/passiv-praesens/#formen-zuordnen
+        - /blickwechsel/passiv-praesens/#baukasten-passiv
+        - /blickwechsel/passiv-imperfekt-futur/#baukasten-zeiten
+    - exercises:
+        - /blickwechsel/passiv-imperfekt-futur/#formen-bilden
+        - /blickwechsel/fieri/#lesart-zuordnen
+        - /blickwechsel/fieri/#fieri-formen

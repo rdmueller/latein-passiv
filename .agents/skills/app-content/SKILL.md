@@ -192,8 +192,10 @@ mehr als 350 Wörter hätte.
 3. Seiten nach „Content structure“, Übungen nach „Exercise patterns“; neue Steinart nur als Datensatz in
    `src/data/steine.yaml` (neue Form: Fall in `scripts/baukasten.ts` und Klasse `.baukasten-form-<form>` in
    `src/components/Baukasten.vue`).
-4. Jedes neue Lemma in Wiktionary prüfen und unter „Sources“ ergänzen.
-5. `node scripts/baukasten.ts`, `npx vp build`, `npx --no -- lernapps check`, Commit.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt
+   (heute: zwei je Lernseite, Schritte zu zwei oder drei Übungen).
+5. Jedes neue Lemma in Wiktionary prüfen und unter „Sources“ ergänzen.
+6. `node scripts/baukasten.ts`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
