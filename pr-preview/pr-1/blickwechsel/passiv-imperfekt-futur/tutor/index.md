@@ -107,11 +107,11 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 - Aufgabe `meldungen-uebersetzen` (unten)
 
-Jetzt kann Livia über gestern, heute und morgen schreiben. Als Nächstes hört sie auf dem Markt ein Gerücht: „Quid fit?“ („Was geschieht?“). Dafür braucht sie ein Verb mit aktiven Endungen, aber passiver Bedeutung.
+Jetzt kann Livia über gestern, heute und morgen schreiben. Als Nächstes hört sie auf dem Markt ein Gerücht: „Quid fit?“ Dafür braucht sie ein Verb mit aktiven Endungen, aber passiver Bedeutung.
 
 ### Aufgabe wann-gelesen
 
-- Aufgabe: Marcus hat seinem Lehrer einen Brief geschrieben. Livia schreibt ihm. Wann wird der Brief gelesen?
+- Aufgabe: Marcus hat seinem Lehrer einen Brief geschrieben. Livia schreibt Marcus. Wann wird der Brief gelesen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ später – Das ē vor der roten Endung ist das Futurzeichen der konsonantischen Konjugation.
@@ -209,7 +209,7 @@ Nr. | Auftrag | Lösung | F1
 1. Nāvēs ā mīlitibus exspectābantur. → Die Schiffe wurden von den Soldaten erwartet. (auch richtig: Die Schiffe wurden von Soldaten erwartet.; Von den Soldaten wurden die Schiffe erwartet.; Die Schiffe sind von den Soldaten erwartet worden.; Schiffe wurden von Soldaten erwartet.)
      - Die Schiffe erwarteten die Soldaten.: exspectābantur hat eine rote Endung. Wer erwartet hier, und wer wird erwartet?
      - Die Schiffe werden von den Soldaten erwartet.: ‑ba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
-2. Templum mox aedificābitur. → Der Tempel wird bald gebaut werden. (auch richtig: Der Tempel wird bald gebaut.; Der Tempel wird bald erbaut werden.; Der Tempel wird bald erbaut.; Bald wird der Tempel gebaut werden.; Bald wird der Tempel gebaut.; Man wird den Tempel bald bauen.; Man baut den Tempel bald.; Bald wird man den Tempel bauen.; Bald wird der Tempel erbaut werden.)
+2. Templum mox aedificābitur. → Der Tempel wird bald gebaut werden. (auch richtig: Der Tempel wird bald gebaut.; Der Tempel wird bald erbaut werden.; Der Tempel wird bald erbaut.; Bald wird der Tempel gebaut werden.; Bald wird der Tempel gebaut.; Man wird den Tempel bald bauen.; Man baut den Tempel bald.; Bald wird man den Tempel bauen.; Bald wird der Tempel erbaut werden.; Bald wird der Tempel erbaut.; Man wird den Tempel bald erbauen.)
      - Der Tempel baut bald.: aedificābitur hat eine rote Endung. Baut der Tempel, oder wird er gebaut?
      - Der Tempel wurde bald gebaut.: ‑bi‑ zeigt das Futur. Wann wird der Tempel gebaut?
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.

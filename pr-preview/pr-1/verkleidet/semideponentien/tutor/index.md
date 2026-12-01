@@ -146,21 +146,21 @@ Livias Tafel ist voll. Du kannst jetzt mit ihr den Blick wechseln:
 - Aufgabe: „Mārcus in forō loquī solitus est.“ heißt: Marcus ist gewohnt worden, auf dem Forum zu sprechen.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Semideponentien bedeuten auch im Perfekt aktiv. Der Satz heißt „Marcus pflegte, auf dem Forum zu sprechen“ oder „Marcus war gewohnt, auf dem Forum zu sprechen“.
+- Erklärung: Semideponentien bedeuten auch im Perfekt aktiv. Der Satz heißt „Marcus pflegte auf dem Forum zu sprechen“ oder „Marcus war gewohnt, auf dem Forum zu sprechen“.
 - Tipp der App: solēre ist ein Semideponens. Wie übersetzt du sein Perfekt?
 - Link: [../?via=tutor#solitus-bedeutung](../?via=tutor#solitus-bedeutung)
 
 ### Aufgabe abend-uebersetzen
 
-- Aufgabe: Übersetze, was Livia am Abend auf die Tafel schreibt.
+- Aufgabe: Übersetze, was Livia am Abend auf die Tafel schreibt (respondēre: antworten; victōria: der Sieg).
 - Antwortformat: die ganze Antwort auf Deutsch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
 1. Ōrātor respondēre nōn ausus est. → Der Redner hat nicht gewagt zu antworten. (auch richtig: Der Redner wagte nicht zu antworten.; Der Redner hat nicht zu antworten gewagt.; Der Redner hat es nicht gewagt zu antworten.; Der Redner wagte es nicht zu antworten.; Der Redner traute sich nicht zu antworten.; Der Redner hat sich nicht getraut zu antworten.)
      - Der Redner ist nicht gewagt worden zu antworten.: audēre ist im Perfekt nur verkleidet. Wer wagt hier etwas, aktiv?
      - Der Redner wagt nicht zu antworten.: ausus est ist Perfekt. Welche Zeit braucht das Deutsche?
-2. Cīvēs victōriā gaudēbant. → Die Bürger freuten sich über den Sieg. (auch richtig: Die Bürger haben sich über den Sieg gefreut.; Über den Sieg freuten sich die Bürger.)
+2. Cīvēs victōriā gaudēbant. → Die Bürger freuten sich über den Sieg. (auch richtig: Die Bürger haben sich über den Sieg gefreut.; Über den Sieg freuten sich die Bürger.; Über den Sieg haben sich die Bürger gefreut.)
      - Die Bürger wurden vom Sieg gefreut.: gaudēbant hat eine lila Endung und ist aktiv. Wer freut sich hier?
-     - Die Bürger freuen sich über den Sieg.: ‑ēba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
+     - Die Bürger freuen sich über den Sieg.: ‑ba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#abend-uebersetzen](../?via=tutor#abend-uebersetzen)

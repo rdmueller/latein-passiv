@@ -51,7 +51,7 @@ Nach dieser Seite kannst du einen AcI mit Infinitiv Passiv erkennen und überset
 
 ### Gleichzeitig oder vorzeitig
 
-Im AcI steht der Subjektsakkusativ. Bei einem Infinitiv Passiv ist er der Betroffene: *urbem capī*, „dass die Stadt erobert wird“. Das Zeitverhältnis zeigt der Infinitiv, gemessen am Kern (dem Prädikat des ganzen Satzes, hier *dīcit*): Infinitiv Präsens Passiv heißt gleichzeitig, Infinitiv Perfekt Passiv heißt vorzeitig.
+Im AcI steht der Subjektsakkusativ. Bei einem Infinitiv Passiv ist er der Betroffene: *urbem capī*, „dass die Stadt erobert wird“. Das Zeitverhältnis zeigt der Infinitiv, gemessen am Kern (dem Prädikat des ganzen Satzes, zum Beispiel *dīcit*): Infinitiv Präsens Passiv heißt gleichzeitig, Infinitiv Perfekt Passiv heißt vorzeitig.
 
 Bild: Zwei Zeitleisten. Oben: Nūntius dīcit urbem capī. Der blaue Punkt „dass die Stadt erobert wird“ liegt auf der roten Marke des Kerns dīcit: zur selben Zeit. Unten: Nūntius dīcit urbem captam esse. Der blaue Punkt „dass die Stadt erobert worden ist“ liegt vor der roten Marke: vorher. Bildunterschrift: Wo liegt der blaue Punkt, gemessen an der roten Marke?
 

@@ -76,7 +76,7 @@ laudāre (loben) im Präsens:
 
 **Merke: Merke**
 
-In der 1. Person Singular wird ‑ō zu ‑or (*laudor*). In der konsonantischen und der gemischten Konjugation steht vor ‑ris der Bindevokal e (*reg|e|ris*, „du wirst gelenkt“, *cap|e|ris*, „du wirst gefangen“). In der gemischten Konjugation gehört sonst das i zum Stamm (*capi|or*); vor ‑ris wird es zu e. in diesen Konjugationen steht vor ‑ntur u, auch in der i‑Konjugation (*audiuntur*).
+In der 1. Person Singular wird ‑ō zu ‑or (*laudor*). In der konsonantischen und der gemischten Konjugation steht vor ‑ris der Bindevokal e (*reg|e|ris*, „du wirst gelenkt“, *cap|e|ris*, „du wirst gefangen“). In beiden Konjugationen steht vor ‑ntur u, auch in der i‑Konjugation (*audiuntur*).
 
 - Passiv ist keine Zeit: *laudātur* heißt „er wird gelobt“, jetzt.
 - Ein Täter, der eine Person ist, steht mit *ā* (vor Vokal und h *ab*) im Ablativ.
@@ -188,7 +188,7 @@ Nr. | Auftrag | Lösung | F1
 - Antwortformat: die ganze Antwort auf Deutsch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
-1. Discipulī ā magistrō monentur. → Die Schüler werden vom Lehrer ermahnt. (auch richtig: Die Schüler werden vom Lehrer gemahnt.; Die Schüler werden von dem Lehrer ermahnt.; Die Schüler werden von dem Lehrer gemahnt.; Die Schüler werden durch den Lehrer ermahnt.; Die Schüler werden durch den Lehrer gemahnt.; Schüler werden vom Lehrer ermahnt.; Schüler werden vom Lehrer gemahnt.; Schüler werden von dem Lehrer ermahnt.; Schüler werden von dem Lehrer gemahnt.; Schüler werden durch den Lehrer ermahnt.; Schüler werden durch den Lehrer gemahnt.; Vom Lehrer werden die Schüler ermahnt.; Vom Lehrer werden Schüler ermahnt.)
+1. Discipulī ā magistrō monentur. → Die Schüler werden vom Lehrer ermahnt. (auch richtig: Die Schüler werden vom Lehrer gemahnt.; Die Schüler werden von dem Lehrer ermahnt.; Die Schüler werden von dem Lehrer gemahnt.; Schüler werden vom Lehrer ermahnt.; Schüler werden vom Lehrer gemahnt.; Schüler werden von dem Lehrer ermahnt.; Schüler werden von dem Lehrer gemahnt.; Vom Lehrer werden die Schüler ermahnt.; Vom Lehrer werden Schüler ermahnt.)
      - Die Schüler ermahnen den Lehrer.: monentur hat eine rote Endung. Handeln die Schüler, oder geschieht ihnen etwas?
      - Die Schüler wurden vom Lehrer ermahnt.: monentur steht im Präsens. In welcher Zeit steht „wurden“? Welche Form von „werden“ brauchst du für jetzt?
      - Die Schüler werden ermahnt.: ā magistrō fehlt in deiner Übersetzung: Von wem werden die Schüler ermahnt?

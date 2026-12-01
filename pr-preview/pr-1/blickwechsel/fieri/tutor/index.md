@@ -61,7 +61,7 @@ Woran du die Lesart erkennst:
 - Im Satz steht … | Übersetzung
 - ein Täter mit ā/ab | gemacht werden: Cēna ā servīs fit. – Das Essen wird von den Sklaven gemacht.
 - ein zweiter Nominativ (Prädikatsnomen) | werden: Servus lībertus fit. – Der Sklave wird ein Freigelassener.
-- weder Täter noch Prädikatsnomen | meist geschehen: Quid fit? – Was geschieht? Manchmal auch hier gemacht werden.
+- weder Täter noch Prädikatsnomen | meist geschehen: Quid fit? – Was geschieht? Manchmal passt auch „gemacht werden“.
 
 fierī im Präsensstamm:
 - Singular | Plural
@@ -73,7 +73,7 @@ fierī im Präsensstamm:
 
 - Das i ist lang (fīō, fīunt), kurz nur in fit und vor ‑er (fierī).
 - fīmus und fītis (in Klammern) kommen selten vor.
-- Imperfekt und Futur I bildet fierī wie audīre (audiēbam, audiam, audiēs): mit langem ī vor dem Tempuszeichen.
+- Imperfekt und Futur I bildet fierī mit denselben Tempuszeichen wie audīre (audiēbam, audiam, audiēs), aber mit langem ī: fīēbam, fīam.
 - Der Infinitiv heißt fierī, „werden, geschehen, gemacht werden“.
 - Im Perfekt leiht sich fierī die Form von facere: factum est, „es ist geschehen“. Das Perfekt Passiv lernst du im nächsten Kapitel.
 
@@ -93,8 +93,6 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 - puer, puerī (m) – der Junge
 - fīlius, fīliī (m) – der Sohn
 - cīvis, cīvis (m) – der Bürger
-- tum – dann, da
-- magnus, magna, magnum – groß
 - quid? – was?
 
 ### Übungen
@@ -127,8 +125,8 @@ Livia kann jetzt über Ereignisse schreiben, auch wenn keiner weiß, wer sie gem
 
 - Aufgabe: Welche Übersetzung passt? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Puer magnus fit. – Der Junge wird groß.; Clāmor ā cīvibus fit. – Lärm wird von den Bürgern gemacht.; Fīlius mīles fit. – Der Sohn wird Soldat.
-- Erklärung: Mit einem zweiten Nominativ (magnus, mīles) heißt fit „wird“. Mit einem Täter (ā cīvibus, cīvis: der Bürger) heißt es „wird gemacht“.
+- Lösung: Puer nūntius fit. – Der Junge wird Bote.; Clāmor ā cīvibus fit. – Lärm wird von den Bürgern gemacht.; Fīlius mīles fit. – Der Sohn wird Soldat.
+- Erklärung: Mit einem zweiten Nominativ (nūntius, mīles) heißt fit „wird“. Mit einem Täter (ā cīvibus, cīvis: der Bürger) heißt es „wird gemacht“.
 - Link: [../?via=tutor#lesart-zuordnen](../?via=tutor#lesart-zuordnen)
 
 ### Aufgabe fieri-formen
@@ -137,9 +135,9 @@ Livia kann jetzt über Ereignisse schreiben, auch wenn keiner weiß, wer sie gem
 - Antwortformat: für jede Lücke ein Wort wählen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
-1. Da entstand großer Lärm. → Tum magnus clāmor fīēbat.
-     - fit: fit ist Präsens. Der deutsche Satz erzählt von früher.
-     - fīet: Das e in fīet zeigt das Futur. Der deutsche Satz erzählt von früher.
+1. Der Soldat wird Anführer. → Mīles dux fit.
+     - fīunt: Das Subjekt mīles steht im Singular. Welche Endung braucht das Verb?
+     - fīēbant: fīēbant ist Imperfekt Plural. Der Satz steht im Präsens, mit einem Subjekt im Singular.
 2. Die Soldaten werden Anführer. → Mīlitēs ducēs fīunt.
      - fit: Das Subjekt mīlitēs steht im Plural. Welche Endung braucht das Verb?
      - fīēbant: fīēbant ist Imperfekt, „sie wurden“. Der Satz steht im Präsens.
@@ -164,7 +162,7 @@ Livia kann jetzt über Ereignisse schreiben, auch wenn keiner weiß, wer sie gem
 - Aufgabe: Wie übersetzt du fit in diesem Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ wird – „wird“ passt, wenn ein zweiter Nominativ dabeisteht. Hier steht keiner.
+  - ✗ wird – „wird“ passt, wenn ein zweites Nomen im Nominativ sagt, was das Subjekt wird. novum gehört aber zu templum.
   - ✓ wird gebaut – ā cīvibus nennt den Täter. Dann heißt fit „wird gemacht“, hier besser „wird gebaut“.
   - ✗ geschieht – „geschieht“ passt nur ohne Täter. Hier steht ā cīvibus.
 - Lösung: wird gebaut
@@ -177,10 +175,10 @@ Livia kann jetzt über Ereignisse schreiben, auch wenn keiner weiß, wer sie gem
 - Antwortformat: die ganze Antwort auf Deutsch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
-1. Quid in forō fit? → Was geschieht auf dem Forum? (auch richtig: Was geschieht auf dem Marktplatz?; Was passiert auf dem Forum?; Was passiert auf dem Marktplatz?; Was wird auf dem Forum gemacht?; Was wird auf dem Forum getan?; Was wird auf dem Marktplatz gemacht?)
-     - Was macht er auf dem Forum?: fit hat kein Objekt und keinen Täter. Fragt der Satz nach einem Täter oder nach einem Ereignis?
-     - Was geschah auf dem Forum?: fit steht im Präsens. Welche Zeit braucht das Deutsche?
-2. Lībertus dux fit. → Der Freigelassene wird der Anführer. (auch richtig: Der Freigelassene wird ein Anführer.; Der Freigelassene wird zum Anführer.; Der Freigelassene wird Anführer.; Ein Freigelassener wird der Anführer.; Ein Freigelassener wird ein Anführer.; Ein Freigelassener wird zum Anführer.; Ein Freigelassener wird Anführer.; Der Freigelassene wird zum Anführer gemacht.)
+1. Quid in forō fīēbat? → Was geschah auf dem Forum? (auch richtig: Was geschah auf dem Marktplatz?; Was passierte auf dem Forum?; Was passierte auf dem Marktplatz?; Was ist auf dem Forum geschehen?; Was ist auf dem Forum passiert?; Was wurde auf dem Forum gemacht?; Was wurde auf dem Forum getan?; Was wurde auf dem Marktplatz gemacht?; Was wurde auf dem Marktplatz getan?)
+     - Was machte er auf dem Forum?: fīēbat hat kein Objekt und keinen Täter. Fragt der Satz nach einem Täter oder nach einem Ereignis?
+     - Was geschieht auf dem Forum?: ‑ēba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
+2. Lībertus dux fit. → Der Freigelassene wird der Anführer. (auch richtig: Der Freigelassene wird ein Anführer.; Der Freigelassene wird zum Anführer.; Der Freigelassene wird Anführer.; Ein Freigelassener wird der Anführer.; Ein Freigelassener wird ein Anführer.; Ein Freigelassener wird zum Anführer.; Ein Freigelassener wird Anführer.; Der Freigelassene wird zum Anführer gemacht.; Ein Freigelassener wird zum Anführer gemacht.)
      - Der Freigelassene wird vom Anführer gemacht.: dux steht im Nominativ, ohne ā. Ist es ein Täter oder ein zweiter Nominativ?
      - Der Freigelassene macht einen Anführer.: fit hat passive Bedeutung. Handelt der Freigelassene, oder geschieht ihm etwas?
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.

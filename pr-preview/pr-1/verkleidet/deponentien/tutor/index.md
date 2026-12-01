@@ -123,10 +123,10 @@ Viele Bürger folgen dem Redner. Livia will ihm eine Frage stellen und braucht d
 
 ### Aufgabe livia-fuerchtet
 
-- Aufgabe: „Līvia ōrātōrem nōn veretur.“ heißt: Livia wird vom Redner nicht gefürchtet.
+- Aufgabe: „Līvia ōrātōrem nōn verēbātur.“ heißt: Livia wurde vom Redner nicht gefürchtet.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: verērī ist ein Deponens mit Akkusativobjekt. Der Satz heißt „Livia fürchtet den Redner nicht.“
+- Erklärung: verērī ist ein Deponens mit Akkusativobjekt. Der Satz heißt „Livia fürchtete den Redner nicht.“
 - Tipp der App: Welches Wort steht im Akkusativ, und welches Verb ist ein Deponens?
 - Link: [../?via=tutor#livia-fuerchtet](../?via=tutor#livia-fuerchtet)
 
@@ -170,7 +170,7 @@ Nr. | Auftrag | Lösung | F1
 - Antwortformat: die ganze Antwort auf Deutsch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
-1. Ōrātor perīculum nōn veritus est. → Der Redner hat die Gefahr nicht gefürchtet. (auch richtig: Der Redner fürchtete die Gefahr nicht.; Der Redner hat sich vor der Gefahr nicht gefürchtet.; Der Redner fürchtete sich nicht vor der Gefahr.; Die Gefahr hat der Redner nicht gefürchtet.; Der Redner hat sich nicht vor der Gefahr gefürchtet.; Der Redner hat die Gefahr nicht gescheut.; Der Redner scheute die Gefahr nicht.; Der Redner scheute sich nicht vor der Gefahr.)
+1. Ōrātor perīculum nōn veritus est. → Der Redner hat die Gefahr nicht gefürchtet. (auch richtig: Der Redner fürchtete die Gefahr nicht.; Der Redner hat sich vor der Gefahr nicht gefürchtet.; Der Redner fürchtete sich nicht vor der Gefahr.; Die Gefahr hat der Redner nicht gefürchtet.; Der Redner hat sich nicht vor der Gefahr gefürchtet.; Der Redner hat die Gefahr nicht gescheut.; Der Redner scheute die Gefahr nicht.; Der Redner scheute sich nicht vor der Gefahr.; Der Redner hat sich vor der Gefahr nicht gescheut.)
      - Der Redner ist von der Gefahr nicht gefürchtet worden.: verērī ist ein Deponens. Die Form ist verkleidet, die Bedeutung aktiv. Wer fürchtet hier?
      - Der Redner ist von der Gefahr nicht gefürchtet.: verērī ist ein Deponens und hat aktive Bedeutung. Wer fürchtet hier was?
 2. Tum multī cīvēs ōrātōrem secūtī sunt. → Dann sind viele Bürger dem Redner gefolgt. (auch richtig: Dann folgten viele Bürger dem Redner.; Da sind viele Bürger dem Redner gefolgt.; Da folgten viele Bürger dem Redner.; Viele Bürger folgten dann dem Redner.; Viele Bürger sind dann dem Redner gefolgt.; Dann folgten dem Redner viele Bürger.; Dann sind dem Redner viele Bürger gefolgt.)
