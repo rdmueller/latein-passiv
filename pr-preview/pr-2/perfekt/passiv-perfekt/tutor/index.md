@@ -164,7 +164,7 @@ Nr. | Auftrag | Lösung | F1
 - Antwortformat: die ganze Antwort auf Deutsch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
-1. Multī cīvēs ā mīlitibus servātī sunt. → Viele Bürger wurden von den Soldaten gerettet. (auch richtig: Viele Bürger wurden von Soldaten gerettet.; Von den Soldaten sind viele Bürger gerettet worden.; Viele Bürger sind von den Soldaten gerettet worden.; Viele Bürger sind von Soldaten gerettet worden.; Von Soldaten wurden viele Bürger gerettet.; Von den Soldaten wurden viele Bürger gerettet.)
+1. Multī cīvēs ā mīlitibus servātī sunt. → Viele Bürger wurden von den Soldaten gerettet. (auch richtig: Viele Bürger wurden von Soldaten gerettet.; Viele Bürger wurden durch die Soldaten gerettet.; Von den Soldaten sind viele Bürger gerettet worden.; Viele Bürger sind von den Soldaten gerettet worden.; Viele Bürger sind von Soldaten gerettet worden.; Viele Bürger sind durch die Soldaten gerettet worden.; Von Soldaten wurden viele Bürger gerettet.; Von den Soldaten wurden viele Bürger gerettet.)
      - Viele Bürger sind von den Soldaten gerettet.: „sind gerettet“ ist nur ein Zustand. Was fehlt, damit es ein Vorgang in der Vergangenheit ist?
      - Viele Bürger werden von den Soldaten gerettet.: servātī sunt ist Perfekt, keine Präsensform. Welche Zeit braucht das Deutsche?
      - Viele Bürger haben die Soldaten gerettet.: servātī sunt ist Passiv. Wer rettet hier wen?
