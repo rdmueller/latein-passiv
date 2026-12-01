@@ -295,7 +295,7 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Discipulī ā magistrō monentur.
-            source: (Die |)Schüler werden (vom|von dem) Lehrer (ermahnt|gemahnt).
+            source: (Die |)Schüler werden (vom|von dem|durch den) Lehrer (ermahnt|gemahnt).
             accepted:
               - Vom Lehrer werden die Schüler ermahnt.
               - Vom Lehrer werden Schüler ermahnt.

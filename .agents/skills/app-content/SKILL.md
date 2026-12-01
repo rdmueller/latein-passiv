@@ -220,4 +220,6 @@ mehr als 350 Wörter hätte.
   die Logik bleibt die von #531 (Lernenden-Check ganze App).
 - Jede Figur nur mit einer Rolle: Marcus ist überall derselbe; ein zweiter Mann im Satz heißt anders
   (Lernenden-Check ganze App).
+- „durch“ + Person (*durch den Lehrer*) ist im Deutschen nicht falsch (eher Vermittler als Täter): als Variante
+  still annehmen, nicht als Fehler werten (Creator nach der Nachprüfung).
 - „Täter“ einmal je App erklären: wer handelt, auch wenn er etwas Gutes tut (Lernenden-Check 1.1).

@@ -341,18 +341,19 @@ Content-Guide.
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
+- [x] (skipped: Repo, gh-pages und Pages hat der Orchestrator vor dem Start eingerichtet) Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Ja, darf online. Die Nachprüfung ist geprüft. Nr. 14 ist vertretbar. „durch den Lehrer“ im Plan-PR als Variante annehmen, still richtig.
+- [x] (skipped: Squash-Merge von PR 1 hat der Mensch gemacht, nicht der Builder) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Plan geht per Pull Request nach main, den Merge macht der Mensch) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -399,12 +400,28 @@ fitness:
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Recherche und Plan bestätigt (Checkpoint a), Musterseite bestätigt (b), Veröffentlichen bestätigt (c) nach
+einer Nachprüfung. PR #1 squash-gemergt (b714c26), Pages-Lauf grün, App live unter
+https://rdmueller.github.io/latein-passiv/ (Adresse aus dem Job deploy). Listing-PR macht der Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+5 Nachrichten des Creators (Orchestrator) nach der Bestätigung:
+1. Musterseite freigegeben, Hinweise für 1.2, 2.1, 2.3, 3.x.
+2. Checkpoint (c) fast: Nachprüfung des Diffs vor dem Merge verlangt.
+3. Checkpoint (c) Ja; „durch den Lehrer“ später als Variante annehmen.
+4. Korrektur dazu: still als richtig annehmen, kein Hinweis.
+5. (keine weitere bis zum Merge)
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Rahmengeschichte Livia/Nachrichtentafel und Redner: vorgeschlagen, vom Creator bestätigt.
+- passiv-praesensstamm auf zwei Seiten (Begründung im Guide); Futur II drin, Infinitiv Futur Passiv nicht (Karte).
+- Infinitiv Präsens Passiv (legī) auf infinitive-passiv statt auf 1.2, weil die Karte ihn als eigene Kompetenz führt.
+- Steinformen zacken/zackenspitze/fahne/oval und Farben #b3261e/#7a4a1e; Leerzeichen vor der esse-Form in der
+  Live-Zeile des Baukastens (einzige Code-Änderung außer CSS).
+- Wiederholungsseite 1.0 vor der Musterseite gebaut (sonst Warnung prerequisites-in-order).
+- Kein `scope` (keine open-task, kein Material des Creators).
+- Lücken der Notation: language-task kennt kein „richtig mit Hinweis“; Tabellen-Feedback nennt die Lösung; Link-Text
+  der Wiederholung zeigt die id (als Tooling-Funde gemeldet).
+- Panne: einmal neu gebaut, während der Lernenden-Check lief; danach nie mehr.
