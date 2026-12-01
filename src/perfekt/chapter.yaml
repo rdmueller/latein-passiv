@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Passiv im Perfekt
+summary: Zwei Steine statt einem. Perfekt, Plusquamperfekt und Futur II Passiv, die Infinitive Passiv und der AcI mit Infinitiv Passiv.
+pages: [das-brauchst-du, passiv-perfekt, infinitive-passiv, aci-passiv]
+selfAssessment:
+  pages:
+    - exercises:
+        - /perfekt/passiv-perfekt/#baukasten-perfekt
+        - /perfekt/passiv-perfekt/#zeiten-zuordnen
+        - /perfekt/infinitive-passiv/#infinitive-zuordnen
+    - exercises:
+        - /perfekt/infinitive-passiv/#infinitiv-waehlen
+        - /perfekt/aci-passiv/#ppp-im-aci
+        - /perfekt/aci-passiv/#aci-zuordnen

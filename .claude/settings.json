@@ -1,7 +1,6 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx --yes @lernapps/tooling *)",
       "Bash(npx --no -- lernapps *)",
       "Bash(npx vp *)",
       "Bash(npm install*)",

@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Nur im Perfekt verkleidet: die Semideponentien"
+description: Semideponentien haben im Präsensstamm aktive, im Perfektstamm passive Formen, und immer aktive Bedeutung.
+competencies: [semideponentien]
+blocks:
+  - type: section
+    id: einstieg
+    title: Livia fasst sich ein Herz
+    blocks:
+      - type: text
+        text: >-
+          Nach der Rede will Livia dem Redner eine Frage stellen. Sie vertraut ihm, aber sie zögert lange. Am Abend schreibt sie über sich
+          selbst auf die Tafel.
+
+
+          Nach dieser Seite kannst du Semideponentien wie audēre, ausus sum erkennen und richtig übersetzen. Du
+          brauchst dafür die Deponentien von der Seite davor.
+      - type: single-choice
+        id: livia-wagt
+        text: Was schreibt Livia über sich?
+        material:
+          - type: text
+            text: "*Līvia ōrātōrem interrogāre ausa est.* (interrogāre: fragen; ausa est: von audēre, wagen)"
+        options:
+          - text: Livia ist gewagt worden, den Redner zu fragen.
+            correct: false
+            info: Ein „gewagt werden“ gibt es hier nicht. audēre ist im Perfekt verkleidet, die Bedeutung bleibt aktiv.
+          - text: Livia hat gewagt, den Redner zu fragen.
+            correct: true
+            info: ausa est sieht aus wie ein Perfekt Passiv, bedeutet aber aktiv „sie hat gewagt“.
+          - text: Livia wagt, den Redner zu fragen.
+            correct: false
+            info: „sie wagt“ hieße audet, im Präsens mit lila Endung. ausa est ist Perfekt.
+        explanation: audēre hat im Perfekt die Formen eines Passivs, PPP und esse, aber eine aktive Bedeutung.
+  - type: section
+    id: baukasten
+    title: Halb verkleidet
+    blocks:
+      - type: text
+        text: >-
+          Einige Verben sind nur zur Hälfte verkleidet. Im Präsensstamm haben sie lila Aktivendungen, im Perfektstamm
+          PPP und esse. Die Bedeutung ist immer aktiv. Sie heißen **Semideponentien** (semi: halb).
+      - type: definition
+        term: Semideponens
+        explanation: Ein Verb, das nur im Perfektstamm passive Formen hat und immer aktiv bedeutet, zum Beispiel audēre, ausus sum „wagen“.
+      - type: figure
+        image: images/verkleidet-semideponens.svg
+        alt: >-
+          Oben der Satz Līvia ōrātōrī cōnfīdit mit den Steinen cōnfīd, i und t, die Kamera auf Līvia. Unten der Satz
+          Līvia ōrātōrī cōnfīsa est mit dem PPP cōnfīsa und dem Oval est, die Kamera wieder auf Līvia.
+        caption: Vergleiche die beiden Verbformen. Wo ist die Kamera?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Vier wichtige Semideponentien
+        header: [Präsens, Perfekt]
+        rows:
+          - [audeō – ich wage, ausus sum – ich habe gewagt]
+          - [gaudeō – ich freue mich, gāvīsus sum – ich habe mich gefreut]
+          - [soleō – ich bin gewohnt, "solitus sum – ich bin gewohnt gewesen, ich pflegte"]
+          - [cōnfīdō – ich vertraue, cōnfīsus sum – ich habe vertraut]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |-
+              - Semideponentien sind nur im Perfektstamm verkleidet: Perfekt, Plusquamperfekt und Futur II haben PPP und esse.
+              - Das PPP richtet sich wie immer nach dem Subjekt: *Mārcus ausus est*, *puellae solitae sunt*.
+              - Übersetze immer aktiv: *ausus est* heißt „er hat gewagt“, nie „er ist gewagt worden“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: au wie in „Haus“ (*audēre*), ae wie ai."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: audēre
+            forms: [audeō, ausus sum]
+            source: wagen
+          - target: gaudēre
+            forms: [gaudeō, gāvīsus sum]
+            source: sich freuen (über etwas, mit Ablativ)
+          - target: solēre
+            forms: [soleō, solitus sum]
+            source: gewohnt sein, pflegen (mit Infinitiv)
+          - target: cōnfīdere
+            forms: [cōnfīdō, cōnfīsus sum]
+            source: vertrauen (mit Dativ)
+          - target: interrogāre
+            forms: [interrogō]
+            source: fragen
+          - target: respondēre
+            forms: [respondeō]
+            source: antworten
+          - target: victōria
+            forms: [victōriae]
+            gender: f
+            source: der Sieg
+          - target: cotīdiē
+            source: täglich, jeden Tag
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: language-task
+        id: gaudere-tabelle
+        languages: { source: de, target: la }
+        mode: table
+        task: Ergänze die Formen von gaudēre. Längenzeichen musst du nicht schreiben.
+        form: { accents: ok, case: ok }
+        table:
+          caption: gaudēre · Präsens und Perfekt
+          header: [Präsens, Perfekt]
+          rows:
+            - [Mārcus gaudet., "Mārcus [gāvīsus est]."]
+            - ["Līvia [gaudet].", Līvia gāvīsa est.]
+            - ["Cīvēs [gaudent].", "Cīvēs [gāvīsī sunt]."]
+      - type: language-task
+        id: zeit-waehlen
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle die passende Form.
+        items:
+          - source: Die Bürger haben gewagt, den Redner zu fragen.
+            target: "Cīvēs ōrātōrem interrogāre [ausī sunt]."
+            distractors: [[audent, ausus est]]
+            mistakes:
+              - answer: audent
+                message: audent ist Präsens. Das Perfekt eines Semideponens baust du aus PPP und esse.
+              - answer: ausus est
+                message: cīvēs ist Plural. Passen PPP und esse zum Subjekt?
+          - source: Livia schreibt gewöhnlich jeden Tag.
+            target: "Līvia cotīdiē scrībere [solet]."
+            distractors: [[solita est, solētur]]
+            mistakes:
+              - answer: solita est
+                message: solita est ist Perfekt. Der deutsche Satz steht im Präsens.
+              - answer: solētur
+                message: Im Präsensstamm hat solēre lila Aktivendungen. Eine Form solētur gibt es nicht.
+      - type: true-false
+        id: solitus-bedeutung
+        text: "„Mārcus in forō loquī solitus est.“ heißt: Marcus ist gewohnt worden, auf dem Forum zu sprechen."
+        answer: false
+        hint: solēre ist ein Semideponens. Wie übersetzt du sein Perfekt?
+        explanation: Semideponentien bedeuten auch im Perfekt aktiv. Der Satz heißt „Marcus pflegte auf dem Forum zu sprechen“ oder „Marcus war gewohnt, auf dem Forum zu sprechen“.
+      - type: language-task
+        id: abend-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: "Übersetze, was Livia am Abend auf die Tafel schreibt (respondēre: antworten; victōria: der Sieg)."
+        form: { case: hint, punctuation: ok }
+        items:
+          - target: Ōrātor respondēre nōn ausus est.
+            source: Der Redner (hat nicht gewagt|wagte nicht) zu antworten.
+            accepted:
+              - Der Redner hat nicht zu antworten gewagt.
+              - Der Redner hat es nicht gewagt zu antworten.
+              - Der Redner wagte es nicht zu antworten.
+              - Der Redner traute sich nicht zu antworten.
+              - Der Redner hat sich nicht getraut zu antworten.
+            mistakes:
+              - answer: Der Redner ist nicht gewagt worden zu antworten.
+                message: audēre ist im Perfekt nur verkleidet. Wer wagt hier etwas, aktiv?
+              - answer: Der Redner wagt nicht zu antworten.
+                message: ausus est ist Perfekt. Welche Zeit braucht das Deutsche?
+            examples:
+              accepted: [Der Redner hat nicht gewagt zu antworten, Der Redner wagte nicht zu antworten.]
+          - target: Cīvēs victōriā gaudēbant.
+            source: Die Bürger freuten sich über den Sieg.
+            accepted:
+              - Die Bürger haben sich über den Sieg gefreut.
+              - Über den Sieg freuten sich die Bürger.
+              - Über den Sieg haben sich die Bürger gefreut.
+            mistakes:
+              - answer: Die Bürger wurden vom Sieg gefreut.
+                message: gaudēbant hat eine lila Endung und ist aktiv. Wer freut sich hier?
+              - answer: Die Bürger freuen sich über den Sieg.
+                message: ‑ba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
+            examples:
+              accepted:
+                - Die Bürger freuten sich über den Sieg
+                - Die Bürger haben sich über den Sieg gefreut.
+  - type: section
+    id: rueckblick
+    title: Was du jetzt kannst
+    blocks:
+      - type: text
+        text: |-
+          Livias Tafel ist voll. Du kannst jetzt mit ihr den Blick wechseln:
+          - Aktiv und Passiv als zwei Blickrichtungen auf dieselbe Handlung, mit dem Täter im Ablativ.
+          - Rote Passivendungen im Präsens, Imperfekt und Futur I, und fierī.
+          - PPP und esse im Perfekt, Plusquamperfekt und Futur II, die Infinitive Passiv und den AcI mit Infinitiv Passiv.
+          - Verkleidete Verben: Deponentien und Semideponentien, die du aktiv übersetzt.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+# A unit app across the strands formenlehre and satzlehre of the Latin map (explainerFocus: competency).
+subject: latein
+title: "Blickwechsel: das Passiv und die Deponentien"
+intro: >-
+  Livia ist 16 Jahre alt und lebt in einer römischen Stadt (sie ist eine erfundene Figur). Sie schreibt die
+  Neuigkeiten des Tages auf eine Tafel am Forum. Dabei wählt sie wie mit einer Kamera, wen ihre Meldung ins Bild
+  rückt: den, der etwas tut, oder den, dem etwas geschieht. Dafür baust du Verbformen im Konjugationsbaukasten,
+  jetzt mit roten Steinen für das Passiv.
+languages: [de]
+chapters: [blickwechsel, perfekt, verkleidet]

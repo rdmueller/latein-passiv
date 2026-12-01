@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: das PPP, esse, der Infinitiv Perfekt und der AcI mit Vorzeitigkeit."
+recap: [latein/ppp, latein/esse-und-posse, latein/infinitiv-perfekt, latein/aci-vorzeitig]
+blocks:
+  - type: text
+    text: |-
+      Kannst du das schon?
+      - **Partizip Perfekt Passiv (PPP)**: Ich kann das PPP bilden und als Adjektiv der a- und o-Deklination erkennen, zum Beispiel vocātus, -a, -um.
+      - **Verben esse und posse**: Ich kann die Formen von esse und posse im Präsens, Imperfekt und Perfekt bilden und übersetzen.
+      - **Infinitiv Perfekt Aktiv**: Ich kann den Infinitiv Perfekt Aktiv wie vocāvisse bilden und erkennen.
+      - **AcI: Vorzeitigkeit**: Ich kann einen AcI mit Infinitiv Perfekt erkennen und die Vorzeitigkeit richtig übersetzen.
+  - type: table
+    caption: Das PPP kommt aus der 4. Stammform
+    header: [Stammformen, PPP]
+    rows:
+      - [vocāre – vocō – vocāvī – vocātum, "vocātus, vocāta, vocātum"]
+      - [monēre – moneō – monuī – monitum, "monitus, monita, monitum"]
+      - [mittere – mittō – mīsī – missum, "missus, missa, missum"]
+      - [audīre – audiō – audīvī – audītum, "audītus, audīta, audītum"]
+  - type: text
+    text: >-
+      Das PPP wird dekliniert wie bonus, bona, bonum und richtet sich in Kasus, Numerus und Genus (KNG) nach seinem
+      Bezugswort: *puella vocāta*, *puerī vocātī*, *verbum audītum*.
+  - type: table
+    caption: esse im Präsens und Imperfekt
+    header: [Präsens, Imperfekt]
+    rows:
+      - [sum – ich bin, eram – ich war]
+      - [es – du bist, erās – du warst]
+      - ["est – er, sie, es ist", "erat – er, sie, es war"]
+      - [sumus – wir sind, erāmus – wir waren]
+      - [estis – ihr seid, erātis – ihr wart]
+      - [sunt – sie sind, erant – sie waren]
+  - type: text
+    text: >-
+      Der Infinitiv Perfekt Aktiv hat den Perfektstamm und ‑isse: *vocāv|isse*, „gerufen haben“. Im AcI zeigt er die
+      Vorzeitigkeit: *Nūntius dīcit Mārcum vēnisse* (venīre: kommen). – „Der Bote sagt, dass Marcus gekommen ist.“
+  - type: single-choice
+    id: ppp-kng
+    text: Welches PPP passt zu urbs (die Stadt)?
+    options:
+      - text: vocātus
+        correct: false
+        info: vocātus ist maskulin. urbs ist ein Femininum.
+      - text: vocāta
+        correct: true
+        info: urbs ist Femininum Singular im Nominativ, also vocāta.
+      - text: vocātum
+        correct: false
+        info: vocātum ist Neutrum (oder Akkusativ maskulin). urbs ist ein Femininum.
+    explanation: Das PPP richtet sich in Kasus, Numerus und Genus nach seinem Bezugswort.

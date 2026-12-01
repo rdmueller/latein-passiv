@@ -1,0 +1,345 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Blickwechsel: das Passiv im Präsens"
+description: Dieselbe Handlung aus der Sicht des Betroffenen. Rote Passivendungen im Präsens und der Täter im Ablativ.
+competencies: [passiv-praesensstamm]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Notizen zu einem Ereignis
+    blocks:
+      - type: text
+        text: >-
+          Am Fluss ist ein Mädchen ins Wasser gefallen, und Marcus hat es herausgezogen. Marcus ist 17 und
+          wohnt in Livias Straße (auch er ist erfunden). Livia notiert es
+          zweimal.
+
+
+          Nach dieser Seite kannst du Passivformen im Präsens bilden, erkennen und übersetzen. Du brauchst dafür
+          die Aktivformen und den Konjugationsbaukasten.
+      - type: single-choice
+        id: was-gleich-bleibt
+        text: Was ist in beiden Notizen gleich?
+        material:
+          - type: text
+            text: |-
+              Notiz A: *Mārcus puellam servat.*
+              Notiz B: *Puella ā Mārcō servātur.*
+              (ā Mārcō: von Marcus)
+        options:
+          - text: wer im Satz das Subjekt ist
+            correct: false
+            info: In Notiz A ist Mārcus das Subjekt, in Notiz B puella. Das Subjekt wechselt also.
+          - text: wer rettet und wer gerettet wird
+            correct: true
+            info: In beiden Notizen rettet Marcus das Mädchen. Die Handlung bleibt dieselbe.
+          - text: die Form des Verbs
+            correct: false
+            info: servat und servātur haben verschiedene Endungen. Die Form ändert sich.
+        explanation: >-
+          Nur der Blick wechselt: In Notiz B richtet Livia ihre Kamera auf das Mädchen.
+  - type: section
+    id: blickwechsel
+    title: Die Kamera wechselt die Blickrichtung
+    blocks:
+      - type: text
+        text: >-
+          Am nächsten Tag lobt das Volk Marcus. Livias Kamera zeigt den **Täter**, der etwas tut, oder den
+          **Betroffenen**, dem etwas geschieht. Wer im Bild ist, wird Subjekt.
+          „Täter“ heißt hier nur: Er handelt, auch wenn es etwas Gutes ist.
+      - type: figure
+        image: images/blickwechsel-praesens.svg
+        alt: >-
+          Oben, mit der Kamera auf Populus, der Satz Populus Mārcum laudat aus zwei Wörtern und den Steinen lauda
+          und t. Unten, mit der Kamera auf Mārcus, der Satz Mārcus ā populō laudātur mit den Steinen laudā und
+          tur. Populus und ā populō tragen die Zahl 1, Mārcum und Mārcus die Zahl 2.
+        caption: Achte bei den Wörtern mit gleicher Zahl auf den Kasus.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Beim Blickwechsel wird das Akkusativobjekt (*Mārcum*) zum Subjekt im Nominativ (*Mārcus*). Ein Täter, der
+          eine Person ist, wandert in den Ablativ mit *ā* oder *ab*, „von“: *ā populō*, „vom Volk“. Das Verb bekommt eine
+          Passivendung: *laudātur*, „er wird gelobt“.
+      - type: definition
+        term: Passiv
+        explanation: >-
+          Die Leideform: Mit dem Subjekt geschieht etwas. Im Deutschen mit „werden“: er wird gelobt. Gegenteil: Aktiv
+          (Tatform), er lobt.
+  - type: section
+    id: baukasten
+    title: Rote Steine im Baukasten
+    blocks:
+      - type: text
+        text: >-
+          Im Baukasten kommt statt der lila Personalendung eine rote **Passivendung**. Der Stamm bleibt, der Bindevokal meist auch (siehe
+          Merke). Wie im Aktiv ist das a des Stamms vor ‑t und ‑nt kurz (*lauda|t*), sonst lang (*laudā|tur*); vor ‑ō
+          und ‑or fällt es weg (*laud|or*).
+      - type: figure
+        image: images/baukasten-passiv-praesens.svg
+        alt: >-
+          Vier Paare aus Steinen, links Aktiv, rechts Passiv: laud und ō zu laud und or; lauda und t zu laudā und
+          tur; reg, i und s zu reg, e und ris; reg, u und nt zu reg, u und ntur. Die Passivendungen sind rot mit
+          Zacken an der linken Kante.
+        caption: Vergleiche links und rechts. Welcher Stein ändert sich, welche bleiben?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: laudāre (loben) im Präsens
+        header: [Aktiv, Passiv]
+        rows:
+          - [laudō – ich lobe, laudor – ich werde gelobt]
+          - [laudās – du lobst, laudāris – du wirst gelobt]
+          - ["laudat – er, sie, es lobt", "laudātur – er, sie, es wird gelobt"]
+          - [laudāmus – wir loben, laudāmur – wir werden gelobt]
+          - [laudātis – ihr lobt, laudāminī – ihr werdet gelobt]
+          - [laudant – sie loben, laudantur – sie werden gelobt]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              In der 1. Person Singular wird ‑ō zu ‑or (*laudor*). In der konsonantischen und der gemischten
+              Konjugation steht vor ‑ris der Bindevokal e (*reg|e|ris*, „du wirst gelenkt“, *cap|e|ris*, „du wirst gefangen“). In beiden
+              Konjugationen steht vor ‑ntur u, auch in der i‑Konjugation (*audiuntur*).
+          - type: text
+            text: |-
+              - Passiv ist keine Zeit: *laudātur* heißt „er wird gelobt“, jetzt.
+              - Ein Täter, der eine Person ist, steht mit *ā* (vor Vokal und h *ab*) im Ablativ.
+              - Eine Sache steht im Ablativ ohne Präposition, „durch“: *Urbs flammīs dēlētur*, „Die Stadt wird durch Flammen zerstört“.
+              - Oft fehlt der Täter. Dann passt auch „man“: *Mārcus laudātur*, „Marcus wird gelobt“ oder „Man lobt Marcus“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k, v wie w."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: vocāre
+            forms: [vocō]
+            source: rufen
+          - target: monēre
+            forms: [moneō]
+            source: ermahnen
+          - target: audīre
+            forms: [audiō]
+            source: hören
+          - target: capere
+            forms: [capiō]
+            source: fangen, ergreifen, erobern
+          - target: mittere
+            forms: [mittō]
+            source: schicken
+          - target: servāre
+            forms: [servō]
+            source: retten
+          - target: mīles
+            forms: [mīlitis]
+            gender: m
+            source: der Soldat
+          - target: fūr
+            forms: [fūris]
+            gender: m
+            source: der Dieb
+          - target: magister
+            forms: [magistrī]
+            gender: m
+            source: der Lehrer
+          - target: discipulus
+            forms: [discipulī]
+            gender: m
+            source: der Schüler
+          - target: nūntius
+            forms: [nūntiī]
+            gender: m
+            source: der Bote
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
+          - target: ā / ab
+            note: mit Ablativ
+            source: von
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: formen-zuordnen
+        text: Was heißt die Form? Ordne zu.
+        pairs:
+          - { left: vocāmur, right: wir werden gerufen }
+          - { left: monēminī, right: ihr werdet ermahnt }
+          - { left: audītur, right: "er, sie, es wird gehört" }
+          - { left: mittuntur, right: sie werden geschickt }
+        distractors: [wir rufen, sie schicken]
+        explanation: >-
+          Rote Passivendungen (‑mur, ‑minī, ‑tur, ‑ntur) übersetzt du mit „werden“. „wir rufen“ und „sie schicken“
+          wären Aktiv: vocāmus, mittunt.
+      - type: vue-component
+        id: baukasten-passiv
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          hinweis: Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich.
+          zuViele: Die Form hat nur {n} Steine. Nimm einen Trennstrich weg.
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue: vocāre · 3. Person Plural · Passiv (sie werden gerufen)"
+              teile:
+                - { art: stamm, text: voca }
+                - { art: passiv-endung, text: ntur, platz: Endung }
+              wahl:
+                - [voca, vocā]
+                - [nt, tur, ntur]
+              regeln:
+                - Vor ‑nt ist das a des Stamms kurz.
+                - Gesucht ist eine Passivendung für „sie“, also für mehrere Personen.
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm und Passivendung: monēminī (ihr werdet ermahnt)"
+              teile:
+                - { art: stamm, text: monē }
+                - { art: passiv-endung, text: minī }
+              regeln:
+                - Der Stamm der e‑Konjugation reicht bis zum e.
+                - Die Passivendung für „ihr“ steht ganz am Ende. Wie viele Buchstaben hat sie?
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm, Bindevokal und Passivendung: capiuntur (sie werden gefangen)"
+              teile:
+                - { art: stamm, text: capi }
+                - { art: bindevokal, text: u }
+                - { art: passiv-endung, text: ntur }
+              regeln:
+                - In capiuntur gehört das i zum Stamm.
+                - Vor der Endung für „sie“ steht ein Bindevokal. Welcher Buchstabe ist es?
+                - Die Passivendung für „sie“ beginnt mit n.
+            - modus: bauen
+              auftrag: "Baue: capere · 1. Person Singular · Passiv (ich werde gefangen)"
+              teile:
+                - { art: stamm, text: capi }
+                - { art: passiv-endung, text: or, platz: Endung }
+              wahl:
+                - [cap, capi]
+                - [ō, or, ris]
+              regeln:
+                - In der gemischten Konjugation gehört das i vor ‑or zum Stamm.
+                - In der 1. Person Singular endet die Passivendung auf r. Welcher Stein passt?
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm, Bindevokal und Passivendung: mittitur (er, sie, es wird geschickt)"
+              teile:
+                - { art: stamm, text: mitt }
+                - { art: bindevokal, text: i }
+                - { art: passiv-endung, text: tur }
+              regeln:
+                - In der konsonantischen Konjugation endet der Stamm auf einen Konsonanten.
+                - Zwischen Stamm und Endung steht ein Bindevokal.
+                - Die Passivendung für „er, sie, es“ hat drei Buchstaben.
+        examples:
+          accepted:
+            - { answer: [voca, ntur], seed: 1 }
+            - { answer: [monē, minī], seed: 2 }
+            - { answer: [capi, u, ntur], seed: 3 }
+          rejected:
+            - { answer: [voca, nt], seed: 1 }
+            - { answer: [mon, ēminī], seed: 2 }
+            - { answer: [capiu, ntur], seed: 3 }
+      - type: true-false
+        id: taeter-finden
+        text: "Im Satz „Nūntius ā mīlitibus mittitur.“ ist der Bote der Täter."
+        answer: false
+        hint: Wer steht mit ā oder ab im Ablativ?
+        explanation: >-
+          Die Täter sind die Soldaten (ā mīlitibus). Der Bote ist Subjekt und Betroffener: Er wird von den
+          Soldaten geschickt.
+      - type: language-task
+        id: blick-wechseln
+        languages: { source: de, target: la }
+        task: >-
+          Wechsle den Blick: Schreib den Satz im Passiv, mit dem Betroffenen als Subjekt. Längenzeichen musst du
+          nicht schreiben.
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: Magister discipulōs vocat.
+            target: Discipulī ā magistrō vocantur.
+            accepted: [Ā magistrō discipulī vocantur., Discipulī vocantur ā magistrō.]
+            mistakes:
+              - answer: Discipulos a magistro vocantur.
+                message: Wer im Bild ist, wird Subjekt. In welchem Kasus steht das Subjekt?
+              - answer: Discipuli a magistro vocant.
+                message: Das Verb braucht eine rote Passivendung. Welche passt zu „sie“?
+              - answer: Discipuli magistro vocantur.
+                message: Der Täter ist eine Person. Was steht dann vor dem Ablativ?
+            examples:
+              accepted: [Discipuli a magistro vocantur, A magistro discipuli vocantur.]
+          - cue: Mīlitēs fūrem capiunt.
+            target: Fūr ā mīlitibus capitur.
+            accepted: [Ā mīlitibus fūr capitur., Fūr capitur ā mīlitibus.]
+            mistakes:
+              - answer: Furem a militibus capitur.
+                message: Wer im Bild ist, wird Subjekt. In welchem Kasus steht das Subjekt?
+              - answer: Fur a militibus capiuntur.
+                message: Das Subjekt ist jetzt der Dieb, also nur einer. Welche Passivendung passt zu „er“?
+              - answer: Fur a milites capitur.
+                message: Nach ā steht der Ablativ. Wie heißt der Ablativ Plural von mīles?
+            examples:
+              accepted: [Fur a militibus capitur.]
+      - type: language-task
+        id: meldungen-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze Livias Meldungen ins Deutsche.
+        form: { case: hint, punctuation: ok }
+        items:
+          - target: Discipulī ā magistrō monentur.
+            source: (Die |)Schüler werden (vom|von dem) Lehrer (ermahnt|gemahnt).
+            accepted:
+              - Vom Lehrer werden die Schüler ermahnt.
+              - Vom Lehrer werden Schüler ermahnt.
+            mistakes:
+              - answer: Die Schüler ermahnen den Lehrer.
+                message: monentur hat eine rote Endung. Handeln die Schüler, oder geschieht ihnen etwas?
+              - answer: Die Schüler wurden vom Lehrer ermahnt.
+                message: monentur steht im Präsens. In welcher Zeit steht „wurden“? Welche Form von „werden“ brauchst du für jetzt?
+              - answer: Die Schüler werden ermahnt.
+                message: "ā magistrō fehlt in deiner Übersetzung: Von wem werden die Schüler ermahnt?"
+              - answer: Die Schüler sind vom Lehrer ermahnt.
+                message: Das beschreibt einen Zustand. Das Passiv im Präsens bildest du mit „werden“.
+            examples:
+              accepted:
+                [
+                  Die Schüler werden vom Lehrer ermahnt,
+                  Schüler werden vom Lehrer ermahnt.,
+                  Vom Lehrer werden die Schüler ermahnt.,
+                ]
+          - target: Epistula mittitur.
+            source: (Der|Ein) Brief wird (geschickt|gesendet|gesandt|verschickt|abgeschickt|losgeschickt).
+            accepted:
+              - Man schickt den Brief.
+              - Man schickt einen Brief.
+              - Man sendet den Brief.
+              - Man sendet einen Brief.
+              - Man verschickt den Brief.
+              - Man verschickt einen Brief.
+            mistakes:
+              - answer: Der Brief schickt.
+                message: mittitur hat eine rote Endung. Wer schickt hier, und was geschieht mit dem Brief?
+            examples:
+              accepted: [Ein Brief wird geschickt., Man schickt den Brief]
+          - target: Ā mīlitibus vocāmur.
+            source: Wir werden von (den |)Soldaten (gerufen|aufgerufen).
+            accepted: [Von den Soldaten werden wir gerufen., Von Soldaten werden wir gerufen.]
+            mistakes:
+              - answer: Wir rufen die Soldaten.
+                message: vocāmur hat eine rote Endung. Wer ruft hier?
+              - answer: Wir werden gerufen.
+                message: "ā mīlitibus fehlt in deiner Übersetzung: Von wem werden wir gerufen?"
+            examples:
+              accepted: [Von den Soldaten werden wir gerufen]
+      - type: text
+        text: >-
+          Livias Tafel füllt sich. Als Nächstes berichtet sie, was gestern geschah und was morgen geschehen wird:
+          Dafür bekommen die roten Steine Tempuszeichen.

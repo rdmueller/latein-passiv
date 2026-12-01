@@ -1,0 +1,249 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Verkleidete Verben: die Deponentien"
+description: Deponentien haben passive Formen, aber aktive Bedeutung. Wie du sie erkennst und übersetzt.
+competencies: [deponentien]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Redner auf dem Forum
+    blocks:
+      - type: text
+        text: >-
+          Auf dem Forum spricht ein Redner (eine erfundene Figur). Er bewirbt sich um ein Amt in der Stadt und will die
+          Bürger für sich gewinnen. Livia schreibt mit, was er tut.
+
+
+          Nach dieser Seite kannst du Deponentien erkennen, die passive Formen, aber aktive Bedeutung haben, und sie
+          richtig übersetzen. Du brauchst dafür das Passiv im Präsens- und im Perfektstamm.
+      - type: single-choice
+        id: redner-uebersetzen
+        text: Livia notiert einen Satz. Wie übersetzt du ihn?
+        material:
+          - type: text
+            text: "*Ōrātor populum hortātur.* (hortārī: ermahnen, auffordern)"
+        options:
+          - text: Der Redner wird vom Volk ermahnt.
+            correct: false
+            info: Dafür bräuchte der Satz den Täter mit ā, ā populō. Hier steht aber populum, ein Akkusativ.
+          - text: Das Volk ermahnt den Redner.
+            correct: false
+            info: Das Volk steht im Akkusativ (populum). Subjekt ist der Redner, ōrātor.
+          - text: Der Redner ermahnt das Volk.
+            correct: true
+            info: hortātur sieht passiv aus, bedeutet aber aktiv. Der Redner handelt, populum ist das Objekt.
+        explanation: hortātur hat eine rote Endung und trotzdem ein Akkusativobjekt. Das Verb ist verkleidet.
+  - type: section
+    id: baukasten
+    title: Rote Steine, aktive Bedeutung
+    blocks:
+      - type: text
+        text: >-
+          Manche Verben haben fast nur passive Formen, aber eine aktive Bedeutung. Sie heißen **Deponentien** (Einzahl:
+          Deponens). Du kannst sie dir als verkleidete Verben vorstellen: Die rote Endung ist nur Verkleidung, die
+          Kamera zeigt trotzdem den Täter.
+      - type: figure
+        image: images/verkleidet-deponens.svg
+        alt: >-
+          Oben der Satz Ōrātor cīvēs monet mit den Steinen mone und t, die Kamera auf Ōrātor. Unten der Satz Ōrātor
+          cīvēs hortātur mit den Steinen hortā und tur, die Kamera wieder auf Ōrātor. Beide heißen: Der Redner
+          ermahnt die Bürger.
+        caption: Vergleiche die Endungen und die Übersetzungen. Was ändert sich, was bleibt?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Ein Deponens erkennst du im Wörterbuch an der Grundform mit Passivendung: *hortārī, hortor, hortātus sum*. Im
+          Satz verrät es oft ein Akkusativobjekt: Ein echtes Passiv hat meist keins.
+      - type: definition
+        term: Deponens
+        explanation: Ein Verb mit (fast nur) passiven Formen, aber aktiver Bedeutung, zum Beispiel hortārī „ermahnen“. Mehrzahl Deponentien.
+      - type: table
+        caption: hortārī (ermahnen) im Präsens und Perfekt
+        header: [Präsens, Perfekt]
+        rows:
+          - [hortor – ich ermahne, hortātus sum – ich habe ermahnt]
+          - [hortāris – du ermahnst, hortātus es – du hast ermahnt]
+          - ["hortātur – er, sie, es ermahnt", "hortātus est – er hat ermahnt"]
+          - [hortantur – sie ermahnen, hortātī sunt – sie haben ermahnt]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |-
+              - Deponentien gibt es in allen Konjugationen. Alle Formen, die du kennst, bilden sie wie das Passiv, mit denselben Tempuszeichen.
+              - Auch der Infinitiv ist aktiv: *hortārī* heißt „ermahnen“, nicht „ermahnt werden“.
+              - Das Perfekt übersetzt du aktiv: *hortātus est*, „er hat ermahnt“. Auch das PPP eines Deponens hat aktive Bedeutung: *hortātus*, „einer, der ermahnt hat“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Alle Verben hier sind Deponentien. Aussprache: qu wie kw (*loquī* wie „lokwi“), c wie k."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: cōnārī
+            forms: [cōnor, cōnātus sum]
+            source: versuchen
+          - target: verērī
+            forms: [vereor, veritus sum]
+            source: fürchten, sich scheuen
+          - target: loquī
+            forms: [loquor, locūtus sum]
+            source: sprechen, reden
+          - target: sequī
+            forms: [sequor, secūtus sum]
+            source: folgen (mit Akkusativ)
+          - target: patī
+            forms: [patior, passus sum]
+            source: erleiden, ertragen
+          - target: experīrī
+            forms: [experior, expertus sum]
+            source: versuchen, erfahren
+          - target: ōrātor
+            forms: [ōrātōris]
+            gender: m
+            source: der Redner
+          - target: perīculum
+            forms: [perīculī]
+            gender: n
+            source: die Gefahr
+          - target: tum
+            source: dann, da
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: deponentien-zuordnen
+        text: Was heißt die Form? Ordne zu.
+        pairs:
+          - { left: loquitur, right: "er, sie, es spricht" }
+          - { left: verēmur, right: wir fürchten }
+          - { left: sequēbantur, right: sie folgten }
+          - { left: cōnābitur, right: "er, sie, es wird versuchen" }
+        distractors: [wir werden gefürchtet, sie wurden verfolgt]
+        explanation: >-
+          Deponentien übersetzt du aktiv, auch mit roter Endung. „wir werden gefürchtet“ wäre ein echtes Passiv; das
+          kann verērī nicht bilden.
+      - type: true-false
+        id: livia-fuerchtet
+        text: "„Līvia ōrātōrem nōn verēbātur.“ heißt: Livia wurde vom Redner nicht gefürchtet."
+        answer: false
+        hint: Welches Wort steht im Akkusativ, und welches Verb ist ein Deponens?
+        explanation: verērī ist ein Deponens mit Akkusativobjekt. Der Satz heißt „Livia fürchtete den Redner nicht.“
+      - type: vue-component
+        id: baukasten-deponens
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          hinweis: Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich.
+          zuViele: Die Form hat nur {n} Steine. Nimm einen Trennstrich weg.
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm, Tempuszeichen und Passivendung: cōnābantur (sie versuchten)"
+              teile:
+                - { art: stamm, text: cōnā }
+                - { art: tempus, text: ba }
+                - { art: passiv-endung, text: ntur }
+              regeln:
+                - In cōnābantur gehört das ā zum Stamm.
+                - Das Imperfekt hat ein Tempuszeichen mit zwei Buchstaben.
+                - Die Passivendung für „sie“ beginnt mit n.
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm, Tempuszeichen und Passivendung: loquēris (du wirst sprechen)"
+              teile:
+                - { art: stamm, text: loqu }
+                - { art: tempus, text: ē }
+                - { art: passiv-endung, text: ris }
+              regeln:
+                - In der konsonantischen Konjugation endet der Stamm auf einen Konsonanten; qu gehört zusammen.
+                - Das Futurzeichen der konsonantischen Konjugation ist ein einzelner Vokal.
+                - Die Passivendung für „du“ hat drei Buchstaben.
+            - modus: bauen
+              auftrag: "Baue: verērī · 3. Person Singular · Präsens (er, sie, es fürchtet)"
+              teile:
+                - { art: stamm, text: verē, platz: Stamm }
+                - { art: passiv-endung, text: tur, platz: Endung }
+              wahl:
+                - [ver, verē]
+                - [t, tur, ntur]
+              regeln:
+                - In der e‑Konjugation reicht der Stamm hier bis zum ē.
+                - Ein Deponens hat passive Endungen, auch wenn du aktiv übersetzt.
+        examples:
+          accepted:
+            - { answer: [cōnā, ba, ntur], seed: 1 }
+            - { answer: [loqu, ē, ris], seed: 2 }
+          rejected:
+            - { answer: [cōn, āba, ntur], seed: 1 }
+            - { answer: [loquē, ris], seed: 2 }
+      - type: language-task
+        id: formen-bilden
+        languages: { source: de, target: la }
+        task: Bilde die Form des Deponens. Längenzeichen musst du nicht schreiben.
+        form: { accents: ok, case: ok }
+        items:
+          - cue: "loquī · 3. Person Plural · Präsens (sie sprechen)"
+            target: loquuntur
+            mistakes:
+              - answer: loquunt
+                message: loquī ist ein Deponens. Welche Endung hat es für „sie“?
+          - cue: "experīrī · 1. Person Singular · Futur I (ich werde versuchen)"
+            target: experiar
+            mistakes:
+              - answer: experiebor
+                message: In der i‑Konjugation zeigt nicht ‑be‑ das Futur. Welcher Vokal steht in der 1. Person Singular?
+              - answer: experior
+                message: experior ist Präsens. Welcher Vokal zeigt in der 1. Person Singular das Futur?
+          - cue: "cōnārī · 3. Person Singular · Perfekt (er hat versucht)"
+            target: cōnātus est
+            mistakes:
+              - answer: conatur
+                message: cōnātur ist Präsens. Das Perfekt eines Deponens baust du aus PPP und esse.
+      - type: language-task
+        id: redner-uebersetzen-2
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze, was Livia über den Redner notiert.
+        form: { case: hint, punctuation: ok }
+        items:
+          - target: Ōrātor perīculum nōn veritus est.
+            source: Der Redner (hat die Gefahr nicht gefürchtet|fürchtete die Gefahr nicht).
+            accepted:
+              - Der Redner hat sich vor der Gefahr nicht gefürchtet.
+              - Der Redner fürchtete sich nicht vor der Gefahr.
+              - Die Gefahr hat der Redner nicht gefürchtet.
+              - Der Redner hat sich nicht vor der Gefahr gefürchtet.
+              - Der Redner hat die Gefahr nicht gescheut.
+              - Der Redner scheute die Gefahr nicht.
+              - Der Redner scheute sich nicht vor der Gefahr.
+              - Der Redner hat sich vor der Gefahr nicht gescheut.
+            mistakes:
+              - answer: Der Redner ist von der Gefahr nicht gefürchtet worden.
+                message: verērī ist ein Deponens. Die Form ist verkleidet, die Bedeutung aktiv. Wer fürchtet hier?
+              - answer: Der Redner ist von der Gefahr nicht gefürchtet.
+                message: verērī ist ein Deponens und hat aktive Bedeutung. Wer fürchtet hier was?
+            examples:
+              accepted: [Der Redner hat die Gefahr nicht gefürchtet, Der Redner fürchtete die Gefahr nicht.]
+          - target: Tum multī cīvēs ōrātōrem secūtī sunt.
+            source: Dann (sind viele Bürger dem Redner gefolgt|folgten viele Bürger dem Redner).
+            accepted:
+              - Da sind viele Bürger dem Redner gefolgt.
+              - Da folgten viele Bürger dem Redner.
+              - Viele Bürger folgten dann dem Redner.
+              - Viele Bürger sind dann dem Redner gefolgt.
+              - Dann folgten dem Redner viele Bürger.
+              - Dann sind dem Redner viele Bürger gefolgt.
+            mistakes:
+              - answer: Dann sind viele Bürger vom Redner verfolgt worden.
+                message: sequī ist ein Deponens mit Akkusativ. ōrātōrem ist das Objekt. Wer folgt wem?
+            examples:
+              accepted: [Dann sind viele Bürger dem Redner gefolgt, Dann folgten viele Bürger dem Redner.]
+      - type: text
+        text: >-
+          Viele Bürger folgen dem Redner. Livia will ihm eine Frage stellen und braucht dafür Mut. Wie sie das auf die
+          Tafel schreibt, zeigt die letzte Seite: Verben, die nur im Perfekt verkleidet sind.

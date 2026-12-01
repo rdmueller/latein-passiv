@@ -1,0 +1,193 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Der Bote meldet: AcI mit Infinitiv Passiv"
+description: Ein AcI mit Infinitiv Passiv, gleichzeitig oder vorzeitig. Das PPP richtet sich nach dem Subjektsakkusativ.
+competencies: [aci-passiv]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Bote auf dem Forum
+    blocks:
+      - type: text
+        text: >-
+          Ein Bote kommt aus einer Stadt in der Nähe auf das Forum. Livia hört zu und schreibt mit. Der Bote meldet,
+          was dort mit den Menschen geschehen ist.
+
+
+          Nach dieser Seite kannst du einen AcI mit Infinitiv Passiv erkennen und übersetzen, gleichzeitig oder
+          vorzeitig. Du brauchst dafür den AcI mit Vorzeitigkeit und die Infinitive Passiv.
+      - type: single-choice
+        id: wann-besiegt
+        text: Wann geschieht das Erobern?
+        material:
+          - type: text
+            text: "*Nūntius dīcit oppidum captum esse.* (oppidum: die Stadt)"
+        options:
+          - text: während der Bote spricht
+            correct: false
+            info: Dann stünde der Infinitiv Präsens Passiv capī.
+          - text: bevor der Bote spricht
+            correct: true
+            info: captum esse ist Infinitiv Perfekt Passiv. Das Erobern liegt vor dem Melden.
+          - text: nachdem der Bote gesprochen hat
+            correct: false
+            info: Für später gibt es eine eigene Form. captum esse ist Infinitiv Perfekt.
+        explanation: Der Infinitiv Perfekt Passiv zeigt die Vorzeitigkeit, wie der Infinitiv Perfekt im Aktiv.
+  - type: section
+    id: baukasten
+    title: Gleichzeitig oder vorzeitig
+    blocks:
+      - type: text
+        text: >-
+          Im AcI steht der Subjektsakkusativ. Bei einem Infinitiv Passiv ist er der Betroffene: *urbem capī*, „dass
+          die Stadt erobert wird“. Das Zeitverhältnis zeigt der Infinitiv, gemessen am Kern (dem Prädikat des
+          ganzen Satzes, zum Beispiel *dīcit*): Infinitiv Präsens Passiv
+          heißt gleichzeitig, Infinitiv Perfekt Passiv heißt vorzeitig.
+      - type: figure
+        image: images/zeitleiste-aci-passiv.svg
+        alt: >-
+          Zwei Zeitleisten. Oben: Nūntius dīcit urbem capī. Der blaue Punkt „dass die Stadt erobert wird“ liegt auf der
+          roten Marke des Kerns dīcit: zur selben Zeit. Unten: Nūntius dīcit urbem captam esse. Der blaue Punkt „dass
+          die Stadt erobert worden ist“ liegt vor der roten Marke: vorher.
+        caption: Wo liegt der blaue Punkt, gemessen an der roten Marke?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Das PPP im Infinitiv Perfekt Passiv richtet sich nach dem Subjektsakkusativ, im Akkusativ: *urbem captam
+          esse*, *oppidum captum esse*, *mīlitēs captōs esse*.
+      - type: table
+        caption: Das deutsche Tempus richtet sich nach dem Kern und dem Zeitverhältnis
+        header: [Kern und AcI, Übersetzung]
+        rows:
+          - ["dīcit · gleichzeitig (capī)", dass die Stadt erobert wird]
+          - ["dīcit · vorzeitig (captam esse)", "dass die Stadt erobert worden ist / erobert wurde"]
+          - ["dīxit · gleichzeitig (capī)", "dass die Stadt erobert wurde / erobert werde"]
+          - ["dīxit · vorzeitig (captam esse)", "dass die Stadt erobert worden war / erobert worden sei"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |-
+              - Steht der Kern in der Vergangenheit (*dīxit*), zeigt das Plusquamperfekt „worden war“, dass es vorher geschah. Auch der Konjunktiv der indirekten Rede ist richtig: „worden sei“.
+              - Einen Täter nennt auch der AcI mit ā/ab: *urbem ā Rōmānīs captam esse*, „dass die Stadt von den Römern erobert worden ist“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k (*dīcit* wie „dikit“), v wie w."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: dīcere
+            forms: [dīcō, dīxī, dictum]
+            source: sagen
+          - target: nūntiāre
+            forms: [nūntiō, nūntiāvī, nūntiātum]
+            source: melden
+          - target: scīre
+            forms: [sciō, scīvī, scītum]
+            source: wissen
+          - target: putāre
+            forms: [putō, putāvī, putātum]
+            source: glauben, meinen
+          - target: vincere
+            forms: [vincō, vīcī, victum]
+            source: besiegen
+          - target: claudere
+            forms: [claudō, clausī, clausum]
+            source: schließen
+          - target: oppidum
+            forms: [oppidī]
+            gender: n
+            source: die Stadt (kleiner), die Festung
+          - target: porta
+            forms: [portae]
+            gender: f
+            source: das Tor
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: language-task
+        id: ppp-im-aci
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle das PPP, das zum Subjektsakkusativ passt.
+        items:
+          - source: Der Bote meldet, dass das Tor geschlossen worden ist.
+            target: "Nūntius nūntiat portam [clausam] esse."
+            distractors: [[clausum, clausa]]
+            mistakes:
+              - answer: clausum
+                message: porta ist ein Femininum. Welche Endung braucht das PPP im Akkusativ?
+              - answer: clausa
+                message: Im AcI steht das PPP im Akkusativ, wie portam. Welche Endung passt?
+          - source: Livia weiß, dass die Feinde besiegt worden sind.
+            target: "Līvia scit hostēs [victōs] esse."
+            distractors: [[victī, victum]]
+            mistakes:
+              - answer: victī
+                message: victī ist Nominativ. Im AcI steht das PPP im Akkusativ, wie hostēs.
+              - answer: victum
+                message: hostēs ist Plural. Welche Endung braucht das PPP?
+      - type: matching
+        id: aci-zuordnen
+        text: Welche Übersetzung passt? Ordne zu.
+        pairs:
+          - { left: Nūntius dīcit oppidum servārī., right: "Der Bote sagt, dass die Stadt gerettet wird." }
+          - { left: Nūntius dīcit oppidum servātum esse., right: "Der Bote sagt, dass die Stadt gerettet worden ist." }
+          - { left: Nūntius dīxit oppidum servātum esse., right: "Der Bote sagte, dass die Stadt gerettet worden war." }
+        distractors: ["Der Bote sagt, dass die Stadt gerettet ist.", "Der Bote sagt, dass er die Stadt gerettet hat."]
+        explanation: >-
+          servārī ist gleichzeitig, servātum esse vorzeitig. Bei dīxit zeigt „worden war“ die Vorzeitigkeit in der
+          Vergangenheit. „gerettet ist“ wäre nur ein Zustand.
+      - type: true-false
+        id: tor-zeit
+        text: "„Līvia putāvit portam claudī.“ Als Livia das dachte, war das Tor schon geschlossen worden."
+        answer: false
+        hint: Welcher Infinitiv steht im AcI, Präsens oder Perfekt?
+        explanation: claudī ist Infinitiv Präsens Passiv, also gleichzeitig. Livia dachte, dass das Tor gerade geschlossen wurde.
+      - type: language-task
+        id: meldung-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze, was Livia vom Boten aufschreibt.
+        form: { case: hint, punctuation: ok }
+        items:
+          - target: Nūntius nūntiat multōs cīvēs servātōs esse.
+            source: Der Bote meldet, dass viele Bürger gerettet (worden sind|wurden|worden seien).
+            accepted:
+              - Der Bote meldet, viele Bürger seien gerettet worden.
+              - Der Bote meldet, viele Bürger sind gerettet worden.
+              - Der Bote meldet, viele Bürger wurden gerettet.
+              - Der Bote meldet, dass man viele Bürger gerettet hat.
+            mistakes:
+              - answer: Der Bote meldet, dass viele Bürger gerettet sind.
+                message: „gerettet sind“ ist nur ein Zustand. servātōs esse sagt, dass es vorher geschehen ist.
+              - answer: Der Bote meldet, dass viele Bürger gerettet werden.
+                message: servātōs esse ist Infinitiv Perfekt. Ist das Retten gleichzeitig oder vorher?
+              - answer: Der Bote meldet, dass er viele Bürger gerettet hat.
+                message: servātōs esse ist Passiv. Wer wird gerettet, und wird ein Täter genannt?
+            examples:
+              accepted: ["Der Bote meldet, dass viele Bürger gerettet worden sind."]
+          - target: Nūntius nūntiāvit portās ab hostibus clausās esse.
+            source: Der Bote meldete, dass die Tore von den Feinden geschlossen worden (waren|seien).
+            accepted:
+              - Der Bote meldete, die Tore seien von den Feinden geschlossen worden.
+              - Der Bote hat gemeldet, dass die Tore von den Feinden geschlossen worden waren.
+              - Der Bote hat gemeldet, dass die Tore von den Feinden geschlossen worden seien.
+              - Der Bote meldete, die Tore waren von den Feinden geschlossen worden.
+              - Der Bote hat gemeldet, die Tore seien von den Feinden geschlossen worden.
+            mistakes:
+              - answer: Der Bote meldete, dass die Tore von den Feinden geschlossen worden sind.
+                message: Der Kern nūntiāvit steht in der Vergangenheit. Welches Tempus zeigt dann im Deutschen, dass es vorher geschah?
+              - answer: Der Bote meldete, dass die Feinde die Tore geschlossen haben.
+                message: Du übersetzt aktiv. Übersetze mit dem Passiv wie im Lateinischen, und denk an das Zeitverhältnis.
+            examples:
+              accepted: ["Der Bote meldete, dass die Tore von den Feinden geschlossen worden waren."]
+      - type: text
+        text: >-
+          Livias Tafel ist voll mit Meldungen im Passiv. Im nächsten Kapitel hört sie einem Redner zu, und seine Verben
+          sehen passiv aus, obwohl er selbst handelt.
