@@ -106,10 +106,6 @@ blocks:
             forms: [perīculī]
             gender: n
             source: die Gefahr
-          - target: dolor
-            forms: [dolōris]
-            gender: m
-            source: der Schmerz
           - target: tum
             source: dann, da
   - type: section

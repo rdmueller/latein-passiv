@@ -46,6 +46,25 @@ Kapitel 3 `verkleidet` – Verkleidete Verben (keine Wiederholungsseite: alles s
 - `semideponentien`: `semideponentien` – „Ich kann Semideponentien wie audere, ausus sum erkennen und richtig
   übersetzen.“
 
+Übungs-ids je Seite (gebaut):
+
+| Seite | Übungen |
+|---|---|
+| `blickwechsel/das-brauchst-du` | `futur-erkennen` |
+| `blickwechsel/passiv-praesens` | `was-gleich-bleibt`, `formen-zuordnen`, `baukasten-passiv`, `taeter-finden`, `blick-wechseln`, `meldungen-uebersetzen` |
+| `blickwechsel/passiv-imperfekt-futur` | `wann-gelesen`, `legeris-zeit`, `baukasten-zeiten`, `futur-tabelle`, `formen-bilden`, `futur-waehlen`, `meldungen-uebersetzen` |
+| `blickwechsel/fieri` | `quid-fit`, `lesart-zuordnen`, `fieri-formen`, `fieri-tabelle`, `lesart-waehlen`, `geruechte-uebersetzen` |
+| `perfekt/das-brauchst-du` | `ppp-kng` |
+| `perfekt/passiv-perfekt` | `brand-meldung`, `baukasten-perfekt`, `zeiten-zuordnen`, `formen-bilden`, `meldungen-uebersetzen` |
+| `perfekt/infinitive-passiv` | `liste-punkt`, `legere-infinitiv`, `infinitive-zuordnen`, `baukasten-infinitiv`, `infinitiv-waehlen`, `liste-uebersetzen` |
+| `perfekt/aci-passiv` | `wann-besiegt`, `ppp-im-aci`, `aci-zuordnen`, `tor-zeit`, `meldung-uebersetzen` |
+| `verkleidet/deponentien` | `redner-uebersetzen`, `deponentien-zuordnen`, `folgen-wer`, `baukasten-deponens`, `formen-bilden`, `redner-uebersetzen-2` |
+| `verkleidet/semideponentien` | `livia-wagt`, `gaudere-tabelle`, `zeit-waehlen`, `confisus-bedeutung`, `abend-uebersetzen`; Abschnitt `rueckblick` |
+
+Bewusst nicht auf einer Seite: Infinitiv Futur Passiv, Imperativ Passiv und Deponens, Partizipialkonstruktionen,
+Konjunktiv. Der Infinitiv Präsens Passiv (legī) steht auf `infinitive-passiv`, nicht auf `passiv-imperfekt-futur`:
+Die Karte führt ihn als eigene Kompetenz (infinitive-passiv).
+
 passiv-praesensstamm hat zwei Seiten, weil sonst eine Seite zwei neue Ideen (Blickwechsel und Tempuszeichen) und
 mehr als 350 Wörter hätte.
 
@@ -55,10 +74,10 @@ mehr als 350 Wörter hätte.
 - Jede Lernseite hat diese Abschnitte, in dieser Reihenfolge, mit festen ids:
   1. `einstieg`: zwei Sätze Szene aus Livias Stadt, das Seitenziel („Nach dieser Seite kannst du …“), eine
      Einstiegsaufgabe (`single-choice`), die man nicht per Augenschein löst.
-  2. `baukasten` (Titel je Seite verschieden): Erklärung mit Bild aus `src/images/`, Tabelle höchstens zwei Spalten,
+  2. `blickwechsel` (nur `passiv-praesens`) und `baukasten` (Titel je Seite verschieden): Erklärung mit Bild aus `src/images/`, Tabelle höchstens zwei Spalten,
      ein `note` „Merke“ mit der typischen Fehlvorstellung.
   3. `woerter`: ein `vocabulary`-Block „Wörter für die Übungen“, vorher ein Satz zur Aussprache.
-  4. `uebung`: mindestens vier Übungen, leicht → schwer, Mischung wechselt von Seite zu Seite; letzter Block ein Satz
+  4. `uebung`: mindestens vier Übungen (ohne Einstieg), leicht → schwer, Mischung wechselt von Seite zu Seite; letzter Block ein Satz
      „Als Nächstes …“.
 - Wiederholungsseiten (`das-brauchst-du`): Selbstcheck als Text („Kannst du das schon? …“) mit dem Namen jeder
   Kompetenz, eine Tabelle, höchstens zwei Übungen, keine Figuren, kein Setting.
@@ -123,7 +142,14 @@ mehr als 350 Wörter hätte.
 - Blickwechsel-Bilder: je Satz eine Zeile, darüber die Kamera mit dem Objektiv nach unten auf das Subjekt, daneben
   „Kamera auf den Täter (Aktiv)“ bzw. „… den Betroffenen (Passiv)“ und die deutsche Übersetzung. Sucherecken um das
   Subjekt. Nomen als weiße Wortkästen, nur das Verb aus Steinen. Dasselbe Wort in beiden Sätzen trägt dieselbe Zahl
-  (dunkle Scheibe oben rechts); keine sich kreuzenden Pfeile.
+  (dunkle Scheibe oben rechts); keine sich kreuzenden Pfeile. Funktion `blickwechsel` im Script.
+- Zeilenbilder (Funktion `formRows`): Formen aus Steinen untereinander, je mit deutscher Bedeutung, Legende der
+  verwendeten Steinarten. Zeitleiste (Funktion `zeitleiste`) wie in #534: rote Marke = Zeit des Kerns, blauer Punkt
+  = Handlung im AcI, Bereiche vorher / zur selben Zeit / nachher.
+- Bilder der App: `blickwechsel-praesens`, `baukasten-passiv-praesens` (1.1); `baukasten-passiv-imperfekt-futur`
+  (1.2); `blickwechsel-fieri` (1.3); `baukasten-passiv-perfekt` (2.1); `baukasten-infinitiv-passiv` (2.2);
+  `zeitleiste-aci-passiv` (2.3); `verkleidet-deponens` (3.1); `verkleidet-semideponens` (3.2). Wiederholungsseiten
+  haben kein Bild.
 - `alt` sagt, was zu sehen ist; `caption`, worauf man schauen soll. Kein Bild beantwortet eine Übung derselben Seite.
 
 ## Sources
@@ -131,11 +157,28 @@ mehr als 350 Wörter hätte.
 - Lernlandkarte `map/latein.yaml` (lernapps/apps): ids, iCan, requires.
 - Schwester-Apps (live, geöffnet am 2026-12-01): #531 latein-konjugation (Bildsprache, Baukasten), #533 latein-faelle
   (Ablativ ohne Präposition), #534 latein-satz-im-satz (AcI, Zeitverhältnis, Tempus der Übersetzung).
-- Längen und Stammformen: en.wiktionary.org, je Lemma die Kopfzeile `la-verb`/`la-noun` geöffnet. Geprüfte Lemmata:
-  laudō, laudāre · vocō, vocāre · moneō, monēre · audiō, audīre · regō, regere (rēxī, rēctum) · legō, legere (lēgī,
-  lēctum) · capiō, capere (cēpī, captum) · mittō, mittere (mīsī, missum) · dēleō, dēlēre (dēlēvī, dēlētum) · populus,
-  -ī m · fūr, fūris m · mīles, mīlitis m · magister, magistrī m · discipulus, -ī m · urbs, urbis f · hostis, -is m ·
-  flamma, -ae f · epistula, -ae f · puer, puerī m · pater, patris m. Weitere Lemmata kommen mit jeder Seite dazu.
+- Längen und Stammformen: en.wiktionary.org, je Lemma die Kopfzeile `la-verb`/`la-noun`/`la-adj` geöffnet. Alle
+  Lemmata der Wortlisten, mit der Bedeutung, die überall gilt:
+  vocāre (rufen) · monēre, monuī, monitum (ermahnen) · audīre (hören) · capere, cēpī, captum (fangen, ergreifen,
+  erobern) · mittere, mīsī, missum (schicken) · servāre (retten) · mīles, mīlitis m (der Soldat) · fūr, fūris m (der
+  Dieb) · magister, magistrī m (der Lehrer) · discipulus m (der Schüler) · nūntius m (der Bote) · epistula f (der
+  Brief) · ā / ab + Abl. (von) · legere, lēgī, lēctum (lesen) · scrībere (schreiben) · terrēre (erschrecken) ·
+  līberāre (befreien) · exspectāre (erwarten) · aedificāre (bauen) · nāvis f (das Schiff) · templum n (der Tempel) ·
+  mox (bald) · crās (morgen) · fierī, fīō (werden, geschehen, gemacht werden) · facere (machen, tun) · cēna f (das
+  Essen, die Mahlzeit) · servus m (der Sklave) · lībertus m (der Freigelassene) · clāmor, clāmōris m (das Geschrei,
+  der Lärm) · dux, ducis m (der Anführer) · forum n (das Forum, der Marktplatz) · subitō (plötzlich) · magnus, -a, -um
+  (groß) · quid? (was?) · vincere, vīcī, victum (besiegen) · urbs f (die Stadt) · oppidum n (die Stadt (kleiner),
+  die Festung) · hostis m (der Feind) · cīvis m (der Bürger) · multus, -a, -um (viel; Plural viele) · sī (wenn,
+  falls) · dēbēre (müssen) · posse (können) · claudere, clausī, clausum (schließen) · aperīre, aperuī, apertum
+  (öffnen) · porta f (das Tor) · līberī m Pl. (die Kinder) · dīcere, dīxī, dictum (sagen) · nūntiāre (melden) · scīre
+  (wissen) · putāre (glauben, meinen) · cōnārī, cōnātus sum (versuchen) · verērī, veritus sum (fürchten, sich
+  scheuen) · loquī, locūtus sum (sprechen, reden) · sequī, secūtus sum (folgen + Akk.) · patī, passus sum (erleiden,
+  ertragen) · experīrī, expertus sum (versuchen, erfahren) · ōrātor, ōrātōris m (der Redner) · perīculum n (die
+  Gefahr) · tum (dann, da) · audēre, ausus sum (wagen) · gaudēre, gāvīsus sum (sich freuen) · solēre, solitus sum
+  (gewohnt sein, pflegen) · cōnfīdere, cōnfīsus sum (vertrauen + Dat.) · interrogāre (fragen) · respondēre
+  (antworten) · victōria f (der Sieg) · cotīdiē (täglich) · vōx, vōcis f (die Stimme). Im Erklärtext glossiert:
+  laudāre (loben), regere (lenken), dūcere (führen), puella, populus, flamma, dēlēre (zerstören), tuus, novus,
+  Rōmānus.
 - Wikipedia zu Nachrichten im alten Rom: HTTP 429, nicht geprüft; darum keine historische Behauptung.
 
 ## Adding a chapter or round

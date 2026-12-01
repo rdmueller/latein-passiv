@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Am Fluss ist ein Mädchen ins Wasser gefallen, und Marcus hat es herausgezogen. Livia notiert das
-          Ereignis zweimal, für ihre Tafel am Forum.
+          Am Fluss ist ein Mädchen ins Wasser gefallen, und Marcus hat es herausgezogen. Livia notiert es
+          zweimal.
 
 
           Nach dieser Seite kannst du Passivformen im Präsens bilden, erkennen und übersetzen. Du brauchst dafür
@@ -70,8 +70,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Im Konjugationsbaukasten tauschst du nur einen Stein: Statt der lila Personalendung kommt eine rote
-          **Passivendung**. Der Stamm bleibt. Der Bindevokal bleibt meist; nur vor ‑ris steht in der konsonantischen
+          Im Baukasten kommt statt der lila Personalendung eine rote **Passivendung**. Der Stamm bleibt. Der Bindevokal bleibt meist; nur vor ‑ris steht in der konsonantischen
           und der gemischten Konjugation e statt i. Wie im Aktiv
           ist das a des Stamms vor ‑t und ‑nt kurz (*lauda|t*), sonst lang (*laudā|tur*); vor ‑ō und ‑or fällt es
           weg (*laud|or*).
@@ -129,7 +128,7 @@ blocks:
             source: hören
           - target: capere
             forms: [capiō]
-            source: fangen, ergreifen
+            source: fangen, ergreifen, erobern
           - target: mittere
             forms: [mittō]
             source: schicken

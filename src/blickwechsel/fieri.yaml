@@ -200,14 +200,19 @@ blocks:
         items:
           - target: Quid in forō fīēbat?
             source: Was geschah auf dem Forum?
-            accepted: [Was ist auf dem Forum geschehen?, Was passierte auf dem Forum?, Was ist auf dem Forum passiert?]
+            accepted:
+              - Was ist auf dem Forum geschehen?
+              - Was passierte auf dem Forum?
+              - Was ist auf dem Forum passiert?
             mistakes:
               - answer: Was machte er auf dem Forum?
                 message: fīēbat hat kein Objekt und keinen Täter. Fragt der Satz nach einem Täter oder nach einem Ereignis?
               - answer: Was geschieht auf dem Forum?
                 message: ‑ēba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
             examples:
-              accepted: [Was geschah auf dem Forum, Was passierte auf dem Forum?]
+              accepted:
+                - Was geschah auf dem Forum
+                - Was passierte auf dem Forum?
           - target: Lībertus dux fīet.
             source: Der Freigelassene wird Anführer werden.
             accepted: [Der Freigelassene wird der Anführer werden., Der Freigelassene wird ein Anführer werden.]
