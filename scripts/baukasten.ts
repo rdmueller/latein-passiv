@@ -278,6 +278,43 @@ function blickwechsel(title: string, rows: BlickZeile[], kinds: string[], svgTit
   return svg(width, y + 50, svgTitle, b);
 }
 
+interface ZeitZeile {
+  satz: string;
+  /** where the action of the AcI lies: before the core or at the same time */
+  wann: "vorher" | "gleichzeitig";
+  punkt: string;
+  kern: string;
+}
+
+/** A time line per sentence, as in latein-satz-im-satz (#534): red mark = time of the core, blue dot = the AcI. */
+function zeitleiste(title: string, rows: ZeitZeile[], svgTitle: string): string {
+  let b = text(16, 40, title, 28, 700);
+  let y = 84;
+  const xs = { vorher: 110, gleichzeitig: 300, nachher: 490 };
+  for (const r of rows) {
+    b += text(16, y, r.satz, 24, 700);
+    const ly = y + 70;
+    b += `<path d="M24,${ly} H572" stroke="${INK}" stroke-width="2.5" marker-end="url(#pfeil)"/>`;
+    b += text(xs.vorher, ly + 46, "vorher", 22, 400, "middle");
+    b += text(xs.gleichzeitig, ly + 46, "zur selben Zeit", 22, 400, "middle");
+    b += text(xs.nachher, ly + 46, "nachher", 22, 400, "middle");
+    b += `<rect x="${xs.gleichzeitig - 6}" y="${ly - 26}" width="12" height="52" fill="#b3261e"/>`;
+    b += text(xs.gleichzeitig + 14, ly - 30, r.kern, 22, 400);
+    const px = xs[r.wann];
+    b += `<circle cx="${px}" cy="${ly}" r="9" fill="#1f5fa8" stroke="${INK}" stroke-width="1.5"/>`;
+    b += text(16, ly + 82, `● ${r.punkt}`, 22);
+    y += 200;
+  }
+  b +=
+    `<rect x="16" y="${y - 16}" width="12" height="28" fill="#b3261e"/>` +
+    text(40, y + 6, "Rote Marke: die Zeit des Kerns", 22);
+  b +=
+    `<circle cx="22" cy="${y + 30}" r="9" fill="#1f5fa8" stroke="${INK}" stroke-width="1.5"/>` +
+    text(40, y + 38, "Blauer Punkt: die Handlung im AcI", 22);
+  b += text(16, y + 70, "Der Pfeil zeigt von früher nach später.", 22);
+  return svg(600, y + 120, svgTitle, b);
+}
+
 const figures: Record<string, () => string> = {
   "blickwechsel-praesens": () =>
     blickwechsel(
@@ -467,6 +504,25 @@ const figures: Record<string, () => string> = {
       ],
       ["stamm", "perfektstamm", "bindevokal", "infinitiv", "passiv-infinitiv", "ppp", "esse-form"],
       "Infinitive Präsens und Perfekt im Aktiv und Passiv von laudāre und regere",
+    ),
+  "zeitleiste-aci-passiv": () =>
+    zeitleiste(
+      "Wann geschieht es? Gemessen am Kern",
+      [
+        {
+          satz: "Nūntius dīcit urbem capī.",
+          wann: "gleichzeitig",
+          kern: "dīcit",
+          punkt: "capī: dass die Stadt erobert wird",
+        },
+        {
+          satz: "Nūntius dīcit urbem captam esse.",
+          wann: "vorher",
+          kern: "dīcit",
+          punkt: "captam esse: dass die Stadt erobert worden ist",
+        },
+      ],
+      "Zeitleiste: Nūntius dīcit urbem capī. – Nūntius dīcit urbem captam esse.",
     ),
 };
 
