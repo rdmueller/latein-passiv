@@ -307,8 +307,8 @@ Content-Guide.
 - [x] Seite 2.1 perfekt/passiv-perfekt; zeigt den Zwei-Stein-Bau PPP + esse mit KNG, Perfekt, Plusquamperfekt, Futur II
 - [x] Seite 2.2 perfekt/infinitive-passiv; zeigt Infinitiv Präsens und Perfekt Passiv
 - [x] Seite 2.3 perfekt/aci-passiv; zeigt den AcI mit Infinitiv Passiv auf der Zeitleiste
-- [ ] Seite 3.1 verkleidet/deponentien; zeigt verkleidete Verben aller Konjugationen
-- [ ] Seite 3.2 verkleidet/semideponentien; zeigt Verben, die nur im Perfekt verkleidet sind, mit Rückblick
+- [x] Seite 3.1 verkleidet/deponentien; zeigt verkleidete Verben aller Konjugationen
+- [x] Seite 3.2 verkleidet/semideponentien; zeigt Verben, die nur im Perfekt verkleidet sind, mit Rückblick
 <!-- tasks: pages (9 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

@@ -249,6 +249,7 @@ interface BlickZeile {
 function blickwechsel(title: string, rows: BlickZeile[], kinds: string[], svgTitle: string): string {
   let b = text(16, 40, title, 28, 700);
   let y = 150;
+  let maxX = 0;
   for (const row of rows) {
     let x = 24;
     let first = 0;
@@ -263,18 +264,26 @@ function blickwechsel(title: string, rows: BlickZeile[], kinds: string[], svgTit
       if (n) b += badge(x + made.w, y, n);
       x += made.w + 20;
     });
+    maxX = Math.max(maxX, x);
     b += cameraDown(24 + first / 2, y - 10) + text(150, y - 46, row.label, 24, 700) + text(150, y - 16, row.de, 24);
     y += H + 100;
   }
   y -= 60;
   b += viewfinder(26, y + 2, 44, 26) + text(86, y + 24, "Sucherecken: Die Kamera zeigt das Subjekt.", 24);
-  b += badge(60, y + 50, "1") + text(86, y + 66, "Gleiche Zahl: dasselbe Wort, anderer Kasus", 24);
-  y += 84;
+  if (rows.some((r) => r.badges.some(Boolean))) {
+    b += badge(60, y + 50, "1") + text(86, y + 66, "Gleiche Zahl: dasselbe Wort, anderer Kasus", 24);
+    y += 84;
+  } else y += 44;
   for (const k of kinds) {
     b += legend(24, y, k, LEGEND[k] ?? k);
     y += 40;
   }
-  const width = Math.max(600, ...rows.map((r) => 170 + r.de.length * 12));
+  const width = Math.max(
+    600,
+    ...rows.map((r) => 170 + Math.max(r.de.length * 12, r.label.length * 13)),
+    32 + title.length * 15,
+    maxX + 10,
+  );
   return svg(width, y + 50, svgTitle, b);
 }
 
@@ -356,6 +365,48 @@ const figures: Record<string, () => string> = {
       ],
       ["wort", "stamm", "bindevokal", "endung"],
       "Blickwechsel: Servī cēnam faciunt. – Cēna ā servīs fit.",
+    ),
+
+  "verkleidet-deponens": () =>
+    blickwechsel(
+      "Rote Endung, Kamera auf dem Täter",
+      [
+        {
+          label: "Aktiv: lila Endung",
+          de: "Der Redner ermahnt die Bürger.",
+          words: [[wort("Ōrātor")], [wort("cīvēs")], [s("stamm", "mone"), s("endung", "t")]],
+          badges: ["", "", ""],
+        },
+        {
+          label: "Deponens: rot, aber aktiv",
+          de: "Der Redner ermahnt die Bürger.",
+          words: [[wort("Ōrātor")], [wort("cīvēs")], [s("stamm", "hortā"), s("passiv-endung", "tur")]],
+          badges: ["", "", ""],
+        },
+      ],
+      ["wort", "stamm", "endung", "passiv-endung"],
+      "Ōrātor cīvēs monet. – Ōrātor cīvēs hortātur. Beide Sätze: Der Redner ermahnt die Bürger.",
+    ),
+
+  "verkleidet-semideponens": () =>
+    blickwechsel(
+      "Nur im Perfekt verkleidet",
+      [
+        {
+          label: "Präsens: lila Endung, aktiv",
+          de: "Livia vertraut dem Redner.",
+          words: [[wort("Līvia")], [wort("ōrātōrī")], [s("stamm", "cōnfīd"), s("bindevokal", "i"), s("endung", "t")]],
+          badges: ["", "", ""],
+        },
+        {
+          label: "Perfekt: PPP und esse, aktiv",
+          de: "Livia hat dem Redner vertraut.",
+          words: [[wort("Līvia")], [wort("ōrātōrī")], [s("ppp", "cōnfīsa")], [s("esse-form", "est")]],
+          badges: ["", "", "", ""],
+        },
+      ],
+      ["wort", "stamm", "endung", "ppp", "esse-form"],
+      "Līvia ōrātōrī cōnfīdit. – Līvia ōrātōrī cōnfīsa est. Beide Sätze aktiv.",
     ),
 
   "baukasten-passiv-praesens": () => {

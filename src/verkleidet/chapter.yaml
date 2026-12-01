@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verkleidete Verben
+summary: Deponentien sehen passiv aus und bedeuten aktiv. Semideponentien sind nur im Perfekt verkleidet.
+pages: [deponentien, semideponentien]
