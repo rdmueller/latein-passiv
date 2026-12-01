@@ -120,7 +120,10 @@ mehr als 350 Wörter hätte.
   - Neu: `passiv-endung` rot #b3261e, Form `zacken` (Zackenkante links, drei Zacken); `passiv-infinitiv` rot #b3261e, Form `zackenspitze`
     (Zacken links, Spitze rechts) für -rī/-ī; `ppp` braun #7a4a1e, Form `fahne` (abgeschrägte Ecke oben rechts);
     `esse-form` weiß mit dickem schwarzem Rand, Form `oval`. Grün bleibt frei für den Modus-Stein von #536.
-- Kamera-Symbol: dunkelgraue Kamera mit Objektiv, das auf das Wort im Bild zeigt; Text „Kamera auf …“ daneben.
+- Blickwechsel-Bilder: je Satz eine Zeile, darüber die Kamera mit dem Objektiv nach unten auf das Subjekt, daneben
+  „Kamera auf den Täter (Aktiv)“ bzw. „… den Betroffenen (Passiv)“ und die deutsche Übersetzung. Sucherecken um das
+  Subjekt. Nomen als weiße Wortkästen, nur das Verb aus Steinen. Dasselbe Wort in beiden Sätzen trägt dieselbe Zahl
+  (dunkle Scheibe oben rechts); keine sich kreuzenden Pfeile.
 - `alt` sagt, was zu sehen ist; `caption`, worauf man schauen soll. Kein Bild beantwortet eine Übung derselben Seite.
 
 ## Sources
@@ -148,4 +151,16 @@ mehr als 350 Wörter hätte.
 
 ## Rules learned from mistakes
 
-None yet.
+- Ein `bauen`-Platz, dessen Wahl Aktiv- und Passivendungen mischt, bekommt `platz: Endung` (neutral): Sonst färbt
+  der Baukasten auch die Aktivendungen rot, und Farbe und Platzname verraten die Lösung (Fachprüfung Seite 1.1).
+- Ein `bauen`-Platz mit nur einem Stein ist reines Abhaken: immer mindestens zwei echte Wahlen (voca/vocā,
+  cap/capi) (Lernenden-Check 1.1).
+- Regeln in `regeln`, Merke und Text auf die Form beziehen, nie „der Stamm reicht immer …“, wenn es auf derselben
+  Seite Gegenbeispiele gibt (laud|or, cap|e|ris) (Fachprüfung 1.1).
+- Aussprachebeispiele nie aus den Übungen der Seite nehmen (Fachprüfung 1.1).
+- Lateinische Schreibaufgaben: `form: { accents: ok, case: ok, punctuation: ok }`. Mit `case: hint` meldet die
+  Runtime bei kleingeschriebener Antwort ohne Makrons auch „Achte auf die Akzente“ (Lernenden-Check 1.1).
+- Übersetzungen ins Deutsche: Varianten mit und ohne Artikel (`(den |)Soldaten`), Synonyme des Verbs und Sätze mit
+  Täter am Anfang unter `accepted`; eine Antwort ohne Täter als `mistakes` mit eigener Meldung (Lernenden-Check 1.1).
+- Ein Satz, der Lösung einer Übung ist, kommt in keiner anderen Übung derselben Seite vor (Fachprüfung 1.1).
+- „Täter“ einmal je App erklären: wer handelt, auch wenn er etwas Gutes tut (Lernenden-Check 1.1).
