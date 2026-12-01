@@ -184,6 +184,52 @@ function svg(w: number, h: number, title: string, body: string): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><title>${esc(title)}</title>${DEFS}<rect width="${w}" height="${h}" rx="12" fill="#ffffff"/>${body}</svg>\n`;
 }
 
+const LEGEND: Record<string, string> = {
+  stamm: "Stamm (blau, Rechteck)",
+  perfektstamm: "Perfektstamm (dunkelblau, gestreift)",
+  bindevokal: "Bindevokal (grau, Keil)",
+  tempus: "Tempuszeichen (orange, Sechseck)",
+  endung: "Personalendung (lila, Kerbe links)",
+  infinitiv: "Infinitivendung (magenta, Spitze rechts)",
+  "passiv-endung": "Passivendung (rot, Zacken links)",
+  "passiv-infinitiv": "Infinitivendung Passiv (rot, Zacken und Spitze)",
+  ppp: "PPP (braun, Ecke oben rechts schräg)",
+  "esse-form": "Form von esse (weißes Oval)",
+  wort: "Wort (weiß, grauer Rahmen)",
+};
+
+interface Group {
+  label: string;
+  rows: { pieces: Piece[][]; de: string }[];
+}
+
+/** Rows of forms built from stones, grouped under labels, each with its German meaning, and a legend. */
+function formRows(width: number, title: string, groups: Group[], kinds: string[], svgTitle: string): string {
+  let b = text(16, 40, title, 28, 700);
+  let y = 60;
+  for (const g of groups) {
+    y += 30;
+    b += text(16, y, g.label, 24, 700);
+    y += 14;
+    for (const row of g.rows) {
+      let x = 16;
+      for (const w of row.pieces) {
+        const made = word(x, y, w);
+        b += made.svg;
+        x += made.w + 16;
+      }
+      b += text(16, y + 86, row.de, 22);
+      y += 112;
+    }
+  }
+  y += 6;
+  for (const k of kinds) {
+    b += legend(16, y, k, LEGEND[k] ?? k);
+    y += 40;
+  }
+  return svg(width, y + 50, svgTitle, b);
+}
+
 const s = (art: string, t: string): Piece => ({ art, text: t });
 const wort = (t: string): Piece => ({ art: "wort", text: t });
 
@@ -263,6 +309,42 @@ const figures: Record<string, () => string> = {
     b += legend(16, y + 124, "passiv-endung", "Passivendung (rot, Zacken links)");
     return svg(560, y + 220, "Aktiv- und Passivformen von laudāre und regere aus Steinen", b);
   },
+  "baukasten-passiv-imperfekt-futur": () =>
+    formRows(
+      560,
+      "Tempuszeichen vor roten Steinen",
+      [
+        {
+          label: "Imperfekt",
+          rows: [
+            {
+              pieces: [[s("stamm", "laudā"), s("tempus", "ba"), s("passiv-endung", "tur")]],
+              de: "er, sie, es wurde gelobt",
+            },
+            { pieces: [[s("stamm", "reg"), s("tempus", "ēba"), s("passiv-endung", "ntur")]], de: "sie wurden gelenkt" },
+          ],
+        },
+        {
+          label: "Futur I",
+          rows: [
+            {
+              pieces: [[s("stamm", "laudā"), s("tempus", "bi"), s("passiv-endung", "tur")]],
+              de: "er, sie, es wird gelobt werden",
+            },
+            {
+              pieces: [[s("stamm", "laudā"), s("tempus", "be"), s("passiv-endung", "ris")]],
+              de: "du wirst gelobt werden",
+            },
+            {
+              pieces: [[s("stamm", "reg"), s("tempus", "ē"), s("passiv-endung", "tur")]],
+              de: "er, sie, es wird gelenkt werden",
+            },
+          ],
+        },
+      ],
+      ["stamm", "tempus", "passiv-endung"],
+      "Imperfekt und Futur Passiv von laudāre und regere aus Steinen",
+    ),
 };
 
 const only = process.argv.slice(2);

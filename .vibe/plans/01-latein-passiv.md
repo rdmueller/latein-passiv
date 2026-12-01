@@ -301,7 +301,7 @@ Content-Guide.
       change: change the pattern first.
       Creator: Musterseite freigegeben. Die übrigen Seiten dürfen diesem Muster folgen. Für 1.2 legeris/legēris, -beris/-bitur gegen -ēris/-ētur; 2.1 ist gelobt worden/wurde gelobt annehmen, ist gelobt ablehnen, Futur II mit Perfekt-Variante; 2.3 Tempusregeln wie #534; 3.x zuerst Fehlvorstellung wird ermahnt aufdecken.
 - [x] Seite 1.0 blickwechsel/das-brauchst-du (recap futur-i); zeigt die Futurformen als Selbstcheck
-- [ ] Seite 1.2 blickwechsel/passiv-imperfekt-futur; zeigt Tempuszeichen + Passivendung, legeris/legēris
+- [x] Seite 1.2 blickwechsel/passiv-imperfekt-futur; zeigt Tempuszeichen + Passivendung, legeris/legēris
 - [ ] Seite 1.3 blickwechsel/fieri; zeigt die Formen und drei Lesarten von fierī
 - [ ] Seite 2.0 perfekt/das-brauchst-du (recap ppp, esse-und-posse, infinitiv-perfekt, aci-vorzeitig)
 - [ ] Seite 2.1 perfekt/passiv-perfekt; zeigt den Zwei-Stein-Bau PPP + esse mit KNG, Perfekt, Plusquamperfekt, Futur II

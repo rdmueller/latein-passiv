@@ -1,0 +1,310 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Gestern und morgen: Imperfekt und Futur Passiv"
+description: Tempuszeichen vor roten Steinen. Das Passiv im Imperfekt und im Futur I, mit dem Stolperstein legeris und legēris.
+competencies: [passiv-praesensstamm]
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Meldung für morgen
+    blocks:
+      - type: text
+        text: >-
+          Auf Livias Tafel stehen nicht nur Neuigkeiten von heute. Sie berichtet auch, was gestern geschah, und kündigt
+          an, was morgen geschehen wird.
+
+
+          Nach dieser Seite kannst du das Passiv im Imperfekt und im Futur I bilden und erkennen. Du brauchst dafür die
+          roten Passivendungen von der Seite davor und die Tempuszeichen des Aktivs.
+      - type: single-choice
+        id: wann-gelesen
+        text: Livia schreibt an Marcus. Wann wird der Brief gelesen?
+        material:
+          - type: text
+            text: |-
+              *Epistula tua ā magistrō legētur.*
+              (tua: dein)
+        options:
+          - text: später
+            correct: true
+            info: Das ē vor der roten Endung ist das Futurzeichen der konsonantischen Konjugation.
+          - text: jetzt
+            correct: false
+            info: Jetzt hieße es legitur, mit dem Bindevokal i.
+          - text: früher
+            correct: false
+            info: Früher hieße es legēbātur, mit dem Tempuszeichen ‑ēba‑.
+        explanation: Wie im Aktiv zeigt ein Tempuszeichen die Zeit. Die rote Endung dahinter zeigt das Passiv.
+  - type: section
+    id: baukasten
+    title: Tempuszeichen vor roten Steinen
+    blocks:
+      - type: text
+        text: >-
+          Im Baukasten steht das Tempuszeichen (oranges Sechseck) zwischen Stamm und roter Passivendung, genau wie im
+          Aktiv vor der lila Endung. Das Imperfekt hat ‑ba‑ bzw. ‑ēba‑. Das Futur I hat in der a‑ und e‑Konjugation
+          ‑bi‑, in der konsonantischen, i‑ und gemischten Konjugation ‑ē‑ (in der 1. Person Singular ‑a‑).
+      - type: figure
+        image: images/baukasten-passiv-imperfekt-futur.svg
+        alt: >-
+          Fünf Formen aus Steinen. Imperfekt: laudā, ba, tur; reg, ēba, ntur. Futur I: laudā, bi, tur; laudā, be, ris;
+          reg, ē, tur. Die Tempuszeichen sind orange Sechsecke, die Passivendungen rot.
+        caption: Schau auf das orange Sechseck. Wo steht be statt bi?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: laudāre (loben) im Passiv
+        header: [Imperfekt, Futur I]
+        rows:
+          - [laudābar – ich wurde gelobt, laudābor – ich werde gelobt werden]
+          - [laudābāris – du wurdest gelobt, laudāberis – du wirst gelobt werden]
+          - ["laudābātur – er, sie, es wurde gelobt", "laudābitur – er, sie, es wird gelobt werden"]
+          - [laudābāmur – wir wurden gelobt, laudābimur – wir werden gelobt werden]
+          - [laudābāminī – ihr wurdet gelobt, laudābiminī – ihr werdet gelobt werden]
+          - [laudābantur – sie wurden gelobt, laudābuntur – sie werden gelobt werden]
+      - type: table
+        caption: regere (lenken) im Futur I Passiv
+        header: [Singular, Plural]
+        rows:
+          - [regar – ich werde gelenkt werden, regēmur – wir werden gelenkt werden]
+          - [regēris – du wirst gelenkt werden, regēminī – ihr werdet gelenkt werden]
+          - ["regētur – er, sie, es wird gelenkt werden", regentur – sie werden gelenkt werden]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |-
+              - In der 1. Person Singular heißt die Passivendung im Imperfekt ‑r (*laudābar*), im Futur der a‑ und e‑Konjugation ‑or (*laudābor*).
+              - Vor ‑ris wird im Futur aus ‑bi‑ ein ‑be‑: *laudāberis*.
+              - Stolperstein der konsonantischen Konjugation: *regeris* mit kurzem e ist Präsens („du wirst gelenkt“), *regēris* mit langem ē ist Futur („du wirst gelenkt werden“). Achte auf das Längenzeichen.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: x wie ks (*exspectāre* wie „ekspektare“), v wie w."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: legere
+            forms: [legō]
+            source: lesen
+          - target: scrībere
+            forms: [scrībō]
+            source: schreiben
+          - target: terrēre
+            forms: [terreō]
+            source: erschrecken
+          - target: līberāre
+            forms: [līberō]
+            source: befreien
+          - target: exspectāre
+            forms: [exspectō]
+            source: erwarten
+          - target: aedificāre
+            forms: [aedificō]
+            source: bauen
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
+          - target: nāvis
+            forms: [nāvis]
+            gender: f
+            source: das Schiff
+          - target: templum
+            forms: [templī]
+            gender: n
+            source: der Tempel
+          - target: mox
+            source: bald
+          - target: crās
+            source: morgen
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: legeris-zeit
+        text: "Die Form legeris (mit kurzem e) steht im Futur I."
+        answer: false
+        hint: Vergleiche mit regeris und regēris im Merke. Welches e ist kurz?
+        explanation: >-
+          legeris mit kurzem e ist Präsens, „du wirst gelesen“. Das Futur hat das lange ē: legēris, „du wirst gelesen
+          werden“.
+      - type: vue-component
+        id: baukasten-zeiten
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          hinweis: Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich.
+          zuViele: Die Form hat nur {n} Steine. Nimm einen Trennstrich weg.
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm, Tempuszeichen und Passivendung: terrēbāmur (wir wurden erschreckt)"
+              teile:
+                - { art: stamm, text: terrē }
+                - { art: tempus, text: bā }
+                - { art: passiv-endung, text: mur }
+              regeln:
+                - In terrēbāmur reicht der Stamm bis zum ē.
+                - Das Tempuszeichen des Imperfekts hat zwei Buchstaben.
+                - Die Passivendung für „wir“ steht am Ende.
+            - modus: bauen
+              auftrag: "Baue: līberāre · 3. Person Plural · Futur I Passiv (sie werden befreit werden)"
+              teile:
+                - { art: stamm, text: līberā }
+                - { art: tempus, text: bu, platz: Tempuszeichen }
+                - { art: passiv-endung, text: ntur, platz: Endung }
+              wahl:
+                - [līber, līberā]
+                - [ba, bi, bu]
+                - [nt, ntur]
+              regeln:
+                - Vor dem Futurzeichen ‑bu‑ gehört das ā zum Stamm.
+                - Im Futur der a‑Konjugation steht vor ‑nt‑ das Zeichen mit u.
+                - Gesucht ist eine Passivendung für „sie“.
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm, Tempuszeichen und Passivendung: scrībētur (er, sie, es wird geschrieben werden)"
+              teile:
+                - { art: stamm, text: scrīb }
+                - { art: tempus, text: ē }
+                - { art: passiv-endung, text: tur }
+              regeln:
+                - In der konsonantischen Konjugation endet der Stamm auf einen Konsonanten.
+                - Das Futurzeichen der konsonantischen Konjugation ist ein einzelner Vokal.
+                - Die Passivendung für „er, sie, es“ hat drei Buchstaben.
+            - modus: bauen
+              auftrag: "Baue: exspectāre · 2. Person Singular · Futur I Passiv (du wirst erwartet werden)"
+              teile:
+                - { art: stamm, text: exspectā }
+                - { art: tempus, text: be, platz: Tempuszeichen }
+                - { art: passiv-endung, text: ris, platz: Endung }
+              wahl:
+                - [exspect, exspectā]
+                - [bi, be, ē]
+                - [s, ris]
+              regeln:
+                - Vor dem Futurzeichen ‑be‑ gehört das ā zum Stamm.
+                - Vor ‑ris ändert sich das Futurzeichen der a‑Konjugation. Schau ins Merke.
+                - Gesucht ist eine Passivendung für „du“.
+        examples:
+          accepted:
+            - { answer: [terrē, bā, mur], seed: 1 }
+            - { answer: [līberā, bu, ntur], seed: 2 }
+          rejected:
+            - { answer: [terr, ēbā, mur], seed: 1 }
+            - { answer: [līberā, bi, ntur], seed: 2 }
+      - type: language-task
+        id: futur-tabelle
+        languages: { source: de, target: la }
+        mode: table
+        task: Ergänze das Futur I Passiv von audīre (hören). Längenzeichen musst du nicht schreiben.
+        form: { accents: ok, case: ok }
+        table:
+          caption: audīre · Futur I Passiv
+          header: [Person, Form]
+          rows:
+            - [ich, audiar]
+            - [du, "[audiēris]"]
+            - ["er, sie, es", "[audiētur]"]
+            - [wir, audiēmur]
+            - [ihr, "[audiēminī]"]
+            - [sie, "[audientur]"]
+      - type: language-task
+        id: formen-bilden
+        languages: { source: de, target: la }
+        task: Bilde die Form im Passiv. Längenzeichen musst du nicht schreiben.
+        form: { accents: ok, case: ok }
+        items:
+          - cue: "terrēre · 3. Person Singular · Imperfekt"
+            target: terrēbātur
+            mistakes:
+              - answer: terrebat
+                message: Das ist Aktiv. Welche rote Endung gehört zu „er, sie, es“?
+              - answer: terrebitur
+                message: ‑bi‑ ist das Zeichen des Futurs. Welches Zeichen hat das Imperfekt?
+          - cue: "scrībere · 3. Person Plural · Futur I"
+            target: scrībentur
+            mistakes:
+              - answer: scribuntur
+                message: Das ist Präsens. Welcher Vokal zeigt in der konsonantischen Konjugation das Futur?
+              - answer: scribebuntur
+                message: ‑bu‑ gibt es im Futur nur in der a‑ und e‑Konjugation. Was steht in der konsonantischen?
+          - cue: "līberāre · 2. Person Singular · Futur I"
+            target: līberāberis
+            mistakes:
+              - answer: liberabiris
+                message: Vor ‑ris ändert sich das i des Futurzeichens. Zu welchem Vokal?
+              - answer: liberaris
+                message: Das ist Präsens. Was zeigt in der a‑Konjugation das Futur?
+          - cue: "legere · 1. Person Singular · Imperfekt"
+            target: legēbar
+            mistakes:
+              - answer: legebor
+                message: Im Imperfekt heißt die Endung für „ich“ nur ‑r.
+              - answer: legar
+                message: legar ist Futur. Welches Tempuszeichen hat das Imperfekt der konsonantischen Konjugation?
+      - type: language-task
+        id: futur-waehlen
+        languages: { source: de, target: la }
+        mode: choice
+        task: Livia kündigt an, was morgen geschieht. Wähle die Form im Futur I.
+        items:
+          - source: Morgen wird der Tempel gebaut werden.
+            target: "Crās templum [aedificābitur]."
+            distractors: [[aedificātur, aedificābātur]]
+            mistakes:
+              - answer: aedificātur
+                message: aedificātur ist Präsens. Welches Zeichen zeigt in der a‑Konjugation das Futur?
+              - answer: aedificābātur
+                message: ‑bā‑ zeigt das Imperfekt. Livia schreibt über morgen.
+          - source: Morgen werden die Briefe gelesen werden.
+            target: "Crās epistulae [legentur]."
+            distractors: [[leguntur, legēbantur]]
+            mistakes:
+              - answer: leguntur
+                message: Mit dem Bindevokal u ist es Präsens. Welcher Vokal zeigt das Futur?
+              - answer: legēbantur
+                message: ‑ēba‑ zeigt das Imperfekt. Livia schreibt über morgen.
+      - type: language-task
+        id: meldungen-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze Livias Meldungen ins Deutsche.
+        form: { case: hint, punctuation: ok }
+        items:
+          - target: Nāvēs ā mīlitibus exspectābantur.
+            source: Die Schiffe wurden von den Soldaten erwartet.
+            accepted:
+              - Von den Soldaten wurden die Schiffe erwartet.
+              - Die Schiffe sind von den Soldaten erwartet worden.
+              - Schiffe wurden von Soldaten erwartet.
+            mistakes:
+              - answer: Die Schiffe erwarteten die Soldaten.
+                message: exspectābantur hat eine rote Endung. Wer erwartet hier, und wer wird erwartet?
+              - answer: Die Schiffe werden von den Soldaten erwartet.
+                message: ‑ba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
+            examples:
+              accepted: [Die Schiffe wurden von den Soldaten erwartet, Von den Soldaten wurden die Schiffe erwartet.]
+          - target: Templum mox aedificābitur.
+            source: Der Tempel wird bald gebaut (werden |).
+            accepted:
+              - Bald wird der Tempel gebaut werden.
+              - Bald wird der Tempel gebaut.
+              - Man wird den Tempel bald bauen.
+              - Man baut den Tempel bald.
+            mistakes:
+              - answer: Der Tempel baut bald.
+                message: aedificābitur hat eine rote Endung. Baut der Tempel, oder wird er gebaut?
+              - answer: Der Tempel wurde bald gebaut.
+                message: ‑bi‑ zeigt das Futur. Wann wird der Tempel gebaut?
+            examples:
+              accepted:
+                [Der Tempel wird bald gebaut werden., Der Tempel wird bald gebaut, Man wird den Tempel bald bauen.]
+      - type: text
+        text: >-
+          Jetzt kann Livia über gestern, heute und morgen schreiben. Als Nächstes hört sie auf dem Markt ein Gerücht:
+          „Quid fit?“ Dafür braucht sie ein Verb, das selbst schon passiv ist.
