@@ -95,6 +95,9 @@ blocks:
           - target: vocāre
             forms: [vocō, vocāvī, vocātum]
             source: rufen
+          - target: līberāre
+            forms: [līberō, līberāvī, līberātum]
+            source: befreien
           - target: urbs
             forms: [urbis]
             gender: f
@@ -199,21 +202,21 @@ blocks:
         task: Bilde die Form im Passiv. Das PPP passt zum Subjekt in Klammern. Längenzeichen musst du nicht schreiben.
         form: { accents: ok, case: ok }
         items:
-          - cue: "vincere · Perfekt · (mīlitēs) sie"
-            target: victī sunt
+          - cue: "līberāre · Perfekt · 3. Person Plural (cīvēs)"
+            target: līberātī sunt
             mistakes:
-              - answer: victus est
-                message: mīlitēs ist Plural. Passen PPP und esse zum Subjekt?
-              - answer: vicerunt
-                message: vīcērunt ist Aktiv, „sie haben besiegt“. Gesucht ist PPP + esse.
-          - cue: "capere · Plusquamperfekt · (urbs) sie"
+              - answer: liberatus est
+                message: cīvēs ist Plural. Passen PPP und esse zum Subjekt?
+              - answer: liberaverunt
+                message: līberāvērunt ist Aktiv, „sie haben befreit“. Gesucht ist PPP + esse.
+          - cue: "capere · Plusquamperfekt · 3. Person Singular (urbs)"
             target: capta erat
             mistakes:
               - answer: captus erat
                 message: urbs ist ein Femininum. Welche Endung braucht das PPP?
               - answer: capta est
                 message: est zeigt das Perfekt. Welche Form von esse braucht das Plusquamperfekt?
-          - cue: "mittere · Futur II · (epistula) sie"
+          - cue: "mittere · Futur II · 3. Person Singular (epistula)"
             target: missa erit
             mistakes:
               - answer: missa erat
@@ -226,7 +229,7 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Multī cīvēs ā mīlitibus servātī sunt.
-            source: Viele Bürger (sind von den Soldaten gerettet worden|wurden von den Soldaten gerettet).
+            source: Viele Bürger (sind von (den |)Soldaten gerettet worden|wurden von (den |)Soldaten gerettet).
             accepted:
               - Von den Soldaten sind viele Bürger gerettet worden.
               - Von den Soldaten wurden viele Bürger gerettet.
@@ -241,10 +244,12 @@ blocks:
               accepted:
                 [Viele Bürger wurden von den Soldaten gerettet, Viele Bürger sind von den Soldaten gerettet worden.]
           - target: Sī hostēs victī erunt, Līvia epistulam scrībet.
-            source: Wenn die Feinde besiegt worden (sind|sein werden), (wird Livia einen Brief schreiben|schreibt Livia einen Brief).
+            source: (Wenn|Falls) die Feinde besiegt worden (sind|sein werden), (wird Livia einen Brief schreiben|schreibt Livia einen Brief).
             accepted:
               - Livia wird einen Brief schreiben, wenn die Feinde besiegt worden sind.
               - Livia schreibt einen Brief, wenn die Feinde besiegt worden sind.
+              - Livia wird einen Brief schreiben, wenn die Feinde besiegt worden sein werden.
+              - Livia wird einen Brief schreiben, falls die Feinde besiegt worden sind.
             mistakes:
               - answer: Wenn die Feinde besiegt waren, schrieb Livia einen Brief.
                 message: erunt ist Futur von esse. Liegt das Besiegen in der Vergangenheit oder vor einem Punkt in der Zukunft?

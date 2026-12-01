@@ -38,7 +38,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Manche Verben haben nur passive Formen, aber eine aktive Bedeutung. Sie heißen **Deponentien** (Einzahl:
+          Manche Verben haben fast nur passive Formen, aber eine aktive Bedeutung. Sie heißen **Deponentien** (Einzahl:
           Deponens). Du kannst sie dir als verkleidete Verben vorstellen: Die rote Endung ist nur Verkleidung, die
           Kamera zeigt trotzdem den Täter.
       - type: figure
@@ -53,7 +53,7 @@ blocks:
       - type: text
         text: >-
           Ein Deponens erkennst du im Wörterbuch an der Grundform mit Passivendung: *hortārī, hortor, hortātus sum*. Im
-          Satz verrät es oft ein Akkusativobjekt: Ein echtes Passiv hat keins.
+          Satz verrät es oft ein Akkusativobjekt: Ein echtes Passiv hat meist keins.
       - type: table
         caption: hortārī (ermahnen) im Präsens und Perfekt
         header: [Präsens, Perfekt]
@@ -67,7 +67,7 @@ blocks:
         blocks:
           - type: text
             text: |-
-              - Deponentien gibt es in allen Konjugationen. Sie bilden alle Formen wie das Passiv, mit denselben Tempuszeichen.
+              - Deponentien gibt es in allen Konjugationen. Alle Formen, die du kennst, bilden sie wie das Passiv, mit denselben Tempuszeichen.
               - Auch der Infinitiv ist aktiv: *hortārī* heißt „ermahnen“, nicht „ermahnt werden“.
               - Das Perfekt übersetzt du aktiv: *hortātus est*, „er hat ermahnt“. Auch das PPP eines Deponens hat aktive Bedeutung: *hortātus*, „einer, der ermahnt hat“.
   - type: section
@@ -120,16 +120,16 @@ blocks:
           - { left: verēmur, right: wir fürchten }
           - { left: sequēbantur, right: sie folgten }
           - { left: cōnābitur, right: "er, sie, es wird versuchen" }
-        distractors: [wir werden gefürchtet, sie wurden gefolgt]
+        distractors: [wir werden gefürchtet, sie wurden verfolgt]
         explanation: >-
           Deponentien übersetzt du aktiv, auch mit roter Endung. „wir werden gefürchtet“ wäre ein echtes Passiv; das
           kann verērī nicht bilden.
       - type: true-false
-        id: folgen-wer
-        text: "„Cīvēs ōrātōrem sequuntur.“ heißt: Die Bürger werden vom Redner verfolgt."
+        id: livia-fuerchtet
+        text: "„Līvia ōrātōrem nōn veretur.“ heißt: Livia wird vom Redner nicht gefürchtet."
         answer: false
         hint: Welches Wort steht im Akkusativ, und welches Verb ist ein Deponens?
-        explanation: sequī ist ein Deponens mit Akkusativ. Der Satz heißt „Die Bürger folgen dem Redner.“
+        explanation: verērī ist ein Deponens mit Akkusativobjekt. Der Satz heißt „Livia fürchtet den Redner nicht.“
       - type: vue-component
         id: baukasten-deponens
         component: Baukasten
@@ -196,11 +196,11 @@ blocks:
                 message: In der i‑Konjugation zeigt nicht ‑be‑ das Futur. Welcher Vokal steht in der 1. Person Singular?
               - answer: experior
                 message: experior ist Präsens. Welcher Vokal zeigt in der 1. Person Singular das Futur?
-          - cue: "patī · 3. Person Singular · Perfekt (er hat erlitten)"
-            target: passus est
+          - cue: "cōnārī · 3. Person Singular · Perfekt (er hat versucht)"
+            target: cōnātus est
             mistakes:
-              - answer: patitur
-                message: patitur ist Präsens. Das Perfekt eines Deponens baust du aus PPP und esse.
+              - answer: conatur
+                message: cōnātur ist Präsens. Das Perfekt eines Deponens baust du aus PPP und esse.
       - type: language-task
         id: redner-uebersetzen-2
         languages: { source: de, target: la }
@@ -214,6 +214,10 @@ blocks:
               - Der Redner hat sich vor der Gefahr nicht gefürchtet.
               - Der Redner fürchtete sich nicht vor der Gefahr.
               - Die Gefahr hat der Redner nicht gefürchtet.
+              - Der Redner hat sich nicht vor der Gefahr gefürchtet.
+              - Der Redner hat die Gefahr nicht gescheut.
+              - Der Redner scheute die Gefahr nicht.
+              - Der Redner scheute sich nicht vor der Gefahr.
             mistakes:
               - answer: Der Redner ist von der Gefahr nicht gefürchtet worden.
                 message: verērī ist ein Deponens. Die Form ist verkleidet, die Bedeutung aktiv. Wer fürchtet hier?
@@ -226,6 +230,8 @@ blocks:
             accepted:
               - Da sind viele Bürger dem Redner gefolgt.
               - Da folgten viele Bürger dem Redner.
+              - Viele Bürger folgten dann dem Redner.
+              - Viele Bürger sind dann dem Redner gefolgt.
             mistakes:
               - answer: Dann sind viele Bürger vom Redner verfolgt worden.
                 message: sequī ist ein Deponens mit Akkusativ. ōrātōrem ist das Objekt. Wer folgt wem?

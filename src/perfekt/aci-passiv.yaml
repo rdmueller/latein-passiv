@@ -17,20 +17,20 @@ blocks:
           vorzeitig. Du brauchst dafür den AcI mit Vorzeitigkeit und die Infinitive Passiv.
       - type: single-choice
         id: wann-besiegt
-        text: Wann sind die Feinde besiegt worden?
+        text: Wann geschieht das Erobern?
         material:
           - type: text
-            text: "*Nūntius dīcit hostēs victōs esse.*"
+            text: "*Nūntius dīcit oppidum captum esse.* (oppidum: die Stadt)"
         options:
           - text: während der Bote spricht
             correct: false
-            info: Dann stünde der Infinitiv Präsens Passiv vincī.
+            info: Dann stünde der Infinitiv Präsens Passiv capī.
           - text: bevor der Bote spricht
             correct: true
-            info: victōs esse ist Infinitiv Perfekt Passiv. Das Besiegen liegt vor dem Melden.
+            info: captum esse ist Infinitiv Perfekt Passiv. Das Erobern liegt vor dem Melden.
           - text: nachdem der Bote gesprochen hat
             correct: false
-            info: Für später gibt es eine eigene Form. victōs esse ist Infinitiv Perfekt.
+            info: Für später gibt es eine eigene Form. captum esse ist Infinitiv Perfekt.
         explanation: Der Infinitiv Perfekt Passiv zeigt die Vorzeitigkeit, wie der Infinitiv Perfekt im Aktiv.
   - type: section
     id: baukasten
@@ -160,6 +160,8 @@ blocks:
             accepted:
               - Der Bote meldet, viele Bürger seien gerettet worden.
               - Der Bote meldet, viele Bürger sind gerettet worden.
+              - Der Bote meldet, viele Bürger wurden gerettet.
+              - Der Bote meldet, dass man viele Bürger gerettet hat.
             mistakes:
               - answer: Der Bote meldet, dass viele Bürger gerettet sind.
                 message: „gerettet sind“ ist nur ein Zustand. servātōs esse sagt, dass es vorher geschehen ist.
@@ -175,11 +177,13 @@ blocks:
               - Der Bote meldete, die Tore seien von den Feinden geschlossen worden.
               - Der Bote hat gemeldet, dass die Tore von den Feinden geschlossen worden waren.
               - Der Bote hat gemeldet, dass die Tore von den Feinden geschlossen worden seien.
+              - Der Bote meldete, die Tore waren von den Feinden geschlossen worden.
+              - Der Bote hat gemeldet, die Tore seien von den Feinden geschlossen worden.
             mistakes:
               - answer: Der Bote meldete, dass die Tore von den Feinden geschlossen worden sind.
                 message: Der Kern nūntiāvit steht in der Vergangenheit. Welches Tempus zeigt dann im Deutschen, dass es vorher geschah?
               - answer: Der Bote meldete, dass die Feinde die Tore geschlossen haben.
-                message: Der Satz ist richtig verstanden, aber im Aktiv. Übersetze wie im Lateinischen mit dem Passiv.
+                message: Du übersetzt aktiv. Übersetze mit dem Passiv wie im Lateinischen, und denk an das Zeitverhältnis.
             examples:
               accepted: ["Der Bote meldete, dass die Tore von den Feinden geschlossen worden waren."]
       - type: text

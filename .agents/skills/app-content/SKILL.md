@@ -58,8 +58,8 @@ Kapitel 3 `verkleidet` – Verkleidete Verben (keine Wiederholungsseite: alles s
 | `perfekt/passiv-perfekt` | `brand-meldung`, `baukasten-perfekt`, `zeiten-zuordnen`, `formen-bilden`, `meldungen-uebersetzen` |
 | `perfekt/infinitive-passiv` | `liste-punkt`, `legere-infinitiv`, `infinitive-zuordnen`, `baukasten-infinitiv`, `infinitiv-waehlen`, `liste-uebersetzen` |
 | `perfekt/aci-passiv` | `wann-besiegt`, `ppp-im-aci`, `aci-zuordnen`, `tor-zeit`, `meldung-uebersetzen` |
-| `verkleidet/deponentien` | `redner-uebersetzen`, `deponentien-zuordnen`, `folgen-wer`, `baukasten-deponens`, `formen-bilden`, `redner-uebersetzen-2` |
-| `verkleidet/semideponentien` | `livia-wagt`, `gaudere-tabelle`, `zeit-waehlen`, `confisus-bedeutung`, `abend-uebersetzen`; Abschnitt `rueckblick` |
+| `verkleidet/deponentien` | `redner-uebersetzen`, `deponentien-zuordnen`, `livia-fuerchtet`, `baukasten-deponens`, `formen-bilden`, `redner-uebersetzen-2` |
+| `verkleidet/semideponentien` | `livia-wagt`, `gaudere-tabelle`, `zeit-waehlen`, `solitus-bedeutung`, `abend-uebersetzen`; Abschnitt `rueckblick` |
 
 Bewusst nicht auf einer Seite: Infinitiv Futur Passiv, Imperativ Passiv und Deponens, Partizipialkonstruktionen,
 Konjunktiv. Der Infinitiv Präsens Passiv (legī) steht auf `infinitive-passiv`, nicht auf `passiv-imperfekt-futur`:
@@ -206,4 +206,10 @@ mehr als 350 Wörter hätte.
 - Übersetzungen ins Deutsche: Varianten mit und ohne Artikel (`(den |)Soldaten`), Synonyme des Verbs und Sätze mit
   Täter am Anfang unter `accepted`; eine Antwort ohne Täter als `mistakes` mit eigener Meldung (Lernenden-Check 1.1).
 - Ein Satz, der Lösung einer Übung ist, kommt in keiner anderen Übung derselben Seite vor (Fachprüfung 1.1).
+- Eine Übungslösung kommt in keiner anderen Übung derselben Seite vor, auch nicht als Material des Einstiegs oder
+  als Merke-Beispiel; die Tabelle der Erklärung zeigt nie die Formen, die eine Übung abfragt (Fachprüfung ganze App).
+- fierī: Auch ohne Täter kann fit „wird gemacht“ heißen (clāmor fit). Sätze für eine Lesart so wählen, dass nur sie
+  passt (Prädikatsnomen oder Täter oder quid) (Fachprüfung ganze App).
+- „Die vier …“, „nur passive Formen“: keine Vollständigkeitsbehauptung ohne Beleg; „vier wichtige“, „fast nur“
+  (Fachprüfung ganze App).
 - „Täter“ einmal je App erklären: wer handelt, auch wenn er etwas Gutes tut (Lernenden-Check 1.1).

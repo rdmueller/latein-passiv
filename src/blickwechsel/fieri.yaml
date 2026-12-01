@@ -48,7 +48,7 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: >-
-          fierī hat lila Aktivendungen, aber seine Bedeutung ist passiv. Welche Übersetzung passt, zeigt der Satz:
+          fierī hat (außer im Infinitiv) lila Aktivendungen, aber seine Bedeutung ist passiv. Welche Übersetzung passt, zeigt der Satz:
       - type: table
         caption: Woran du die Lesart erkennst
         header: [Im Satz steht …, Übersetzung]
@@ -58,22 +58,25 @@ blocks:
               ein zweiter Nominativ (Prädikatsnomen),
               "werden: Servus lībertus fit. – Der Sklave wird ein Freigelassener.",
             ]
-          - [weder Täter noch Prädikatsnomen, "geschehen: Quid fit? – Was geschieht?"]
+          - [
+              weder Täter noch Prädikatsnomen,
+              "meist geschehen: Quid fit? – Was geschieht? Manchmal auch hier gemacht werden.",
+            ]
       - type: table
         caption: fierī im Präsensstamm
-        header: [Präsens, Imperfekt und Futur I]
+        header: [Singular, Plural]
         rows:
-          - [fīō – ich werde, "fīēbam – ich wurde; fīam – ich werde werden"]
-          - [fīs – du wirst, "fīēbās; fīēs"]
-          - ["fit – er, sie, es wird", "fīēbat; fīet"]
-          - [fīunt – sie werden, "fīēbant; fīent"]
+          - [fīō – ich werde, (fīmus – wir werden)]
+          - [fīs – du wirst, (fītis – ihr werdet)]
+          - ["fit – er, sie, es wird", fīunt – sie werden]
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |-
-              - Das ī von fierī ist lang, nur nicht in fit und im Infinitiv fierī.
-              - fīmus und fītis kommen selten vor.
+              - Das i ist lang (fīō, fīunt), kurz nur in fit und vor ‑er (fierī).
+              - fīmus und fītis (in Klammern) kommen selten vor.
+              - Imperfekt und Futur I bildet fierī wie audīre (audiēbam, audiam, audiēs): mit langem ī vor dem Tempuszeichen.
               - Der Infinitiv heißt fierī, „werden, geschehen, gemacht werden“.
               - Im Perfekt leiht sich fierī die Form von facere: factum est, „es ist geschehen“. Das Perfekt Passiv lernst du in Kapitel 2.
   - type: section
@@ -131,49 +134,49 @@ blocks:
         id: lesart-zuordnen
         text: Welche Übersetzung passt? Ordne zu.
         pairs:
-          - { left: Subitō magnus clāmor fit., right: Plötzlich entsteht großer Lärm. }
-          - { left: Mārcus dux fit., right: Marcus wird Anführer. }
-          - { left: Cēna ā lībertīs fit., right: Das Essen wird von den Freigelassenen gemacht. }
-        distractors: [Marcus macht einen Anführer., Plötzlich macht großer Lärm.]
+          - { left: Puer magnus fit., right: Der Junge wird groß. }
+          - { left: Clāmor ā cīvibus fit., right: Lärm wird von den Bürgern gemacht. }
+          - { left: Mārcus mīles fit., right: Marcus wird Soldat. }
+        distractors: [Marcus macht einen Soldaten., Der Junge macht groß.]
         explanation: >-
-          Mit einem zweiten Nominativ (dux) heißt fit „wird“, mit einem Täter (ā lībertīs) „wird gemacht“. Ohne beides
-          beschreibt fit ein Ereignis: Es geschieht, hier „entsteht“.
+          Mit einem zweiten Nominativ (magnus, mīles) heißt fit „wird“. Mit einem Täter (ā cīvibus, cīvis: der Bürger)
+          heißt es „wird gemacht“.
       - type: language-task
         id: fieri-formen
         languages: { source: de, target: la }
         mode: choice
         task: Wähle die passende Form von fierī.
         items:
-          - source: Morgen wird großer Lärm entstehen.
-            target: "Crās magnus clāmor [fīet]."
-            distractors: [[fit, fīēbat]]
+          - source: Da entstand großer Lärm.
+            target: "Tum magnus clāmor [fīēbat]."
+            distractors: [[fit, fīet]]
             mistakes:
               - answer: fit
-                message: fit ist Präsens. Welches Zeichen hat das Futur in der i‑Konjugation?
-              - answer: fīēbat
-                message: ‑ēba‑ zeigt das Imperfekt. Livia schreibt über morgen.
-          - source: Die Sklaven werden Freigelassene.
-            target: "Servī lībertī [fīunt]."
+                message: fit ist Präsens. Der deutsche Satz erzählt von früher.
+              - answer: fīet
+                message: Das e in fīet zeigt das Futur. Der deutsche Satz erzählt von früher.
+          - source: Die Soldaten werden Anführer.
+            target: "Mīlitēs ducēs [fīunt]."
             distractors: [[fit, fīēbant]]
             mistakes:
               - answer: fit
-                message: Das Subjekt servī steht im Plural. Welche Endung braucht das Verb?
+                message: Das Subjekt mīlitēs steht im Plural. Welche Endung braucht das Verb?
               - answer: fīēbant
                 message: fīēbant ist Imperfekt, „sie wurden“. Der Satz steht im Präsens.
       - type: language-task
         id: fieri-tabelle
         languages: { source: de, target: la }
         mode: table
-        task: Ergänze das Imperfekt von fierī. Längenzeichen musst du nicht schreiben.
+        task: Ergänze das Futur I von fierī. Es geht wie bei audīre. Längenzeichen musst du nicht schreiben.
         form: { accents: ok, case: ok }
         table:
-          caption: fierī · Imperfekt
+          caption: fierī · Futur I
           header: [Person, Form]
           rows:
-            - [ich, fīēbam]
-            - [du, "[fīēbās]"]
-            - ["er, sie, es", "[fīēbat]"]
-            - [sie, "[fīēbant]"]
+            - [ich, fīam]
+            - [du, "[fīēs]"]
+            - ["er, sie, es", "[fīet]"]
+            - [sie, "[fīent]"]
       - type: single-choice
         id: lesart-waehlen
         text: Wie übersetzt du fit in diesem Satz?
@@ -198,31 +201,33 @@ blocks:
         task: Übersetze, was Livia auf dem Markt hört.
         form: { case: hint, punctuation: ok }
         items:
-          - target: Quid in forō fīēbat?
-            source: Was geschah auf dem Forum?
+          - target: Quid in forō fit?
+            source: Was (geschieht|passiert) auf dem (Forum|Marktplatz)?
             accepted:
-              - Was ist auf dem Forum geschehen?
-              - Was passierte auf dem Forum?
-              - Was ist auf dem Forum passiert?
+              - Was wird auf dem Forum gemacht?
+              - Was wird auf dem Forum getan?
+              - Was wird auf dem Marktplatz gemacht?
             mistakes:
-              - answer: Was machte er auf dem Forum?
-                message: fīēbat hat kein Objekt und keinen Täter. Fragt der Satz nach einem Täter oder nach einem Ereignis?
-              - answer: Was geschieht auf dem Forum?
-                message: ‑ēba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
+              - answer: Was macht er auf dem Forum?
+                message: fit hat kein Objekt und keinen Täter. Fragt der Satz nach einem Täter oder nach einem Ereignis?
+              - answer: Was geschah auf dem Forum?
+                message: fit steht im Präsens. Welche Zeit braucht das Deutsche?
             examples:
               accepted:
-                - Was geschah auf dem Forum
-                - Was passierte auf dem Forum?
-          - target: Lībertus dux fīet.
-            source: Der Freigelassene wird Anführer werden.
-            accepted: [Der Freigelassene wird der Anführer werden., Der Freigelassene wird ein Anführer werden.]
+                - Was geschieht auf dem Marktplatz
+                - Was passiert auf dem Forum?
+          - target: Lībertus dux fit.
+            source: Der Freigelassene wird (der |ein |)Anführer.
+            accepted: [Der Freigelassene wird zum Anführer gemacht.]
             mistakes:
-              - answer: Der Freigelassene wird vom Anführer gemacht werden.
+              - answer: Der Freigelassene wird vom Anführer gemacht.
                 message: dux steht im Nominativ, ohne ā. Ist es ein Täter oder ein zweiter Nominativ?
-              - answer: Der Freigelassene wird Anführer.
-                message: fīet hat das Futurzeichen e. Welche Zeit braucht das Deutsche?
+              - answer: Der Freigelassene macht einen Anführer.
+                message: fit hat passive Bedeutung. Handelt der Freigelassene, oder geschieht ihm etwas?
             examples:
-              accepted: [Der Freigelassene wird Anführer werden, Der Freigelassene wird der Anführer werden.]
+              accepted:
+                - Der Freigelassene wird Anführer
+                - Der Freigelassene wird ein Anführer.
       - type: text
         text: >-
           Livia kann jetzt über Ereignisse schreiben, auch wenn keiner weiß, wer sie gemacht hat. Im nächsten Kapitel

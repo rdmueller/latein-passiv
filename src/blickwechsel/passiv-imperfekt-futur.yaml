@@ -46,7 +46,7 @@ blocks:
       - type: figure
         image: images/baukasten-passiv-imperfekt-futur.svg
         alt: >-
-          Fünf Formen aus Steinen. Imperfekt: laudā, ba, tur; reg, ēba, ntur. Futur I: laudā, bi, tur; laudā, be, ris;
+          Fünf Formen aus Steinen. Imperfekt: laudā, bā, tur; reg, ēba, ntur. Futur I: laudā, bi, tur; laudā, be, ris;
           reg, ē, tur. Die Tempuszeichen sind orange Sechsecke, die Passivendungen rot.
         caption: Schau auf das orange Sechseck. Wo steht be statt bi?
         source: eigene Zeichnung
@@ -163,8 +163,8 @@ blocks:
                 - [ba, bi, bu]
                 - [nt, ntur]
               regeln:
-                - Vor dem Futurzeichen ‑bu‑ gehört das ā zum Stamm.
-                - Im Futur der a‑Konjugation steht vor ‑nt‑ das Zeichen mit u.
+                - Vor dem Futurzeichen gehört das ā zum Stamm.
+                - Vor ‑ntur ändert sich das Futurzeichen der a‑Konjugation.
                 - Gesucht ist eine Passivendung für „sie“.
             - modus: zerlegen
               auftrag: "Zerlege in Stamm, Tempuszeichen und Passivendung: scrībētur (er, sie, es wird geschrieben werden)"
@@ -187,7 +187,7 @@ blocks:
                 - [bi, be, ē]
                 - [s, ris]
               regeln:
-                - Vor dem Futurzeichen ‑be‑ gehört das ā zum Stamm.
+                - Vor dem Futurzeichen gehört das ā zum Stamm.
                 - Vor ‑ris ändert sich das Futurzeichen der a‑Konjugation. Schau ins Merke.
                 - Gesucht ist eine Passivendung für „du“.
         examples:
@@ -277,7 +277,7 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Nāvēs ā mīlitibus exspectābantur.
-            source: Die Schiffe wurden von den Soldaten erwartet.
+            source: Die Schiffe wurden von (den |)Soldaten erwartet.
             accepted:
               - Von den Soldaten wurden die Schiffe erwartet.
               - Die Schiffe sind von den Soldaten erwartet worden.
@@ -290,12 +290,14 @@ blocks:
             examples:
               accepted: [Die Schiffe wurden von den Soldaten erwartet, Von den Soldaten wurden die Schiffe erwartet.]
           - target: Templum mox aedificābitur.
-            source: Der Tempel wird bald gebaut (werden |).
+            source: Der Tempel wird bald (gebaut|erbaut) (werden |).
             accepted:
               - Bald wird der Tempel gebaut werden.
               - Bald wird der Tempel gebaut.
               - Man wird den Tempel bald bauen.
               - Man baut den Tempel bald.
+              - Bald wird man den Tempel bauen.
+              - Bald wird der Tempel erbaut werden.
             mistakes:
               - answer: Der Tempel baut bald.
                 message: aedificābitur hat eine rote Endung. Baut der Tempel, oder wird er gebaut?
@@ -307,4 +309,4 @@ blocks:
       - type: text
         text: >-
           Jetzt kann Livia über gestern, heute und morgen schreiben. Als Nächstes hört sie auf dem Markt ein Gerücht:
-          „Quid fit?“ Dafür braucht sie ein Verb, das selbst schon passiv ist.
+          „Quid fit?“ Dafür braucht sie ein Verb mit aktiven Endungen, aber passiver Bedeutung.

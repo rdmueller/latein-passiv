@@ -31,7 +31,7 @@ blocks:
           - text: Der Tempel muss gebaut werden.
             correct: true
             info: aedificārī ist ein Infinitiv Passiv, „gebaut werden“. Ein Tempel baut ja nicht selbst.
-        explanation: Aus ‑re wird im Passiv ‑rī. Der Infinitiv Passiv heißt „gebaut werden“.
+        explanation: In der a‑Konjugation wird aus ‑re im Passiv ‑rī. Der Infinitiv Passiv heißt „gebaut werden“.
   - type: section
     id: baukasten
     title: Ein roter Stein für den Infinitiv
@@ -64,7 +64,7 @@ blocks:
             text: |-
               - In der konsonantischen Konjugation steht kein ‑erī: Es heißt *regī*, nicht „regerī“.
               - Im Infinitiv Perfekt Passiv richtet sich das PPP nach seinem Bezugswort: *urbem captam esse*, *templum dēlētum esse*. Im Wörterbuch steht es im Akkusativ: laudātum esse.
-              - Mit dēbēre (müssen) und posse (können) steht oft ein Infinitiv Passiv: *Porta claudī potest.* – „Das Tor kann geschlossen werden.“
+              - Mit dēbēre (müssen) und posse (können) steht oft ein Infinitiv Passiv: *Nāvis capī potest.* – „Das Schiff kann erobert werden.“
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -101,6 +101,12 @@ blocks:
             forms: [portae]
             gender: f
             source: das Tor
+          - target: scrībere
+            forms: [scrībō]
+            source: schreiben
+          - target: vocāre
+            forms: [vocō]
+            source: rufen
           - target: līberī
             forms: [līberōrum]
             gender: m
@@ -164,7 +170,7 @@ blocks:
                 - [esse, fuisse]
               regeln:
                 - Das PPP richtet sich nach portam. Welches Genus und welcher Kasus?
-                - Der Infinitiv Perfekt Passiv hat die Grundform von esse.
+                - Auch im Infinitiv Perfekt Passiv steht ein Infinitiv. Welche Form von esse ist das?
         examples:
           accepted:
             - { answer: [claud, ī], seed: 1 }
@@ -178,22 +184,22 @@ blocks:
         mode: choice
         task: Wähle den passenden Infinitiv für Livias Liste.
         items:
-          - source: Das Tor muss geöffnet werden.
-            target: "Porta [aperīrī] dēbet."
-            distractors: [[aperīre, apertam esse]]
+          - source: Der Bote muss gerufen werden.
+            target: "Nūntius [vocārī] dēbet."
+            distractors: [[vocāre, vocātus esse]]
             mistakes:
-              - answer: aperīre
-                message: aperīre ist Aktiv, „öffnen“. Öffnet das Tor selbst?
-              - answer: apertam esse
-                message: apertam esse heißt „geöffnet worden sein“. Gesucht ist „geöffnet werden“.
-          - source: Die Briefe können gelesen werden.
-            target: "Epistulae [legī] possunt."
-            distractors: [[legere, legerī]]
+              - answer: vocāre
+                message: vocāre ist Aktiv, „rufen“. Ruft der Bote selbst?
+              - answer: vocātus esse
+                message: vocātus esse heißt „gerufen worden sein“. Gesucht ist „gerufen werden“.
+          - source: Die Briefe können geschrieben werden.
+            target: "Epistulae [scrībī] possunt."
+            distractors: [[scrībere, scrīberī]]
             mistakes:
-              - answer: legere
-                message: legere ist Aktiv, „lesen“. Lesen die Briefe selbst?
-              - answer: legerī
-                message: legere gehört zur konsonantischen Konjugation. Wie endet dort der Infinitiv Passiv?
+              - answer: scrībere
+                message: scrībere ist Aktiv, „schreiben“. Schreiben die Briefe selbst?
+              - answer: scrīberī
+                message: scrībere gehört zur konsonantischen Konjugation. Wie endet dort der Infinitiv Passiv?
       - type: language-task
         id: liste-uebersetzen
         languages: { source: de, target: la }
@@ -208,12 +214,16 @@ blocks:
               - answer: Die Kinder müssen retten.
                 message: servārī hat eine rote Endung. Retten die Kinder, oder werden sie gerettet?
               - answer: Die Kinder müssen gerettet worden sein.
-                message: servārī ist Infinitiv Präsens. „gerettet worden sein“ wäre servātōs esse.
+                message: servārī ist Infinitiv Präsens. „gerettet worden sein“ wäre servātī esse.
             examples:
               accepted: [Die Kinder müssen gerettet werden, Man muss die Kinder retten.]
           - target: Nāvēs mittī nōn possunt.
-            source: Die Schiffe können nicht (geschickt|losgeschickt|ausgesandt) werden.
-            accepted: [Man kann die Schiffe nicht schicken., Man kann die Schiffe nicht losschicken.]
+            source: Die Schiffe können nicht (geschickt|losgeschickt|ausgesandt|gesandt|verschickt) werden.
+            accepted:
+              - Man kann die Schiffe nicht schicken.
+              - Man kann die Schiffe nicht losschicken.
+              - Man kann die Schiffe nicht aussenden.
+              - Man kann die Schiffe nicht verschicken.
             mistakes:
               - answer: Die Schiffe können nicht schicken.
                 message: mittī ist Passiv. Schicken die Schiffe selbst?

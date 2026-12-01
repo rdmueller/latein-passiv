@@ -357,7 +357,7 @@ const figures: Record<string, () => string> = {
           badges: ["1", "2", ""],
         },
         {
-          label: "Kamera auf den Betroffenen (Passiv)",
+          label: "Kamera auf den Betroffenen (passive Bedeutung)",
           de: "Das Essen wird von den Sklaven gemacht.",
           words: [[wort("Cēna")], [wort("ā servīs")], [s("stamm", "fi"), s("endung", "t")]],
           badges: ["2", "1", ""],
@@ -405,7 +405,7 @@ const figures: Record<string, () => string> = {
           badges: ["", "", "", ""],
         },
       ],
-      ["wort", "stamm", "endung", "ppp", "esse-form"],
+      ["wort", "stamm", "bindevokal", "endung", "ppp", "esse-form"],
       "Līvia ōrātōrī cōnfīdit. – Līvia ōrātōrī cōnfīsa est. Beide Sätze aktiv.",
     ),
 
@@ -460,7 +460,7 @@ const figures: Record<string, () => string> = {
           label: "Imperfekt",
           rows: [
             {
-              pieces: [[s("stamm", "laudā"), s("tempus", "ba"), s("passiv-endung", "tur")]],
+              pieces: [[s("stamm", "laudā"), s("tempus", "bā"), s("passiv-endung", "tur")]],
               de: "er, sie, es wurde gelobt",
             },
             { pieces: [[s("stamm", "reg"), s("tempus", "ēba"), s("passiv-endung", "ntur")]], de: "sie wurden gelenkt" },
