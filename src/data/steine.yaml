@@ -1,0 +1,52 @@
+# The stone kinds of the Konjugationsbaukasten: colour and shape, read by the component Baukasten and by
+# scripts/baukasten.ts. The first six come from latein-konjugation (#531); passive stones are new in this app.
+- id: stamm
+  name: Stamm
+  farbe: "#1f5fa8"
+  schrift: "#ffffff"
+  form: rechteck
+- id: perfektstamm
+  name: Perfektstamm
+  farbe: "#163f73"
+  schrift: "#ffffff"
+  form: streifen
+- id: bindevokal
+  name: Bindevokal
+  farbe: "#5f6368"
+  schrift: "#ffffff"
+  form: keil
+- id: tempus
+  name: Tempuszeichen
+  farbe: "#f2a33a"
+  schrift: "#1a1a1a"
+  form: sechseck
+- id: endung
+  name: Personalendung
+  farbe: "#6b3fa0"
+  schrift: "#ffffff"
+  form: kerbe
+- id: infinitiv
+  name: Infinitivendung
+  farbe: "#a3326e"
+  schrift: "#ffffff"
+  form: spitze
+- id: passiv-endung
+  name: Passivendung
+  farbe: "#b3261e"
+  schrift: "#ffffff"
+  form: zacken
+- id: passiv-infinitiv
+  name: Infinitivendung Passiv
+  farbe: "#b3261e"
+  schrift: "#ffffff"
+  form: zackenspitze
+- id: ppp
+  name: PPP
+  farbe: "#7a4a1e"
+  schrift: "#ffffff"
+  form: fahne
+- id: esse-form
+  name: Form von esse
+  farbe: "#ffffff"
+  schrift: "#1a1a1a"
+  form: oval

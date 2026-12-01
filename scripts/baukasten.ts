@@ -1,0 +1,267 @@
+// Draws the figures of the Konjugationsbaukasten as SVG into src/images/, from the stone kinds of src/data/steine.yaml
+// and the figure definitions below. Run: node scripts/baukasten.ts
+// Each stone kind has a colour and a shape (`form`); a new shape needs a case in `shape` here and a class
+// `.baukasten-form-<form>` in src/components/Baukasten.vue.
+import { readFileSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+
+interface Steinart {
+  id: string;
+  name: string;
+  farbe: string;
+  schrift: string;
+  form: string;
+}
+
+const root = fileURLToPath(new URL("..", import.meta.url));
+
+/** Reads the flat list of src/data/steine.yaml (one level, `key: value` per line). */
+function readSteine(): Steinart[] {
+  const out: Record<string, string>[] = [];
+  for (const raw of readFileSync(`${root}src/data/steine.yaml`, "utf8").split("\n")) {
+    const line = raw.replace(/#(?![0-9a-fA-F]{6}").*$/, "").trimEnd();
+    const m = /^(- )?\s*([a-z]+): (.*)$/.exec(line);
+    if (!m) continue;
+    if (m[1]) out.push({});
+    const last = out.at(-1);
+    if (last && m[2]) last[m[2]] = (m[3] ?? "").replace(/^"(.*)"$/, "$1");
+  }
+  return out.map((r) => ({
+    id: r.id ?? "",
+    name: r.name ?? "",
+    farbe: r.farbe ?? "",
+    schrift: r.schrift ?? "",
+    form: r.form ?? "",
+  }));
+}
+
+const steine = readSteine();
+const kind = (id: string): Steinart => {
+  const s = steine.find((k) => k.id === id);
+  if (!s) throw new Error(`unknown stone kind ${id}`);
+  return s;
+};
+
+const SANS = "'Source Sans 3', Helvetica, Arial, sans-serif";
+const MONO = "DejaVu Sans Mono, Menlo, Consolas, monospace";
+const INK = "#1a1a1a";
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/** The outline of a stone of `form` in the box x, y, w, h. */
+function shape(form: string, x: number, y: number, w: number, h: number, fill: string): string {
+  const st = `fill="${fill}" stroke="${INK}" stroke-width="1.5"`;
+  const r = x + w;
+  const b = y + h;
+  const m = y + h / 2;
+  const teeth = (x0: number) => {
+    // three teeth on the left edge, from the bottom up
+    const d = 10;
+    const pts: string[] = [];
+    for (let i = 1; i <= 5; i++) pts.push(`${i % 2 ? x0 + d : x0},${b - (h * i) / 6}`);
+    return pts.join(" ");
+  };
+  switch (form) {
+    case "rechteck":
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" ${st}/>`;
+    case "streifen":
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" ${st}/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="url(#streifen)"/>`;
+    case "keil":
+      return `<polygon points="${x},${y} ${r},${y} ${r - w * 0.15},${b} ${x + w * 0.15},${b}" ${st}/>`;
+    case "sechseck":
+      return `<polygon points="${x + 12},${y} ${r - 12},${y} ${r},${m} ${r - 12},${b} ${x + 12},${b} ${x},${m}" ${st}/>`;
+    case "kerbe":
+      return `<path d="M${x},${y} H${r - 8} Q${r},${y} ${r},${y + 8} V${b - 8} Q${r},${b} ${r - 8},${b} H${x} L${x + 12},${m} Z" ${st}/>`;
+    case "spitze":
+      return `<polygon points="${x},${y} ${r - 12},${y} ${r},${m} ${r - 12},${b} ${x},${b}" ${st}/>`;
+    case "zacken":
+      return `<polygon points="${x},${y} ${r - 6},${y} ${r},${y + 6} ${r},${b - 6} ${r - 6},${b} ${x},${b} ${teeth(x)}" ${st}/>`;
+    case "zackenspitze":
+      return `<polygon points="${x},${y} ${r - 12},${y} ${r},${m} ${r - 12},${b} ${x},${b} ${teeth(x)}" ${st}/>`;
+    case "fahne":
+      return `<polygon points="${x},${y} ${r - 14},${y} ${r},${y + 14} ${r},${b} ${x},${b}" ${st}/>`;
+    case "oval":
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="${fill}" stroke="${INK}" stroke-width="3"/>`;
+    case "wort":
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="#ffffff" stroke="#5f6368" stroke-width="1.5"/>`;
+    default:
+      throw new Error(`unknown shape ${form}`);
+  }
+}
+
+/** Extra room a shape needs on its left and right for its edge. */
+const PADS: Record<string, [number, number]> = {
+  kerbe: [12, 0],
+  spitze: [0, 12],
+  zacken: [10, 0],
+  zackenspitze: [10, 12],
+  fahne: [0, 10],
+  sechseck: [6, 6],
+  oval: [8, 8],
+};
+const pad = (form: string): [number, number] => PADS[form] ?? [0, 0];
+
+const CHAR = 18; // width of one letter of the stone font at 30 px
+const H = 56;
+
+interface Piece {
+  /** an id of steine.yaml, or "wort" for a plain word */
+  art: string;
+  text: string;
+}
+
+const widthOf = (p: Piece) => {
+  const form = p.art === "wort" ? "wort" : kind(p.art).form;
+  const [l, r] = pad(form);
+  return Math.max(
+    44,
+    Array.from(new Intl.Segmenter("la", { granularity: "grapheme" }).segment(p.text.normalize("NFC"))).length * CHAR +
+      24 +
+      l +
+      r,
+  );
+};
+
+/** One stone; returns its svg and its width. */
+function stone(x: number, y: number, p: Piece): { svg: string; w: number } {
+  const w = widthOf(p);
+  const k = p.art === "wort" ? { farbe: "#ffffff", schrift: INK, form: "wort" } : kind(p.art);
+  const [l, r] = pad(k.form);
+  const cx = x + l + (w - l - r) / 2;
+  return {
+    svg: `${shape(k.form, x, y, w, H, k.farbe)}<text x="${cx}" y="${y + 38.5}" font-family="${MONO}" font-size="30" text-anchor="middle" fill="${k.schrift}">${esc(p.text)}</text>`,
+    w,
+  };
+}
+
+/** A word made of stones, side by side without gap; returns svg, width and the box. */
+function word(x: number, y: number, pieces: Piece[]): { svg: string; w: number } {
+  let svg = "";
+  let cx = x;
+  for (const p of pieces) {
+    const s = stone(cx, y, p);
+    svg += s.svg;
+    cx += s.w;
+  }
+  return { svg, w: cx - x };
+}
+
+const text = (x: number, y: number, t: string, size = 24, weight = 400, anchor = "start") =>
+  `<text x="${x}" y="${y}" font-family="${SANS}" font-size="${size}" font-weight="${weight}" fill="${INK}" text-anchor="${anchor}">${esc(t)}</text>`;
+
+/** Viewfinder corners around a box: the camera shows this word. */
+const viewfinder = (x: number, y: number, w: number, h: number) => {
+  const d = 7;
+  const L = 14;
+  const a = x - d;
+  const b = y - d;
+  const c = x + w + d;
+  const e = y + h + d;
+  const st = `fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="square"`;
+  return `<path d="M${a},${b + L} V${b} H${a + L} M${c - L},${b} H${c} V${b + L} M${c},${e - L} V${e} H${c - L} M${a + L},${e} H${a} V${e - L}" ${st}/>`;
+};
+
+/** A small camera, its lens to the right. */
+const camera = (x: number, y: number) =>
+  `<g><rect x="${x}" y="${y + 4}" width="34" height="24" rx="4" fill="#3c4043"/><rect x="${x + 6}" y="${y}" width="12" height="6" rx="2" fill="#3c4043"/><polygon points="${x + 34},${y + 10} ${x + 46},${y + 4} ${x + 46},${y + 28} ${x + 34},${y + 22}" fill="#3c4043"/><circle cx="${x + 17}" cy="${y + 16}" r="7" fill="#ffffff"/></g>`;
+
+const arrow = (x1: number, y1: number, x2: number, y2: number) =>
+  `<path d="M${x1},${y1} C${x1},${(y1 + y2) / 2} ${x2},${(y1 + y2) / 2} ${x2},${y2 - 6}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pfeil)"/>`;
+
+const DEFS = `<defs><pattern id="streifen" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="10" fill="#ffffff" opacity="0.18"/></pattern><marker id="pfeil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="${INK}"/></marker></defs>`;
+
+/** A legend line: a small stone of the kind, its name and its shape in words. */
+function legend(x: number, y: number, art: string, label: string): string {
+  const k = art === "wort" ? { farbe: "#ffffff", form: "wort" } : kind(art);
+  return `${shape(k.form, x, y, 48, 30, k.farbe)}${text(x + 60, y + 24, label, 24)}`;
+}
+
+function svg(w: number, h: number, title: string, body: string): string {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><title>${esc(title)}</title>${DEFS}<rect width="${w}" height="${h}" rx="12" fill="#ffffff"/>${body}</svg>\n`;
+}
+
+const s = (art: string, t: string): Piece => ({ art, text: t });
+const wort = (t: string): Piece => ({ art: "wort", text: t });
+
+// ---- figures ----
+
+const figures: Record<string, () => string> = {
+  "blickwechsel-praesens": () => {
+    let b = text(16, 40, "Ein Ereignis, zwei Blickrichtungen", 28, 700);
+    // row 1: active
+    b += camera(16, 62) + text(74, 86, "Kamera auf den Täter (Aktiv)", 24, 700);
+    b += text(16, 122, "Das Volk lobt Marcus.", 24);
+    const y1 = 146;
+    const a1 = word(24, y1, [wort("Populus")]);
+    const a2 = word(24 + a1.w + 20, y1, [wort("Mārcum")]);
+    const a3 = word(24 + a1.w + a2.w + 40, y1, [s("stamm", "lauda"), s("endung", "t")]);
+    b += viewfinder(24, y1, a1.w, H) + a1.svg + a2.svg + a3.svg;
+    // row 2: passive
+    const y2 = 292;
+    const p1 = word(24, y2, [wort("Mārcus")]);
+    const p2 = word(24 + p1.w + 20, y2, [wort("ā populō")]);
+    const p3 = word(24 + p1.w + p2.w + 40, y2, [s("stamm", "laudā"), s("passiv-endung", "tur")]);
+    b += viewfinder(24, y2, p1.w, H) + p1.svg + p2.svg + p3.svg;
+    b += arrow(24 + a1.w + 20 + a2.w / 2, y1 + H + 10, 24 + p1.w / 2, y2 - 10);
+    b += arrow(24 + a1.w / 2, y1 + H + 10, 24 + p1.w + 20 + p2.w / 2, y2 - 10);
+    b += text(16, 384, "Marcus wird vom Volk gelobt.", 24);
+    b += camera(16, 400) + text(74, 424, "Kamera auf den Betroffenen (Passiv)", 24, 700);
+    // legend
+    b += viewfinder(26, 462, 44, 26) + text(86, 485, "Sucherecken: die Kamera zeigt das Subjekt", 24);
+    b += legend(24, 504, "wort", "Wort (weiß, grauer Rahmen)");
+    b += legend(24, 544, "endung", "Personalendung (lila, Kerbe links)");
+    b += legend(24, 584, "passiv-endung", "Passivendung (rot, Zacken links)");
+    b += `<path d="M24,640 H72" stroke="${INK}" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pfeil)"/>`;
+    b += text(84, 648, "Pfeil: Das Wort wandert in den anderen Satz.", 24);
+    return svg(600, 710, "Blickwechsel: Populus Mārcum laudat. – Mārcus ā populō laudātur.", b);
+  },
+
+  "baukasten-passiv-praesens": () => {
+    let b = text(16, 40, "Rote Steine für das Passiv", 28, 700);
+    b += text(16, 76, "Aktiv", 24, 700) + text(280, 76, "Passiv", 24, 700);
+    const rows: [Piece[], Piece[], string, string][] = [
+      [
+        [s("stamm", "laud"), s("endung", "ō")],
+        [s("stamm", "laud"), s("passiv-endung", "or")],
+        "ich lobe",
+        "ich werde gelobt",
+      ],
+      [
+        [s("stamm", "lauda"), s("endung", "t")],
+        [s("stamm", "laudā"), s("passiv-endung", "tur")],
+        "er, sie, es lobt",
+        "er, sie, es wird gelobt",
+      ],
+      [
+        [s("stamm", "reg"), s("bindevokal", "i"), s("endung", "s")],
+        [s("stamm", "reg"), s("bindevokal", "e"), s("passiv-endung", "ris")],
+        "du lenkst",
+        "du wirst gelenkt",
+      ],
+      [
+        [s("stamm", "reg"), s("bindevokal", "u"), s("endung", "nt")],
+        [s("stamm", "reg"), s("bindevokal", "u"), s("passiv-endung", "ntur")],
+        "sie lenken",
+        "sie werden gelenkt",
+      ],
+    ];
+    let y = 96;
+    for (const [act, pas, de1, de2] of rows) {
+      b += word(16, y, act).svg + word(280, y, pas).svg;
+      b += `<path d="M218,${y + 28} H266" stroke="${INK}" stroke-width="2.5" marker-end="url(#pfeil)"/>`;
+      b += text(16, y + 86, de1, 22) + text(280, y + 86, de2, 22);
+      y += 116;
+    }
+    b += legend(16, y + 4, "stamm", "Stamm (blau, Rechteck)");
+    b += legend(16, y + 44, "bindevokal", "Bindevokal (grau, Keil)");
+    b += legend(16, y + 84, "endung", "Personalendung (lila, Kerbe links)");
+    b += legend(16, y + 124, "passiv-endung", "Passivendung (rot, Zacken links)");
+    return svg(560, y + 220, "Aktiv- und Passivformen von laudāre und regere aus Steinen", b);
+  },
+};
+
+const only = process.argv.slice(2);
+for (const [name, draw] of Object.entries(figures)) {
+  if (only.length && !only.includes(name)) continue;
+  writeFileSync(`${root}src/images/${name}.svg`, draw());
+  console.log(`src/images/${name}.svg`);
+}

@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: latein-passiv, first version
@@ -38,7 +38,7 @@ danach alle Passivformen, fierī, die Infinitive Passiv, den AcI mit Infinitiv P
 - Bildsprache und `src/data/steine.yaml` des Konjugationsbaukastens (#531) übernommen: Stamm blau `rechteck`,
   Perfektstamm dunkelblau `streifen`, Bindevokal grau `keil`, Tempuszeichen orange `sechseck`, Personalendung lila
   `kerbe`, Infinitivendung magenta `spitze`. Neu (Creator: „Die Passiv-Endung braucht also Rot und eine eigene
-  Form“; „PPP nicht grün“): `passiv-endung` rot mit Form `welle` (Wellenkante links), `ppp` braun mit Form
+  Form“; „PPP nicht grün“): `passiv-endung` rot mit Form `zacken` (Zackenkante links, drei Zacken), `ppp` braun mit Form
   `fahne` (abgeschrägte Ecke oben rechts), `esse-form` weißes Oval (`oval`); Grün bleibt für den Modus-Stein von #536.
   Kamera-Symbol zeigt die Blickrichtung.
 - passiv-praesensstamm auf zwei Seiten: Seite 1 führt den Blickwechsel, die roten Steine und den Täter im Ablativ am
@@ -56,6 +56,7 @@ danach alle Passivformen, fierī, die Infinitive Passiv, den AcI mit Infinitiv P
   annehmen (Creator).
 - Figuren: Livia (16, erfunden) und ein erfundener Redner (Kapitel 3, mit Rolle eingeführt); Creator: „Neue Figuren
   sind hier richtig.“
+- Kein `scope`: keine `open-task` und kein Material des Creators (structure.md, „`scope`“).
 
 ## Notes
 
@@ -286,12 +287,12 @@ Content-Guide.
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite 1.1 blickwechsel/passiv-praesens: Baukasten mit steine.yaml (neue Formen welle, fahne, oval), Bild-Script, Blickwechsel-Bild, Einstieg, Erklärung, Wörter, ≥ 4 Übungen; zeigt den Blickwechsel und die roten Passivendungen im Präsens
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

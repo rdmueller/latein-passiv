@@ -117,8 +117,8 @@ mehr als 350 Wörter hätte.
   - `stamm` blau #1f5fa8, Rechteck · `perfektstamm` dunkelblau #163f73, gestreift · `bindevokal` grau #5f6368, Keil
     · `tempus` orange #f2a33a (schwarze Schrift), Sechseck · `endung` lila #6b3fa0, Kerbe links · `infinitiv`
     magenta #a3326e, Spitze rechts – alle aus #531.
-  - Neu: `passiv-endung` rot #b3261e, Form `welle` (Wellenkante links); `passiv-infinitiv` rot #b3261e, Form `welle`
-    mit Spitze rechts (`wellenspitze`) für -rī/-ī; `ppp` braun #7a4a1e, Form `fahne` (abgeschrägte Ecke oben rechts);
+  - Neu: `passiv-endung` rot #b3261e, Form `zacken` (Zackenkante links, drei Zacken); `passiv-infinitiv` rot #b3261e, Form `zackenspitze`
+    (Zacken links, Spitze rechts) für -rī/-ī; `ppp` braun #7a4a1e, Form `fahne` (abgeschrägte Ecke oben rechts);
     `esse-form` weiß mit dickem schwarzem Rand, Form `oval`. Grün bleibt frei für den Modus-Stein von #536.
 - Kamera-Symbol: dunkelgraue Kamera mit Objektiv, das auf das Wort im Bild zeigt; Text „Kamera auf …“ daneben.
 - `alt` sagt, was zu sehen ist; `caption`, worauf man schauen soll. Kein Bild beantwortet eine Übung derselben Seite.
