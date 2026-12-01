@@ -173,9 +173,10 @@ blocks:
             examples:
               accepted: ["Der Bote meldet, dass viele Bürger gerettet worden sind."]
           - target: Nūntius nūntiāvit portās ab hostibus clausās esse.
-            source: Der Bote meldete, dass die Tore von den Feinden geschlossen worden (waren|seien).
+            source: Der Bote meldete, dass die Tore (von den Feinden|durch die Feinde) geschlossen worden (waren|seien).
             accepted:
               - Der Bote meldete, die Tore seien von den Feinden geschlossen worden.
+              - Der Bote meldete, die Tore seien durch die Feinde geschlossen worden.
               - Der Bote hat gemeldet, dass die Tore von den Feinden geschlossen worden waren.
               - Der Bote hat gemeldet, dass die Tore von den Feinden geschlossen worden seien.
               - Der Bote meldete, die Tore waren von den Feinden geschlossen worden.

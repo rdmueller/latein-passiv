@@ -330,7 +330,7 @@ blocks:
             examples:
               accepted: [Ein Brief wird geschickt., Man schickt den Brief]
           - target: Ā mīlitibus vocāmur.
-            source: Wir werden von (den |)Soldaten (gerufen|aufgerufen).
+            source: Wir werden (von den|von|durch die) Soldaten (gerufen|aufgerufen).
             accepted: [Von den Soldaten werden wir gerufen., Von Soldaten werden wir gerufen.]
             mistakes:
               - answer: Wir rufen die Soldaten.
