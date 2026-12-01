@@ -427,6 +427,47 @@ const figures: Record<string, () => string> = {
       ["ppp", "esse-form"],
       "Perfekt, Plusquamperfekt und Futur II Passiv von laudāre aus PPP und esse",
     ),
+  "baukasten-infinitiv-passiv": () =>
+    formRows(
+      600,
+      "Infinitive im Aktiv und im Passiv",
+      [
+        {
+          label: "Infinitiv Präsens",
+          rows: [
+            {
+              pieces: [
+                [s("stamm", "laudā"), s("infinitiv", "re")],
+                [s("stamm", "laudā"), s("passiv-infinitiv", "rī")],
+              ],
+              de: "loben – gelobt werden",
+            },
+            {
+              pieces: [
+                [s("stamm", "reg"), s("bindevokal", "e"), s("infinitiv", "re")],
+                [s("stamm", "reg"), s("passiv-infinitiv", "ī")],
+              ],
+              de: "lenken – gelenkt werden",
+            },
+          ],
+        },
+        {
+          label: "Infinitiv Perfekt",
+          rows: [
+            {
+              pieces: [
+                [s("perfektstamm", "laudāv"), s("infinitiv", "isse")],
+                [s("ppp", "laudātum")],
+                [s("esse-form", "esse")],
+              ],
+              de: "gelobt haben – gelobt worden sein",
+            },
+          ],
+        },
+      ],
+      ["stamm", "perfektstamm", "bindevokal", "infinitiv", "passiv-infinitiv", "ppp", "esse-form"],
+      "Infinitive Präsens und Perfekt im Aktiv und Passiv von laudāre und regere",
+    ),
 };
 
 const only = process.argv.slice(2);

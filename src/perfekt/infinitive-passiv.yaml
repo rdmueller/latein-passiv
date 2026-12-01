@@ -1,0 +1,225 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Was getan werden muss: die Infinitive Passiv"
+description: Der Infinitiv Präsens Passiv auf -rī oder -ī und der Infinitiv Perfekt Passiv aus PPP und esse.
+competencies: [infinitive-passiv]
+blocks:
+  - type: section
+    id: einstieg
+    title: Livias Liste nach dem Brand
+    blocks:
+      - type: text
+        text: >-
+          Nach dem Brand muss vieles geschehen. Livia schreibt eine Liste: Was muss getan werden, was kann gerettet
+          werden? Wer die Arbeit macht, ist ihr dabei nicht wichtig.
+
+
+          Nach dieser Seite kannst du den Infinitiv Präsens Passiv und den Infinitiv Perfekt Passiv erkennen und
+          bilden. Du brauchst dafür das Perfekt Passiv von der Seite davor.
+      - type: single-choice
+        id: liste-punkt
+        text: Was steht auf Livias Liste?
+        material:
+          - type: text
+            text: "*Templum aedificārī dēbet.* (dēbet: muss)"
+        options:
+          - text: Der Tempel muss bauen.
+            correct: false
+            info: „bauen“ wäre der Infinitiv Aktiv aedificāre. Hier steht aedificārī, mit ī am Ende.
+          - text: Der Tempel muss gebaut haben.
+            correct: false
+            info: „gebaut haben“ wäre der Infinitiv Perfekt aedificāvisse.
+          - text: Der Tempel muss gebaut werden.
+            correct: true
+            info: aedificārī ist ein Infinitiv Passiv, „gebaut werden“. Ein Tempel baut ja nicht selbst.
+        explanation: Aus ‑re wird im Passiv ‑rī. Der Infinitiv Passiv heißt „gebaut werden“.
+  - type: section
+    id: baukasten
+    title: Ein roter Stein für den Infinitiv
+    blocks:
+      - type: text
+        text: >-
+          Der Infinitiv Präsens Passiv hat eine rote Infinitivendung. In der a‑, e‑ und i‑Konjugation wird aus ‑re ein
+          ‑rī: *laudārī*, *monērī*, *audīrī*. In der konsonantischen und der gemischten Konjugation steht nur ‑ī am
+          Stamm, ohne r: *regī*, *capī*. Der Infinitiv Perfekt Passiv besteht wie das Perfekt Passiv aus zwei Wörtern:
+          PPP und esse.
+      - type: figure
+        image: images/baukasten-infinitiv-passiv.svg
+        alt: >-
+          Links jeweils der Infinitiv Aktiv, rechts der Infinitiv Passiv. laudā und re neben laudā und rī; reg, e und
+          re neben reg und ī; laudāv und isse neben laudātum und esse.
+        caption: Vergleiche die roten Steine. Wann steht ‑rī, wann nur ‑ī?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Die Infinitive Passiv
+        header: [Infinitiv, Übersetzung]
+        rows:
+          - [laudārī · monērī · audīrī, "gelobt werden · ermahnt werden · gehört werden"]
+          - [regī · capī, "gelenkt werden · gefangen werden"]
+          - ["laudātum, -am, -um esse", gelobt worden sein]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |-
+              - In der konsonantischen Konjugation steht kein ‑erī: Es heißt *regī*, nicht „regerī“.
+              - Im Infinitiv Perfekt Passiv richtet sich das PPP nach seinem Bezugswort: *urbem captam esse*, *templum dēlētum esse*. Im Wörterbuch steht es im Akkusativ: laudātum esse.
+              - Mit dēbēre (müssen) und posse (können) steht oft ein Infinitiv Passiv: *Porta claudī potest.* – „Das Tor kann geschlossen werden.“
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: ae wie ai, v wie w."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: dēbēre
+            forms: [dēbeō]
+            source: müssen
+          - target: posse
+            forms: [possum]
+            source: können
+          - target: claudere
+            forms: [claudō, clausī, clausum]
+            source: schließen
+          - target: aperīre
+            forms: [aperiō, aperuī, apertum]
+            source: öffnen
+          - target: legere
+            forms: [legō, lēgī, lēctum]
+            source: lesen
+          - target: mittere
+            forms: [mittō, mīsī, missum]
+            source: schicken
+          - target: nāvis
+            forms: [nāvis]
+            gender: f
+            source: das Schiff
+          - target: porta
+            forms: [portae]
+            gender: f
+            source: das Tor
+          - target: līberī
+            forms: [līberōrum]
+            gender: m
+            source: die Kinder (nur Plural)
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: legere-infinitiv
+        text: Der Infinitiv Präsens Passiv von legere heißt legerī.
+        answer: false
+        hint: Zu welcher Konjugation gehört legere? Schau ins Merke.
+        explanation: legere gehört zur konsonantischen Konjugation. Dort steht nur ‑ī am Stamm, ohne r. Der Infinitiv heißt legī, „gelesen werden“.
+      - type: matching
+        id: infinitive-zuordnen
+        text: Was heißt der Infinitiv? Ordne zu.
+        pairs:
+          - { left: mittere, right: schicken }
+          - { left: mittī, right: geschickt werden }
+          - { left: missum esse, right: geschickt worden sein }
+          - { left: mīsisse, right: geschickt haben }
+        distractors: [geschickt sein, schicken lassen]
+        explanation: mittī ist Infinitiv Präsens Passiv („… werden“), PPP mit esse ist Infinitiv Perfekt Passiv („… worden sein“). mittere und mīsisse sind Aktiv.
+      - type: vue-component
+        id: baukasten-infinitiv
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          hinweis: Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich.
+          zuViele: Die Form hat nur {n} Steine. Nimm einen Trennstrich weg.
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue den Infinitiv Präsens Passiv von claudere (geschlossen werden)."
+              teile:
+                - { art: stamm, text: claud, platz: Stamm }
+                - { art: passiv-infinitiv, text: ī, platz: Endung }
+              wahl:
+                - [claud, claude]
+                - [rī, ī, re]
+              regeln:
+                - claudere gehört zur konsonantischen Konjugation. Der Stamm endet auf einen Konsonanten.
+                - In der konsonantischen Konjugation hat der Infinitiv Passiv kein r.
+            - modus: zerlegen
+              auftrag: "Zerlege in Stamm und Infinitivendung Passiv: aperīrī (geöffnet werden)"
+              teile:
+                - { art: stamm, text: aperī }
+                - { art: passiv-infinitiv, text: rī }
+              regeln:
+                - In der i‑Konjugation reicht der Stamm bis zum ī.
+                - Die Infinitivendung Passiv der i‑Konjugation hat zwei Buchstaben.
+            - modus: bauen
+              auftrag: "Baue den Infinitiv Perfekt Passiv zu portam (das Tor): geschlossen worden sein."
+              teile:
+                - { art: ppp, text: clausam, platz: PPP }
+                - { art: esse-form, text: esse, platz: Form von esse }
+              wahl:
+                - [clausum, clausam, clausōs]
+                - [esse, fuisse]
+              regeln:
+                - Das PPP richtet sich nach portam. Welches Genus und welcher Kasus?
+                - Der Infinitiv Perfekt Passiv hat die Grundform von esse.
+        examples:
+          accepted:
+            - { answer: [claud, ī], seed: 1 }
+            - { answer: [aperī, rī], seed: 2 }
+          rejected:
+            - { answer: [claud, rī], seed: 1 }
+            - { answer: [aper, īrī], seed: 2 }
+      - type: language-task
+        id: infinitiv-waehlen
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle den passenden Infinitiv für Livias Liste.
+        items:
+          - source: Das Tor muss geöffnet werden.
+            target: "Porta [aperīrī] dēbet."
+            distractors: [[aperīre, apertam esse]]
+            mistakes:
+              - answer: aperīre
+                message: aperīre ist Aktiv, „öffnen“. Öffnet das Tor selbst?
+              - answer: apertam esse
+                message: apertam esse heißt „geöffnet worden sein“. Gesucht ist „geöffnet werden“.
+          - source: Die Briefe können gelesen werden.
+            target: "Epistulae [legī] possunt."
+            distractors: [[legere, legerī]]
+            mistakes:
+              - answer: legere
+                message: legere ist Aktiv, „lesen“. Lesen die Briefe selbst?
+              - answer: legerī
+                message: legere gehört zur konsonantischen Konjugation. Wie endet dort der Infinitiv Passiv?
+      - type: language-task
+        id: liste-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze die Punkte auf Livias Liste ins Deutsche.
+        form: { case: hint, punctuation: ok }
+        items:
+          - target: Līberī servārī dēbent.
+            source: Die Kinder müssen gerettet werden.
+            accepted: [Man muss die Kinder retten.]
+            mistakes:
+              - answer: Die Kinder müssen retten.
+                message: servārī hat eine rote Endung. Retten die Kinder, oder werden sie gerettet?
+              - answer: Die Kinder müssen gerettet worden sein.
+                message: servārī ist Infinitiv Präsens. „gerettet worden sein“ wäre servātōs esse.
+            examples:
+              accepted: [Die Kinder müssen gerettet werden, Man muss die Kinder retten.]
+          - target: Nāvēs mittī nōn possunt.
+            source: Die Schiffe können nicht (geschickt|losgeschickt|ausgesandt) werden.
+            accepted: [Man kann die Schiffe nicht schicken., Man kann die Schiffe nicht losschicken.]
+            mistakes:
+              - answer: Die Schiffe können nicht schicken.
+                message: mittī ist Passiv. Schicken die Schiffe selbst?
+            examples:
+              accepted: [Die Schiffe können nicht geschickt werden, Man kann die Schiffe nicht schicken.]
+      - type: text
+        text: >-
+          Livias Liste steht. Da kommt ein Bote auf das Forum und meldet, was in der Nacht geschehen ist. Seine Meldung
+          ist ein AcI, mit einem Infinitiv Passiv.

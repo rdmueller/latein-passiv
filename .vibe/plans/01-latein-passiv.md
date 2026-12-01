@@ -305,7 +305,7 @@ Content-Guide.
 - [x] Seite 1.3 blickwechsel/fieri; zeigt die Formen und drei Lesarten von fierī
 - [x] Seite 2.0 perfekt/das-brauchst-du (recap ppp, esse-und-posse, infinitiv-perfekt, aci-vorzeitig)
 - [x] Seite 2.1 perfekt/passiv-perfekt; zeigt den Zwei-Stein-Bau PPP + esse mit KNG, Perfekt, Plusquamperfekt, Futur II
-- [ ] Seite 2.2 perfekt/infinitive-passiv; zeigt Infinitiv Präsens und Perfekt Passiv
+- [x] Seite 2.2 perfekt/infinitive-passiv; zeigt Infinitiv Präsens und Perfekt Passiv
 - [ ] Seite 2.3 perfekt/aci-passiv; zeigt den AcI mit Infinitiv Passiv auf der Zeitleiste
 - [ ] Seite 3.1 verkleidet/deponentien; zeigt verkleidete Verben aller Konjugationen
 - [ ] Seite 3.2 verkleidet/semideponentien; zeigt Verben, die nur im Perfekt verkleidet sind, mit Rückblick
