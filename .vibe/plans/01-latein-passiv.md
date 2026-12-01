@@ -359,9 +359,38 @@ Content-Guide.
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
+Entwurf ohne `commit` (kommt nach dem Merge vom Orchestrator).
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Blickwechsel: das Passiv und die Deponentien"
+subject: latein
+grades: [9, 10]
+summary: >-
+  Du siehst dieselbe Szene zweimal: einmal mit der Kamera auf dem Täter (Aktiv), einmal auf dem Betroffenen
+  (Passiv). Im Konjugationsbaukasten baust du Passivformen aus roten Steinen und aus PPP und esse, übersetzt fierī,
+  die Infinitive Passiv und den AcI mit Infinitiv Passiv und entlarvst Deponentien als verkleidete Verben.
+url: https://rdmueller.github.io/latein-passiv/
+keywords:
+  - Passiv Latein
+  - Perfekt Passiv
+  - PPP
+  - fieri
+  - Infinitiv Passiv
+  - AcI Passiv
+  - Deponentien
+  - Semideponentien
+  - Konjugationsbaukasten
+creator:
+  name: Ralf D. Müller
+  url: https://github.com/rdmueller
+source: https://github.com/rdmueller/latein-passiv
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
