@@ -164,8 +164,13 @@ const viewfinder = (x: number, y: number, w: number, h: number) => {
 const camera = (x: number, y: number) =>
   `<g><rect x="${x}" y="${y + 4}" width="34" height="24" rx="4" fill="#3c4043"/><rect x="${x + 6}" y="${y}" width="12" height="6" rx="2" fill="#3c4043"/><polygon points="${x + 34},${y + 10} ${x + 46},${y + 4} ${x + 46},${y + 28} ${x + 34},${y + 22}" fill="#3c4043"/><circle cx="${x + 17}" cy="${y + 16}" r="7" fill="#ffffff"/></g>`;
 
-const arrow = (x1: number, y1: number, x2: number, y2: number) =>
-  `<path d="M${x1},${y1} C${x1},${(y1 + y2) / 2} ${x2},${(y1 + y2) / 2} ${x2},${y2 - 6}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pfeil)"/>`;
+/** The camera with its lens down, centred on x, its lens ending at y. */
+const cameraDown = (x: number, y: number) =>
+  `<g transform="translate(${x + 16},${y - 46}) rotate(90)">${camera(0, 0)}</g>`;
+
+/** A small numbered disc at the top right corner of a word: the same number marks the same word in both sentences. */
+const badge = (x: number, y: number, n: string) =>
+  `<circle cx="${x - 2}" cy="${y + 2}" r="13" fill="#3c4043"/><text x="${x - 2}" y="${y + 9}" font-family="${SANS}" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">${n}</text>`;
 
 const DEFS = `<defs><pattern id="streifen" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="10" fill="#ffffff" opacity="0.18"/></pattern><marker id="pfeil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="${INK}"/></marker></defs>`;
 
@@ -187,32 +192,33 @@ const wort = (t: string): Piece => ({ art: "wort", text: t });
 const figures: Record<string, () => string> = {
   "blickwechsel-praesens": () => {
     let b = text(16, 40, "Ein Ereignis, zwei Blickrichtungen", 28, 700);
-    // row 1: active
-    b += camera(16, 62) + text(74, 86, "Kamera auf den Täter (Aktiv)", 24, 700);
-    b += text(16, 122, "Das Volk lobt Marcus.", 24);
-    const y1 = 146;
+    // row 1: active, the camera above the subject
+    const y1 = 150;
     const a1 = word(24, y1, [wort("Populus")]);
     const a2 = word(24 + a1.w + 20, y1, [wort("Mārcum")]);
     const a3 = word(24 + a1.w + a2.w + 40, y1, [s("stamm", "lauda"), s("endung", "t")]);
+    b += cameraDown(24 + a1.w / 2, y1 - 10) + text(150, 104, "Kamera auf den Täter (Aktiv)", 24, 700);
+    b += text(150, 134, "Das Volk lobt Marcus.", 24);
     b += viewfinder(24, y1, a1.w, H) + a1.svg + a2.svg + a3.svg;
+    b += badge(24 + a1.w, y1, "1") + badge(24 + a1.w + 20 + a2.w, y1, "2");
     // row 2: passive
-    const y2 = 292;
+    const y2 = 306;
     const p1 = word(24, y2, [wort("Mārcus")]);
     const p2 = word(24 + p1.w + 20, y2, [wort("ā populō")]);
     const p3 = word(24 + p1.w + p2.w + 40, y2, [s("stamm", "laudā"), s("passiv-endung", "tur")]);
+    b += cameraDown(24 + p1.w / 2, y2 - 10) + text(150, 260, "Kamera auf den Betroffenen (Passiv)", 24, 700);
+    b += text(150, 290, "Marcus wird vom Volk gelobt.", 24);
     b += viewfinder(24, y2, p1.w, H) + p1.svg + p2.svg + p3.svg;
-    b += arrow(24 + a1.w + 20 + a2.w / 2, y1 + H + 10, 24 + p1.w / 2, y2 - 10);
-    b += arrow(24 + a1.w / 2, y1 + H + 10, 24 + p1.w + 20 + p2.w / 2, y2 - 10);
-    b += text(16, 384, "Marcus wird vom Volk gelobt.", 24);
-    b += camera(16, 400) + text(74, 424, "Kamera auf den Betroffenen (Passiv)", 24, 700);
+    b += badge(24 + p1.w, y2, "2") + badge(24 + p1.w + 20 + p2.w, y2, "1");
     // legend
-    b += viewfinder(26, 462, 44, 26) + text(86, 485, "Sucherecken: die Kamera zeigt das Subjekt", 24);
-    b += legend(24, 504, "wort", "Wort (weiß, grauer Rahmen)");
-    b += legend(24, 544, "endung", "Personalendung (lila, Kerbe links)");
-    b += legend(24, 584, "passiv-endung", "Passivendung (rot, Zacken links)");
-    b += `<path d="M24,640 H72" stroke="${INK}" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pfeil)"/>`;
-    b += text(84, 648, "Pfeil: Das Wort wandert in den anderen Satz.", 24);
-    return svg(600, 710, "Blickwechsel: Populus Mārcum laudat. – Mārcus ā populō laudātur.", b);
+    const y = y2 + H + 40;
+    b += viewfinder(26, y + 2, 44, 26) + text(86, y + 24, "Sucherecken: Die Kamera zeigt das Subjekt.", 24);
+    b += badge(60, y + 50, "1") + text(86, y + 66, "Gleiche Zahl: dasselbe Wort, anderer Kasus", 24);
+    b += legend(24, y + 84, "wort", "Wort (weiß, grauer Rahmen)");
+    b += legend(24, y + 124, "stamm", "Stamm (blau, Rechteck)");
+    b += legend(24, y + 164, "endung", "Personalendung (lila, Kerbe links)");
+    b += legend(24, y + 204, "passiv-endung", "Passivendung (rot, Zacken links)");
+    return svg(600, y + 290, "Blickwechsel: Populus Mārcum laudat. – Mārcus ā populō laudātur.", b);
   },
 
   "baukasten-passiv-praesens": () => {

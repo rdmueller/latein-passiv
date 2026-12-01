@@ -48,21 +48,21 @@ blocks:
       - type: figure
         image: images/blickwechsel-praesens.svg
         alt: >-
-          Oben der Satz Populus Mārcum laudat aus Wörtern und den Steinen lauda und t, die Sucherecken um
-          Populus. Unten der Satz Mārcus ā populō laudātur mit den Steinen laudā und tur, die Sucherecken um
-          Mārcus. Gestrichelte Pfeile führen von Mārcum zu Mārcus und von Populus zu ā populō.
-        caption: Folge den Pfeilen. Welches Wort steht unten im Nominativ, welches im Ablativ?
+          Oben, mit der Kamera auf Populus, der Satz Populus Mārcum laudat aus zwei Wörtern und den Steinen lauda
+          und t. Unten, mit der Kamera auf Mārcus, der Satz Mārcus ā populō laudātur mit den Steinen laudā und
+          tur. Populus und ā populō tragen die Zahl 1, Mārcum und Mārcus die Zahl 2.
+        caption: Vergleiche die Wörter mit gleicher Zahl. Welches steht unten im Nominativ, welches im Ablativ?
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: text
         text: >-
-          Beim Blickwechsel wird das Akkusativobjekt (*Mārcum*) zum Subjekt im Nominativ (*Mārcus*). Der Täter
-          wandert in den Ablativ mit *ā* oder *ab*, „von“: *ā populō*, „vom Volk“. Das Verb bekommt eine
-          Passivendung: *laudātur*, „er wird gelobt“.
+          Beim Blickwechsel wird das Akkusativobjekt (*Mārcum*) zum Subjekt im Nominativ (*Mārcus*). Ist der
+          Täter eine Person, wandert er in den Ablativ mit *ā* oder *ab*, „von“: *ā populō*, „vom Volk“. Das Verb bekommt eine
+          Endung der Leideform (Passiv): *laudātur*, „er wird gelobt“.
       - type: definition
         term: Passiv
         explanation: >-
-          Die Leideform eines Verbs: Das Subjekt tut nichts, ihm geschieht etwas. Im Deutschen bildest du sie mit
+          Die Leideform eines Verbs: Das Subjekt handelt nicht selbst, mit ihm geschieht etwas. Im Deutschen bildest du sie mit
           „werden“: er wird gelobt. Die Tatform heißt Aktiv: er lobt.
   - type: section
     id: baukasten
@@ -71,7 +71,8 @@ blocks:
       - type: text
         text: >-
           Im Konjugationsbaukasten tauschst du nur einen Stein: Statt der lila Personalendung kommt eine rote
-          **Passivendung**. Stamm und Bindevokal bleiben.
+          **Passivendung**. Der Stamm bleibt. Der Bindevokal bleibt meist; nur vor ‑ris steht in der konsonantischen
+          und der gemischten Konjugation e statt i.
       - type: figure
         image: images/baukasten-passiv-praesens.svg
         alt: >-
@@ -97,12 +98,12 @@ blocks:
           - type: text
             text: >-
               In der 1. Person Singular wird ‑ō zu ‑or (*laudor*). In der konsonantischen und der gemischten
-              Konjugation steht vor ‑ris der Bindevokal e (*regeris*, *caperis*); vor ‑ntur steht u, auch in der
+              Konjugation steht vor ‑ris der Bindevokal e (*regeris*, *caperis*); in diesen Konjugationen steht vor ‑ntur u, auch in der
               i‑Konjugation (*audiuntur*).
           - type: text
             text: >-
-              Passiv ist keine Zeit: *laudātur* heißt „er wird gelobt“, jetzt. Der Täter ist eine Person: *ā*
-              (vor Vokal *ab*) mit Ablativ. Eine Sache steht im Ablativ ohne Präposition, „durch“: *Urbs flammīs
+              Passiv ist keine Zeit: *laudātur* heißt „er wird gelobt“, jetzt. Ist der Täter eine Person, steht
+              *ā* (vor Vokal und h *ab*) mit Ablativ. Eine Sache steht im Ablativ ohne Präposition, „durch“: *Urbs flammīs
               dēlētur*, „Die Stadt wird durch Flammen zerstört“. Oft fehlt der Täter. Dann passt auch „man“:
               *Mārcus laudātur*, „Marcus wird gelobt“ oder „Man lobt Marcus“.
   - type: section
@@ -110,7 +111,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: Aussprache, c wie k (*capitur* wie „kapitur“), v wie w (*vocantur* wie „wokantur“).
+        text: "Aussprache: c wie k (*cadit* wie „kadit“), v wie w (*venit* wie „wenit“)."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -153,6 +154,10 @@ blocks:
             forms: [nūntiī]
             gender: m
             source: der Bote
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
           - target: ā / ab
             note: mit Ablativ
             source: von
@@ -186,13 +191,13 @@ blocks:
               auftrag: "Baue: vocāre · 3. Person Plural · Passiv (sie werden gerufen)"
               teile:
                 - { art: stamm, text: voca }
-                - { art: passiv-endung, text: ntur }
+                - { art: passiv-endung, text: ntur, platz: Endung }
               wahl:
                 - [voca]
                 - [nt, tur, ntur]
               regeln:
-                - Der Stamm der a‑Konjugation reicht bis zum a.
-                - Gesucht ist eine rote Passivendung für „sie“, also für mehrere Personen.
+                - In vocantur reicht der Stamm bis zum a.
+                - Gesucht ist eine Passivendung für „sie“, also für mehrere Personen.
             - modus: zerlegen
               auftrag: "Zerlege in Stamm und Passivendung: monēminī (ihr werdet ermahnt)"
               teile:
@@ -208,20 +213,20 @@ blocks:
                 - { art: bindevokal, text: u }
                 - { art: passiv-endung, text: ntur }
               regeln:
-                - In der gemischten Konjugation reicht der Stamm bis zum i.
+                - In capiuntur gehört das i zum Stamm.
                 - Vor der Endung für „sie“ steht ein Bindevokal. Welcher Buchstabe ist es?
                 - Die Passivendung für „sie“ beginnt mit n.
             - modus: bauen
               auftrag: "Baue: capere · 1. Person Singular · Passiv (ich werde gefangen)"
               teile:
                 - { art: stamm, text: capi }
-                - { art: passiv-endung, text: or }
+                - { art: passiv-endung, text: or, platz: Endung }
               wahl:
                 - [capi]
                 - [ō, or, ris]
               regeln:
-                - In der gemischten Konjugation reicht der Stamm bis zum i.
-                - In der 1. Person Singular wird die Aktivendung im Passiv länger. Welcher Stein ist rot?
+                - In capior gehört das i zum Stamm.
+                - In der 1. Person Singular endet die Passivendung auf r. Welcher Stein passt?
             - modus: zerlegen
               auftrag: "Zerlege in Stamm, Bindevokal und Passivendung: mittitur (er, sie, es wird geschickt)"
               teile:
@@ -259,7 +264,7 @@ blocks:
         items:
           - cue: Magister discipulōs vocat.
             target: Discipulī ā magistrō vocantur.
-            accepted: [Ā magistrō discipulī vocantur.]
+            accepted: [Ā magistrō discipulī vocantur., Discipulī vocantur ā magistrō.]
             mistakes:
               - answer: Discipulos a magistro vocantur.
                 message: Wer im Bild ist, wird Subjekt. In welchem Kasus steht das Subjekt?
@@ -271,12 +276,12 @@ blocks:
               accepted: [Discipuli a magistro vocantur, A magistro discipuli vocantur.]
           - cue: Mīlitēs fūrem capiunt.
             target: Fūr ā mīlitibus capitur.
-            accepted: [Ā mīlitibus fūr capitur.]
+            accepted: [Ā mīlitibus fūr capitur., Fūr capitur ā mīlitibus.]
             mistakes:
               - answer: Furem a militibus capitur.
                 message: Wer im Bild ist, wird Subjekt. In welchem Kasus steht das Subjekt?
               - answer: Fur a militibus capiuntur.
-                message: Das Subjekt ist jetzt der Dieb, eine Person. Welche Endung passt zu „er“?
+                message: Das Subjekt ist jetzt der Dieb, also nur einer. Welche Passivendung passt zu „er“?
               - answer: Fur a milites capitur.
                 message: Nach ā steht der Ablativ. Wie heißt der Ablativ Plural von mīles?
             examples:
@@ -288,24 +293,34 @@ blocks:
         task: Übersetze Livias Meldungen ins Deutsche.
         form: { case: hint, punctuation: ok }
         items:
-          - target: Fūr ā mīlitibus capitur.
-            source: Der Dieb wird von den Soldaten (gefangen|ergriffen|gefasst).
+          - target: Discipulī ā magistrō monentur.
+            source: (Die |)Schüler werden vom Lehrer ermahnt.
             accepted:
-              - Von den Soldaten wird der Dieb gefangen.
-              - Von den Soldaten wird der Dieb ergriffen.
-              - Von den Soldaten wird der Dieb gefasst.
+              - Vom Lehrer werden die Schüler ermahnt.
+              - Vom Lehrer werden Schüler ermahnt.
             mistakes:
-              - answer: Der Dieb fängt die Soldaten.
-                message: capitur hat eine rote Endung. Handelt der Dieb, oder geschieht ihm etwas?
-              - answer: Der Dieb wurde von den Soldaten gefangen.
-                message: capitur steht im Präsens. Welches Hilfsverb gehört zum Passiv im Präsens?
+              - answer: Die Schüler ermahnen den Lehrer.
+                message: monentur hat eine rote Endung. Handeln die Schüler, oder geschieht ihnen etwas?
+              - answer: Die Schüler wurden vom Lehrer ermahnt.
+                message: monentur steht im Präsens. In welcher Zeit steht „wurden“? Welche Form von „werden“ brauchst du für jetzt?
+              - answer: Die Schüler sind vom Lehrer ermahnt.
+                message: Das beschreibt einen Zustand. Das Passiv im Präsens bildest du mit „werden“.
             examples:
-              accepted: [Der Dieb wird von den Soldaten ergriffen, Von den Soldaten wird der Dieb gefasst.]
+              accepted:
+                [
+                  Die Schüler werden vom Lehrer ermahnt,
+                  Schüler werden vom Lehrer ermahnt.,
+                  Vom Lehrer werden die Schüler ermahnt.,
+                ]
           - target: Epistula mittitur.
-            source: (Der|Ein) Brief wird (geschickt|gesendet|gesandt).
+            source: (Der|Ein) Brief wird (geschickt|gesendet|gesandt|verschickt|abgeschickt).
             accepted:
               - Man schickt den Brief.
               - Man schickt einen Brief.
+              - Man sendet den Brief.
+              - Man sendet einen Brief.
+              - Man verschickt den Brief.
+              - Man verschickt einen Brief.
             mistakes:
               - answer: Der Brief schickt.
                 message: mittitur hat eine rote Endung. Wer schickt hier, und was geschieht mit dem Brief?
