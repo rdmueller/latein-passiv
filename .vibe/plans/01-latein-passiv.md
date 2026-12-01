@@ -354,9 +354,10 @@ Content-Guide.
       "Finding the app".
 - [x] Fill the retrospective.
 - [x] (skipped: Plan geht per Pull Request nach main, den Merge macht der Mensch) Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] (skipped: Plan geht mit Pull Request 2 nach main, den Merge macht der Mensch) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -402,7 +403,7 @@ fitness:
 
 commit; Recherche und Plan bestätigt (Checkpoint a), Musterseite bestätigt (b), Veröffentlichen bestätigt (c) nach
 einer Nachprüfung. PR #1 squash-gemergt (b714c26), Pages-Lauf grün, App live unter
-https://rdmueller.github.io/latein-passiv/ (Adresse aus dem Job deploy). Listing-PR macht der Orchestrator.
+https://rdmueller.github.io/latein-passiv/ (Adresse aus dem Job deploy). Katalogeintrag im Fork (commit b714c26), Listing-Prüfung bestanden; den Listing-PR öffnet der Mensch.
 
 ### Creator turns after the plan
 
