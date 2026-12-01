@@ -17,7 +17,7 @@ blocks:
           roten Passivendungen von der Seite davor und die Tempuszeichen des Aktivs.
       - type: single-choice
         id: wann-gelesen
-        text: Marcus hat seinem Lehrer einen Brief geschrieben. Livia schreibt ihm. Wann wird der Brief gelesen?
+        text: Marcus hat seinem Lehrer einen Brief geschrieben. Livia schreibt Marcus. Wann wird der Brief gelesen?
         material:
           - type: text
             text: |-
@@ -298,6 +298,8 @@ blocks:
               - Man baut den Tempel bald.
               - Bald wird man den Tempel bauen.
               - Bald wird der Tempel erbaut werden.
+              - Bald wird der Tempel erbaut.
+              - Man wird den Tempel bald erbauen.
             mistakes:
               - answer: Der Tempel baut bald.
                 message: aedificābitur hat eine rote Endung. Baut der Tempel, oder wird er gebaut?
@@ -309,4 +311,4 @@ blocks:
       - type: text
         text: >-
           Jetzt kann Livia über gestern, heute und morgen schreiben. Als Nächstes hört sie auf dem Markt ein Gerücht:
-          „Quid fit?“ („Was geschieht?“). Dafür braucht sie ein Verb mit aktiven Endungen, aber passiver Bedeutung.
+          „Quid fit?“ Dafür braucht sie ein Verb mit aktiven Endungen, aber passiver Bedeutung.

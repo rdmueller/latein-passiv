@@ -129,10 +129,10 @@ blocks:
           kann verērī nicht bilden.
       - type: true-false
         id: livia-fuerchtet
-        text: "„Līvia ōrātōrem nōn veretur.“ heißt: Livia wird vom Redner nicht gefürchtet."
+        text: "„Līvia ōrātōrem nōn verēbātur.“ heißt: Livia wurde vom Redner nicht gefürchtet."
         answer: false
         hint: Welches Wort steht im Akkusativ, und welches Verb ist ein Deponens?
-        explanation: verērī ist ein Deponens mit Akkusativobjekt. Der Satz heißt „Livia fürchtet den Redner nicht.“
+        explanation: verērī ist ein Deponens mit Akkusativobjekt. Der Satz heißt „Livia fürchtete den Redner nicht.“
       - type: vue-component
         id: baukasten-deponens
         component: Baukasten
@@ -221,6 +221,7 @@ blocks:
               - Der Redner hat die Gefahr nicht gescheut.
               - Der Redner scheute die Gefahr nicht.
               - Der Redner scheute sich nicht vor der Gefahr.
+              - Der Redner hat sich vor der Gefahr nicht gescheut.
             mistakes:
               - answer: Der Redner ist von der Gefahr nicht gefürchtet worden.
                 message: verērī ist ein Deponens. Die Form ist verkleidet, die Bedeutung aktiv. Wer fürchtet hier?

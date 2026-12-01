@@ -60,7 +60,7 @@ blocks:
             ]
           - [
               weder Täter noch Prädikatsnomen,
-              "meist geschehen: Quid fit? – Was geschieht? Manchmal auch hier gemacht werden.",
+              "meist geschehen: Quid fit? – Was geschieht? Manchmal passt auch „gemacht werden“.",
             ]
       - type: table
         caption: fierī im Präsensstamm
@@ -76,7 +76,7 @@ blocks:
             text: |-
               - Das i ist lang (fīō, fīunt), kurz nur in fit und vor ‑er (fierī).
               - fīmus und fītis (in Klammern) kommen selten vor.
-              - Imperfekt und Futur I bildet fierī wie audīre (audiēbam, audiam, audiēs): mit langem ī vor dem Tempuszeichen.
+              - Imperfekt und Futur I bildet fierī mit denselben Tempuszeichen wie audīre (audiēbam, audiam, audiēs), aber mit langem ī: fīēbam, fīam.
               - Der Infinitiv heißt fierī, „werden, geschehen, gemacht werden“.
               - Im Perfekt leiht sich fierī die Form von facere: factum est, „es ist geschehen“. Das Perfekt Passiv lernst du im nächsten Kapitel.
   - type: section
@@ -131,11 +131,6 @@ blocks:
             forms: [cīvis]
             gender: m
             source: der Bürger
-          - target: tum
-            source: dann, da
-          - target: magnus
-            forms: [magna, magnum]
-            source: groß
           - target: quid?
             source: was?
   - type: section
@@ -146,12 +141,12 @@ blocks:
         id: lesart-zuordnen
         text: Welche Übersetzung passt? Ordne zu.
         pairs:
-          - { left: Puer magnus fit., right: Der Junge wird groß. }
+          - { left: Puer nūntius fit., right: Der Junge wird Bote. }
           - { left: Clāmor ā cīvibus fit., right: Lärm wird von den Bürgern gemacht. }
           - { left: Fīlius mīles fit., right: Der Sohn wird Soldat. }
-        distractors: [Der Sohn macht einen Soldaten., Der Junge macht groß.]
+        distractors: [Der Sohn macht einen Soldaten., Der Junge macht einen Boten.]
         explanation: >-
-          Mit einem zweiten Nominativ (magnus, mīles) heißt fit „wird“. Mit einem Täter (ā cīvibus, cīvis: der Bürger)
+          Mit einem zweiten Nominativ (nūntius, mīles) heißt fit „wird“. Mit einem Täter (ā cīvibus, cīvis: der Bürger)
           heißt es „wird gemacht“.
       - type: language-task
         id: fieri-formen
@@ -159,14 +154,14 @@ blocks:
         mode: choice
         task: Wähle die passende Form von fierī.
         items:
-          - source: Da entstand großer Lärm.
-            target: "Tum magnus clāmor [fīēbat]."
-            distractors: [[fit, fīet]]
+          - source: Der Soldat wird Anführer.
+            target: "Mīles dux [fit]."
+            distractors: [[fīunt, fīēbant]]
             mistakes:
-              - answer: fit
-                message: fit ist Präsens. Der deutsche Satz erzählt von früher.
-              - answer: fīet
-                message: Das e in fīet zeigt das Futur. Der deutsche Satz erzählt von früher.
+              - answer: fīunt
+                message: Das Subjekt mīles steht im Singular. Welche Endung braucht das Verb?
+              - answer: fīēbant
+                message: fīēbant ist Imperfekt Plural. Der Satz steht im Präsens, mit einem Subjekt im Singular.
           - source: Die Soldaten werden Anführer.
             target: "Mīlitēs ducēs [fīunt]."
             distractors: [[fit, fīēbant]]
@@ -198,7 +193,7 @@ blocks:
         options:
           - text: wird
             correct: false
-            info: „wird“ passt, wenn ein zweiter Nominativ dabeisteht. Hier steht keiner.
+            info: „wird“ passt, wenn ein zweites Nomen im Nominativ sagt, was das Subjekt wird. novum gehört aber zu templum.
           - text: wird gebaut
             correct: true
             info: ā cīvibus nennt den Täter. Dann heißt fit „wird gemacht“, hier besser „wird gebaut“.
@@ -213,24 +208,29 @@ blocks:
         task: Übersetze, was Livia auf dem Markt hört.
         form: { case: hint, punctuation: ok }
         items:
-          - target: Quid in forō fit?
-            source: Was (geschieht|passiert) auf dem (Forum|Marktplatz)?
+          - target: Quid in forō fīēbat?
+            source: Was (geschah|passierte) auf dem (Forum|Marktplatz)?
             accepted:
-              - Was wird auf dem Forum gemacht?
-              - Was wird auf dem Forum getan?
-              - Was wird auf dem Marktplatz gemacht?
+              - Was ist auf dem Forum geschehen?
+              - Was ist auf dem Forum passiert?
+              - Was wurde auf dem Forum gemacht?
+              - Was wurde auf dem Forum getan?
+              - Was wurde auf dem Marktplatz gemacht?
+              - Was wurde auf dem Marktplatz getan?
             mistakes:
-              - answer: Was macht er auf dem Forum?
-                message: fit hat kein Objekt und keinen Täter. Fragt der Satz nach einem Täter oder nach einem Ereignis?
-              - answer: Was geschah auf dem Forum?
-                message: fit steht im Präsens. Welche Zeit braucht das Deutsche?
+              - answer: Was machte er auf dem Forum?
+                message: fīēbat hat kein Objekt und keinen Täter. Fragt der Satz nach einem Täter oder nach einem Ereignis?
+              - answer: Was geschieht auf dem Forum?
+                message: ‑ēba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
             examples:
               accepted:
-                - Was geschieht auf dem Marktplatz
-                - Was passiert auf dem Forum?
+                - Was geschah auf dem Marktplatz
+                - Was passierte auf dem Forum?
           - target: Lībertus dux fit.
             source: (Der Freigelassene|Ein Freigelassener) wird (der |ein |zum |)Anführer.
-            accepted: [Der Freigelassene wird zum Anführer gemacht.]
+            accepted:
+              - Der Freigelassene wird zum Anführer gemacht.
+              - Ein Freigelassener wird zum Anführer gemacht.
             mistakes:
               - answer: Der Freigelassene wird vom Anführer gemacht.
                 message: dux steht im Nominativ, ohne ā. Ist es ein Täter oder ein zweiter Nominativ?

@@ -169,8 +169,7 @@ mehr als 350 Wörter hätte.
   līberāre (befreien) · exspectāre (erwarten) · aedificāre (bauen) · nāvis f (das Schiff) · templum n (der Tempel) ·
   mox (bald) · crās (morgen) · puer, puerī m (der Junge) · fīlius m (der Sohn) · fierī, fīō (werden, geschehen, gemacht werden) · facere (machen, tun) · cēna f (das
   Essen, die Mahlzeit) · servus m (der Sklave) · lībertus m (der Freigelassene) · clāmor, clāmōris m (das Geschrei,
-  der Lärm) · dux, ducis m (der Anführer) · forum n (das Forum, der Marktplatz) · subitō (plötzlich) · magnus, -a, -um
-  (groß) · quid? (was?) · vincere, vīcī, victum (besiegen) · urbs f (die Stadt) · oppidum n (die Stadt (kleiner),
+  der Lärm) · dux, ducis m (der Anführer) · forum n (das Forum, der Marktplatz) · subitō (plötzlich) · quid? (was?) · vincere, vīcī, victum (besiegen) · urbs f (die Stadt) · oppidum n (die Stadt (kleiner),
   die Festung) · hostis m (der Feind) · cīvis m (der Bürger) · multus, -a, -um (viel; Plural viele) · sī (wenn,
   falls) · dēbēre (müssen) · posse (können) · claudere, clausī, clausum (schließen) · aperīre, aperuī, apertum
   (öffnen) · porta f (das Tor) · līberī m Pl. (die Kinder) · dīcere, dīxī, dictum (sagen) · nūntiāre (melden) · scīre

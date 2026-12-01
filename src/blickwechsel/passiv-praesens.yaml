@@ -99,9 +99,8 @@ blocks:
           - type: text
             text: >-
               In der 1. Person Singular wird ‑ō zu ‑or (*laudor*). In der konsonantischen und der gemischten
-              Konjugation steht vor ‑ris der Bindevokal e (*reg|e|ris*, „du wirst gelenkt“, *cap|e|ris*, „du wirst gefangen“). In der
-              gemischten Konjugation gehört sonst das i zum Stamm (*capi|or*); vor ‑ris wird es zu e. in diesen Konjugationen steht vor ‑ntur u, auch in der
-              i‑Konjugation (*audiuntur*).
+              Konjugation steht vor ‑ris der Bindevokal e (*reg|e|ris*, „du wirst gelenkt“, *cap|e|ris*, „du wirst gefangen“). In beiden
+              Konjugationen steht vor ‑ntur u, auch in der i‑Konjugation (*audiuntur*).
           - type: text
             text: |-
               - Passiv ist keine Zeit: *laudātur* heißt „er wird gelobt“, jetzt.
@@ -296,7 +295,7 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Discipulī ā magistrō monentur.
-            source: (Die |)Schüler werden (vom|von dem|durch den) Lehrer (ermahnt|gemahnt).
+            source: (Die |)Schüler werden (vom|von dem) Lehrer (ermahnt|gemahnt).
             accepted:
               - Vom Lehrer werden die Schüler ermahnt.
               - Vom Lehrer werden Schüler ermahnt.

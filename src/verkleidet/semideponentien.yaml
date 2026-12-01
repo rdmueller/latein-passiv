@@ -145,12 +145,12 @@ blocks:
         text: "„Mārcus in forō loquī solitus est.“ heißt: Marcus ist gewohnt worden, auf dem Forum zu sprechen."
         answer: false
         hint: solēre ist ein Semideponens. Wie übersetzt du sein Perfekt?
-        explanation: Semideponentien bedeuten auch im Perfekt aktiv. Der Satz heißt „Marcus pflegte, auf dem Forum zu sprechen“ oder „Marcus war gewohnt, auf dem Forum zu sprechen“.
+        explanation: Semideponentien bedeuten auch im Perfekt aktiv. Der Satz heißt „Marcus pflegte auf dem Forum zu sprechen“ oder „Marcus war gewohnt, auf dem Forum zu sprechen“.
       - type: language-task
         id: abend-uebersetzen
         languages: { source: de, target: la }
         direction: to-source
-        task: Übersetze, was Livia am Abend auf die Tafel schreibt.
+        task: "Übersetze, was Livia am Abend auf die Tafel schreibt (respondēre: antworten; victōria: der Sieg)."
         form: { case: hint, punctuation: ok }
         items:
           - target: Ōrātor respondēre nōn ausus est.
@@ -173,11 +173,12 @@ blocks:
             accepted:
               - Die Bürger haben sich über den Sieg gefreut.
               - Über den Sieg freuten sich die Bürger.
+              - Über den Sieg haben sich die Bürger gefreut.
             mistakes:
               - answer: Die Bürger wurden vom Sieg gefreut.
                 message: gaudēbant hat eine lila Endung und ist aktiv. Wer freut sich hier?
               - answer: Die Bürger freuen sich über den Sieg.
-                message: ‑ēba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
+                message: ‑ba‑ zeigt das Imperfekt. Welche Zeit braucht das Deutsche?
             examples:
               accepted:
                 - Die Bürger freuten sich über den Sieg

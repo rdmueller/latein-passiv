@@ -237,6 +237,7 @@ blocks:
               - Von den Soldaten sind viele Bürger gerettet worden.
               - Viele Bürger sind von den Soldaten gerettet worden.
               - Viele Bürger sind von Soldaten gerettet worden.
+              - Von Soldaten wurden viele Bürger gerettet.
               - Von den Soldaten wurden viele Bürger gerettet.
             mistakes:
               - answer: Viele Bürger sind von den Soldaten gerettet.
@@ -255,6 +256,7 @@ blocks:
               - Livia schreibt einen Brief, wenn die Feinde besiegt worden sind.
               - Livia wird einen Brief schreiben, wenn die Feinde besiegt worden sein werden.
               - Livia wird einen Brief schreiben, falls die Feinde besiegt worden sind.
+              - Livia schreibt einen Brief, falls die Feinde besiegt worden sind.
             mistakes:
               - answer: Wenn die Feinde besiegt waren, schrieb Livia einen Brief.
                 message: erunt ist Futur von esse. Liegt das Besiegen in der Vergangenheit oder vor einem Punkt in der Zukunft?
