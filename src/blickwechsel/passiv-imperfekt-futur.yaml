@@ -277,10 +277,11 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Nāvēs ā mīlitibus exspectābantur.
-            source: Die Schiffe wurden von (den |)Soldaten erwartet.
+            source: Die Schiffe wurden (von den|von|durch die) Soldaten erwartet.
             accepted:
               - Von den Soldaten wurden die Schiffe erwartet.
               - Die Schiffe sind von den Soldaten erwartet worden.
+              - Die Schiffe sind durch die Soldaten erwartet worden.
               - Schiffe wurden von Soldaten erwartet.
             mistakes:
               - answer: Die Schiffe erwarteten die Soldaten.

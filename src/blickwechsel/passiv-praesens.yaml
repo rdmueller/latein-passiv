@@ -295,7 +295,7 @@ blocks:
         form: { case: hint, punctuation: ok }
         items:
           - target: Discipulī ā magistrō monentur.
-            source: (Die |)Schüler werden (vom|von dem) Lehrer (ermahnt|gemahnt).
+            source: (Die |)Schüler werden (vom|von dem|durch den) Lehrer (ermahnt|gemahnt).
             accepted:
               - Vom Lehrer werden die Schüler ermahnt.
               - Vom Lehrer werden Schüler ermahnt.
@@ -330,7 +330,7 @@ blocks:
             examples:
               accepted: [Ein Brief wird geschickt., Man schickt den Brief]
           - target: Ā mīlitibus vocāmur.
-            source: Wir werden von (den |)Soldaten (gerufen|aufgerufen).
+            source: Wir werden (von den|von|durch die) Soldaten (gerufen|aufgerufen).
             accepted: [Von den Soldaten werden wir gerufen., Von Soldaten werden wir gerufen.]
             mistakes:
               - answer: Wir rufen die Soldaten.
